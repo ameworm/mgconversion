@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/XenotypeDef[defName="Starjack"]</xpath>
+		<match Class="PatchOperationSequence">
+			<operations>
+				<li Class="PatchOperationAddModExtension">
+					<xpath>Defs/XenotypeDef[defName="Starjack"]</xpath>
+					<value>
+						<li Class="BigAndSmall.XenotypeExtension">
+							<setRace>MGC_MoonRabbit</setRace>
+							<forceRace>true</forceRace>
+						</li>
+					</value>
+				</li>
+
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/XenotypeDef[defName="Starjack"]/label</xpath>
+					<value><label>moon rabbit</label></value>
+				</li>
+
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/XenotypeDef[defName="Starjack"]/description</xpath>
+					<value><description>Moon rabbits are bunny girls who are most at home in space. The story goes their ancestors lived on a moon making the elixir of life, which is why they like stations and ships better than planets. Their skin handles heat and cold and lets them survive a bit of vacuum.\n\nThey're amazing builders and love being cozy indoors. They're bad in melee and useless at mining, farming and animals.</description></value>
+				</li>
+
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/XenotypeDef[defName="Starjack"]/descriptionShort</xpath>
+					<value><descriptionShort>Bunny girls at home in space. Handle heat, cold and a little vacuum. Amazing builders who love being indoors, but bad in melee and useless at mining, farming and animals.</descriptionShort></value>
+				</li>
+
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/XenotypeDef[defName="Starjack"]/genes</xpath>
+					<value>
+						<genes>
+							<li>MinTemp_SmallDecrease</li>
+							<li>MaxTemp_SmallIncrease</li>
+							<li>VacuumResistance_Partial</li>
+							<li>MeleeDamage_Weak</li>
+							<li>CaveDweller</li>
+							<li>AptitudeRemarkable_Construction</li>
+							<li>AptitudePoor_Melee</li>
+							<li>AptitudeTerrible_Mining</li>
+							<li>AptitudeTerrible_Plants</li>
+							<li>AptitudeTerrible_Animals</li>
+							<li>MGC_RaceGene_MoonRabbit</li>
+						</genes>
+					</value>
+				</li>
+			</operations>
+		</match>
+	</Operation>
+</Patch>

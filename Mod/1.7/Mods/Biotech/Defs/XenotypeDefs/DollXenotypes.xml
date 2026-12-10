@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<XenotypeDef>
+		<defName>MGC_DollServant</defName>
+		<label>porcelain servant</label>
+		<description>Porcelain servants are engineered doll girls made for housework. They're great cooks, good nurses and nice to talk to, they're always calm and they barely sleep. They were never made to fight, and it shows.\n\nThey came out of a factory, so they're sterile and kind of psychically dull. A lot of them have run away.</description>
+		<descriptionShort>Engineered doll girls made for housework. Great cooks, nurses and company, calm, barely sleep. Bad fighters. Sterile and psychically dull.</descriptionShort>
+		<iconPath>UI/Icons/Xenotypes/Highmate</iconPath>
+		<nameMaker>MGC_NamerPorcelainServant</nameMaker>
+		<nameMakerFemale>MGC_NamerPorcelainServant</nameMakerFemale>
+		<chanceToUseNameMaker>1</chanceToUseNameMaker>
+		<inheritable>false</inheritable>
+		<factionlessGenerationWeight>1</factionlessGenerationWeight>
+		<combatPowerFactor>0.9</combatPowerFactor>
+		<genes>
+			<li>Beauty_Pretty</li>
+			<li>Sterile</li>
+			<li>LowSleep</li>
+			<li>PsychicAbility_Dull</li>
+			<li>AptitudeStrong_Cooking</li>
+			<li>AptitudeStrong_Medicine</li>
+			<li>AptitudeStrong_Social</li>
+			<li>KindInstinct</li>
+			<li>Aggression_DeadCalm</li>
+			<li>MeleeDamage_Weak</li>
+			<li>AptitudePoor_Shooting</li>
+		</genes>
+		<modExtensions>
+			<li Class="BigAndSmall.XenotypeExtension">
+				<setRace>MGC_Doll</setRace>
+				<forceRace>true</forceRace>
+			</li>
+		</modExtensions>
+	</XenotypeDef>
+
+	<XenotypeDef>
+		<defName>MGC_DollCombat</defName>
+		<label>porcelain soldier</label>
+		<description>Porcelain soldiers are engineered doll girls made for war. They're great shots, nasty in melee, tough, barely feel pain and can stay on watch for days. Nobody bothered teaching them manners or art.\n\nThey came out of a factory, so they're sterile and kind of psychically dull. The runaway militias are full of them.</description>
+		<descriptionShort>Engineered doll girls made for war. Great shots and brawlers, tough, barely feel pain or need sleep. Bad at social and art. Sterile and psychically dull.</descriptionShort>
+		<iconPath>UI/Icons/Xenotypes/Hussar</iconPath>
+		<nameMaker>MGC_NamerPorcelainCombat</nameMaker>
+		<nameMakerFemale>MGC_NamerPorcelainCombat</nameMakerFemale>
+		<chanceToUseNameMaker>1</chanceToUseNameMaker>
+		<inheritable>false</inheritable>
+		<factionlessGenerationWeight>1</factionlessGenerationWeight>
+		<combatPowerFactor>1.3</combatPowerFactor>
+		<genes>
+			<li>Beauty_Pretty</li>
+			<li>Sterile</li>
+			<li>LowSleep</li>
+			<li>PsychicAbility_Dull</li>
+			<li>AptitudeStrong_Shooting</li>
+			<li>AptitudeStrong_Melee</li>
+			<li>Pain_Reduced</li>
+			<li>Robust</li>
+			<li>AptitudePoor_Social</li>
+			<li>AptitudePoor_Artistic</li>
+		</genes>
+		<modExtensions>
+			<li Class="BigAndSmall.XenotypeExtension">
+				<setRace>MGC_Doll</setRace>
+				<forceRace>true</forceRace>
+			</li>
+		</modExtensions>
+	</XenotypeDef>
+
+	<PawnKindDef ParentName="SlaveBase">
+		<defName>MGC_DollSlave</defName>
+		<backstoryFiltersOverride Inherit="False">
+			<li>
+				<categoriesChildhood>
+					<li>MGC_PorcelainChild</li>
+				</categoriesChildhood>
+				<categoriesAdulthood>
+					<li>MGC_PorcelainServant</li>
+					<li>MGC_PorcelainSoldier</li>
+				</categoriesAdulthood>
+			</li>
+		</backstoryFiltersOverride>
+		<label>porcelain</label>
+		<race>Human</race>
+		<useFactionXenotypes>false</useFactionXenotypes>
+		<xenotypeSet Inherit="False">
+			<xenotypeChances>
+				<MGC_DollServant>0.7</MGC_DollServant>
+				<MGC_DollCombat>0.3</MGC_DollCombat>
+			</xenotypeChances>
+		</xenotypeSet>
+	</PawnKindDef>
+</Defs>

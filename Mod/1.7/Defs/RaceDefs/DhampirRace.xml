@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<HediffDef ParentName="BS_DefaultRaceTracker">
+		<defName>MGC_Dhampir_Race</defName>
+		<label>dhampir</label>
+		<description>Half-vampire. Born from a vampire who didn't stick around, and usually not happy about it.</description>
+		<defaultLabelColor>(0.85, 0.55, 0.55)</defaultLabelColor>
+		<comps>
+			<li Class="BigAndSmall.CompProperties_Race">
+				<canSwapAwayFrom>true</canSwapAwayFrom>
+				<bodyDefOverride>Male</bodyDefOverride>
+				<bodyDefOverride_Female>Female</bodyDefOverride_Female>
+				<skinColorOverride>
+					<li>(235, 215, 200)</li>
+					<li>(220, 195, 178)</li>
+					<li>(200, 172, 152)</li>
+					<li>(168, 138, 118)</li>
+					<li>(168, 138, 118)</li> <!-- dummy, b&s never picks the last one -->
+				</skinColorOverride>
+				<hairColorOverride>
+					<li>(25, 20, 25)</li>
+					<li>(90, 25, 30)</li>
+					<li>(150, 145, 145)</li>
+					<li>(230, 228, 230)</li>
+					<li>(230, 228, 230)</li> <!-- dummy, b&s never picks the last one -->
+				</hairColorOverride>
+			</li>
+		</comps>
+	</HediffDef>
+
+	<ThingDef ParentName="Human" BS_Alt="ThingDef_AlienRace">
+		<defName>MGC_Dhampir</defName>
+		<label>dhampir</label>
+		<description>Half-vampire. Born from a vampire who didn't stick around, and usually not happy about it.</description>
+		<modExtensions>
+			<li Class="BigAndSmall.RaceExtension">
+				<raceHediff>MGC_Dhampir_Race</raceHediff>
+				<femaleGenderChance>1</femaleGenderChance>
+			</li>
+		</modExtensions>
+	</ThingDef>
+</Defs>

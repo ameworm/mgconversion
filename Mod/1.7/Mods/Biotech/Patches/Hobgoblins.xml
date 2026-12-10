@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/FactionDef[defName="OutlanderRoughPig"]/xenotypeSet/xenotypeChances</xpath>
+		<value>
+			<xenotypeChances>
+				<Pigskin>0.85</Pigskin>
+				<MGC_Hobgoblin>0.15</MGC_Hobgoblin>
+			</xenotypeChances>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/FactionDef[defName="OutlanderRoughPig"]</xpath>
+		<value>
+			<fixedLeaderKinds>
+				<li>MGC_HobgoblinWarlord</li>
+			</fixedLeaderKinds>
+		</value>
+	</Operation>
+</Patch>

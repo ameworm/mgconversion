@@ -1,0 +1,504 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<QuestScriptDef>
+		<defName>MGC_BansheeWarning</defName>
+		<rootSelectionWeight>0.4</rootSelectionWeight>
+		<rootMinPoints>0</rootMinPoints>
+		<autoAccept>true</autoAccept>
+		<questNameRules>
+			<rulesStrings>
+				<li>questName->A Banshee's Warning</li>
+				<li>questName->[banshee_nameDef] Heard Something</li>
+				<li>questName->Someone's Going to Die</li>
+				<li>questName->Listen to the Banshee</li>
+			</rulesStrings>
+		</questNameRules>
+		<questDescriptionRules>
+			<rulesStrings>
+				<li>questDescription->A banshee from [keening_name] named [banshee_nameDef] is coming to [map_definite]. [banshee_pronoun] says [banshee_pronoun] heard something about your colony and won't say what until someone actually sits down and listens.\n\nSend a colonist to hear [banshee_objective] out by selecting them and right-clicking on [banshee_objective]. [banshee_pronoun] will move on after [visitTicks_duration], whether anyone listened or not.</li>
+			</rulesStrings>
+		</questDescriptionRules>
+		<root Class="QuestNode_Sequence">
+			<nodes>
+				<li Class="QuestNode_SubScript">
+					<def>Util_RandomizePointsChallengeRating</def>
+				</li>
+				<li Class="QuestNode_GetMap" />
+
+				<li Class="MGConversion.QuestNode_GetFactionOfDef">
+					<factionDefs>
+						<li>MGC_Keening</li>
+					</factionDefs>
+					<mustNotBeHostile>true</mustNotBeHostile>
+					<required>true</required>
+					<storeAs>keening</storeAs>
+				</li>
+				<li Class="QuestNode_GetFaction">
+					<allowEnemy>true</allowEnemy>
+					<mustBePermanentEnemy>true</mustBePermanentEnemy>
+					<storeAs>enemyFaction</storeAs>
+				</li>
+
+				<li Class="QuestNode_Set">
+					<name>visitTicks</name>
+					<value>60000</value>
+				</li>
+				<li Class="QuestNode_Set">
+					<name>raidDelayTicks</name>
+					<value>$(roundToTicksRough(randInt(120000, 180000)))</value>
+				</li>
+
+				<li Class="QuestNode_GeneratePawn">
+					<storeAs>banshee</storeAs>
+					<kindDef>MGC_WomanInBlack</kindDef>
+					<faction>$keening</faction>
+					<allowPregnant>false</allowPregnant>
+				</li>
+				<li Class="QuestNode_PawnsArrive">
+					<pawns>$banshee</pawns>
+					<joinPlayer>false</joinPlayer>
+					<customLetterLabel>Banshee coming</customLetterLabel>
+					<customLetterText>A banshee named [banshee_nameDef] is coming to [map_definite]. [banshee_pronoun] wants to talk to someone.</customLetterText>
+				</li>
+				<li Class="QuestNode_VisitColony">
+					<pawns>$banshee</pawns>
+					<faction>$keening</faction>
+					<durationTicks>$visitTicks</durationTicks>
+				</li>
+				<li Class="QuestNode_LeaveOnCleanup">
+					<pawns>$banshee</pawns>
+					<sendStandardLetter>false</sendStandardLetter>
+				</li>
+
+				<li Class="MGConversion.QuestNode_HearOut">
+					<pawn>$banshee</pawn>
+					<outSignal>Heard</outSignal>
+				</li>
+				<li Class="QuestNode_Letter">
+					<inSignal>Heard</inSignal>
+					<label>Banshee's warning</label>
+					<text>[banshee_nameDef] says someone at [map_definite] is going to die soon. Raiders are coming, sometime in the next [raidDelayTicks_duration] or so.\n\n[banshee_pronoun] won't say who. [banshee_pronoun] says [banshee_pronoun] doesn't know, which might even be true.</text>
+				</li>
+				<li Class="QuestNode_ChangeFactionGoodwill">
+					<inSignal>Heard</inSignal>
+					<faction>$keening</faction>
+					<change>5</change>
+					<reason>QuestGoodwillReward</reason>
+				</li>
+				<li Class="QuestNode_Leave">
+					<inSignal>Heard</inSignal>
+					<pawns>$banshee</pawns>
+					<sendStandardLetter>false</sendStandardLetter>
+				</li>
+
+				<li Class="QuestNode_Delay">
+					<delayTicks>$raidDelayTicks</delayTicks>
+					<node Class="QuestNode_SubScript">
+						<def>Util_Raid</def>
+						<prefix>raid</prefix>
+						<parms>
+							<inSignal>$inSignal</inSignal>
+							<map>$map</map>
+							<points>$points</points>
+							<enemyFaction>$enemyFaction</enemyFaction>
+							<customLetterLabel>{BASELABEL}</customLetterLabel>
+							<customLetterText>{BASETEXT}\n\n[../banshee_nameDef] tried to warn you.</customLetterText>
+						</parms>
+					</node>
+				</li>
+				<li Class="QuestNode_Delay">
+					<delayTicks>$($raidDelayTicks+600)</delayTicks>
+					<node Class="QuestNode_End">
+						<outcome>Success</outcome>
+					</node>
+				</li>
+			</nodes>
+		</root>
+	</QuestScriptDef>
+
+	<QuestScriptDef>
+		<defName>MGC_MournerStays</defName>
+		<rootSelectionWeight>0.3</rootSelectionWeight>
+		<rootMinPoints>0</rootMinPoints>
+		<autoAccept>true</autoAccept>
+		<questNameRules>
+			<rulesStrings>
+				<li>questName->The Mourner Stays</li>
+				<li>questName->[banshee_nameDef] Keeps Watch</li>
+				<li>questName->A Banshee's Vigil</li>
+			</rulesStrings>
+		</questNameRules>
+		<questDescriptionRules>
+			<rulesStrings>
+				<li>questDescription->A banshee from [keening_name] named [banshee_nameDef] is coming to [map_definite]. [banshee_pronoun] can feel that someone there is close to dying, and wants to stay and keep watch for [stayTicks_duration].\n\nIf you want [banshee_objective] to stay, send a colonist to hear [banshee_objective] out by selecting them and right-clicking on [banshee_objective]. [banshee_pronoun] will join you while [banshee_pronoun] stays and help out, and leave when it's over. Keep [banshee_objective] alive and [keening_name] will be grateful.\n\nIf nobody talks to [banshee_objective], [banshee_pronoun] will move on after [visitTicks_duration].</li>
+			</rulesStrings>
+		</questDescriptionRules>
+		<root Class="QuestNode_Sequence">
+			<nodes>
+				<li Class="QuestNode_GetMap" />
+
+				<li Class="MGConversion.QuestNode_GetFactionOfDef">
+					<factionDefs>
+						<li>MGC_Keening</li>
+					</factionDefs>
+					<mustNotBeHostile>true</mustNotBeHostile>
+					<required>true</required>
+					<storeAs>keening</storeAs>
+				</li>
+
+				<li Class="QuestNode_Set">
+					<name>visitTicks</name>
+					<value>60000</value>
+				</li>
+				<li Class="QuestNode_Set">
+					<name>stayTicks</name>
+					<value>$(roundToTicksRough(randInt(300000, 480000)))</value>
+				</li>
+
+				<li Class="QuestNode_GeneratePawn">
+					<storeAs>banshee</storeAs>
+					<kindDef>MGC_WomanInBlack</kindDef>
+					<faction>$keening</faction>
+					<allowPregnant>false</allowPregnant>
+				</li>
+				<li Class="QuestNode_PawnsArrive">
+					<pawns>$banshee</pawns>
+					<joinPlayer>false</joinPlayer>
+					<customLetterLabel>Banshee coming</customLetterLabel>
+					<customLetterText>A banshee named [banshee_nameDef] is coming to [map_definite]. [banshee_pronoun] wants to talk to someone.</customLetterText>
+				</li>
+				<li Class="QuestNode_VisitColony">
+					<pawns>$banshee</pawns>
+					<faction>$keening</faction>
+					<durationTicks>$visitTicks</durationTicks>
+				</li>
+				<li Class="QuestNode_ExtraFaction">
+					<faction>$keening</faction>
+					<pawns>$banshee</pawns>
+					<factionType>HomeFaction</factionType>
+					<inSignalsRemovePawn>
+						<li>banshee.RanWild</li>
+					</inSignalsRemovePawn>
+				</li>
+				<li Class="QuestNode_LeaveOnCleanup">
+					<pawns>$banshee</pawns>
+					<sendStandardLetter>false</sendStandardLetter>
+				</li>
+
+				<li Class="MGConversion.QuestNode_HearOut">
+					<pawn>$banshee</pawn>
+					<outSignal>Accepted</outSignal>
+				</li>
+				<li Class="QuestNode_JoinPlayer">
+					<inSignal>Accepted</inSignal>
+					<pawns>$banshee</pawns>
+					<joinPlayer>true</joinPlayer>
+				</li>
+				<li Class="QuestNode_Letter">
+					<inSignal>Accepted</inSignal>
+					<label>Banshee staying</label>
+					<text>[banshee_nameDef] will stay at [map_definite] for [stayTicks_duration] and help out. [banshee_pronoun] still won't say who [banshee_pronoun] is watching.\n\nKeep [banshee_objective] alive.</text>
+				</li>
+				<li Class="QuestNode_Delay">
+					<inSignalEnable>Accepted</inSignalEnable>
+					<delayTicks>$stayTicks</delayTicks>
+					<node Class="QuestNode_Sequence">
+						<nodes>
+							<li Class="QuestNode_Leave">
+								<pawns>$banshee</pawns>
+								<sendStandardLetter>false</sendStandardLetter>
+							</li>
+							<li Class="QuestNode_ChangeFactionGoodwill">
+								<faction>$keening</faction>
+								<change>15</change>
+								<reason>QuestGoodwillReward</reason>
+							</li>
+							<li Class="QuestNode_Letter">
+								<label>Banshee leaving</label>
+								<text>[banshee_nameDef] says it's passed, whatever it was, and heads home. [keening_name] won't forget you kept [banshee_objective] around.</text>
+							</li>
+							<li Class="QuestNode_End">
+								<outcome>Success</outcome>
+							</li>
+						</nodes>
+					</node>
+				</li>
+
+				<li Class="QuestNode_ChangeFactionGoodwill">
+					<inSignal>banshee.Destroyed</inSignal>
+					<faction>$keening</faction>
+					<change>-20</change>
+				</li>
+				<li Class="QuestNode_End">
+					<inSignal>banshee.Destroyed</inSignal>
+					<outcome>Fail</outcome>
+					<sendStandardLetter>true</sendStandardLetter>
+				</li>
+				<li Class="QuestNode_ChangeFactionGoodwill">
+					<inSignal>banshee.Arrested</inSignal>
+					<faction>$keening</faction>
+					<change>-20</change>
+				</li>
+				<li Class="QuestNode_End">
+					<inSignal>banshee.Arrested</inSignal>
+					<outcome>Fail</outcome>
+					<sendStandardLetter>true</sendStandardLetter>
+				</li>
+				<li Class="QuestNode_End">
+					<inSignal>banshee.LeftMap</inSignal>
+					<outcome>Unknown</outcome>
+				</li>
+			</nodes>
+		</root>
+	</QuestScriptDef>
+
+	<QuestScriptDef>
+		<defName>MGC_HuntedKin</defName>
+		<rootSelectionWeight>0.4</rootSelectionWeight>
+		<rootMinPoints>350</rootMinPoints>
+		<expireDaysRange>4~8</expireDaysRange>
+		<successHistoryEvent MayRequire="Ludeon.RimWorld.Ideology">Raided_BanditCamp</successHistoryEvent>
+		<questNameRules>
+			<rulesStrings>
+				<li>questName->Hunted Kin</li>
+				<li>questName->[asker_nameDef] and the Hunters</li>
+				<li>questName->The [hunter] [camp]</li>
+				<li>camp->Camp</li>
+				<li>camp->Outpost</li>
+				<li>camp->Lair</li>
+				<li>hunter->Hunters'</li>
+				<li>hunter->Trackers'</li>
+				<li>hunter->Killers'</li>
+			</rulesStrings>
+		</questNameRules>
+		<questDescriptionRules>
+			<rulesStrings>
+				<li>questDescription->[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name], has sent us a message. One of the banshees heard that someone from her family is about to die. [siteFaction_pawnsPlural] from [siteFaction_name] have been hunting them, and they're holed up in a camp nearby.\n\nThe Keening doesn't really do raids, so [asker_nameDef] is asking us to destroy the camp, which means eliminating all enemies and turrets. [asker_label] says that [sitePart0_description].</li>
+			</rulesStrings>
+		</questDescriptionRules>
+		<root Class="QuestNode_Sequence">
+			<nodes>
+				<li Class="QuestNode_SubScript">
+					<def>Util_RandomizePointsChallengeRating</def>
+					<parms>
+						<pointsFactorTwoStar>1.5</pointsFactorTwoStar>
+						<pointsFactorThreeStar>2</pointsFactorThreeStar>
+					</parms>
+				</li>
+				<li Class="QuestNode_SubScript">
+					<def>Util_AdjustPointsForDistantFight</def>
+				</li>
+				<li Class="QuestNode_GetMap" />
+
+				<li Class="MGConversion.QuestNode_GetFactionOfDef">
+					<factionDefs>
+						<li>MGC_Keening</li>
+					</factionDefs>
+					<mustNotBeHostile>true</mustNotBeHostile>
+					<required>true</required>
+					<storeAs>keening</storeAs>
+					<storeLeaderAs>asker</storeLeaderAs>
+				</li>
+
+				<li Class="QuestNode_GetSiteTile">
+					<storeAs>siteTile</storeAs>
+					<preferCloserTiles>true</preferCloserTiles>
+				</li>
+				<li Class="QuestNode_GetSitePartDefsByTagsAndFaction">
+					<storeAs>sitePartDefs</storeAs>
+					<storeFactionAs>siteFaction</storeFactionAs>
+					<sitePartsTags>
+						<li><tag>BanditCamp</tag></li>
+					</sitePartsTags>
+					<mustBeHostileToFactionOf>$asker</mustBeHostileToFactionOf>
+				</li>
+				<li Class="QuestNode_GetDefaultSitePartsParams">
+					<tile>$siteTile</tile>
+					<faction>$siteFaction</faction>
+					<sitePartDefs>$sitePartDefs</sitePartDefs>
+					<storeSitePartsParamsAs>sitePartsParams</storeSitePartsParamsAs>
+				</li>
+				<li Class="QuestNode_GetSiteThreatPoints">
+					<storeAs>sitePoints</storeAs>
+					<sitePartsParams>$sitePartsParams</sitePartsParams>
+				</li>
+				<li Class="QuestNode_SubScript">
+					<def>Util_GetDefaultRewardValueFromPoints</def>
+					<parms>
+						<points>$sitePoints</points>
+					</parms>
+				</li>
+				<li Class="QuestNode_Multiply">
+					<value1>$rewardValue</value1>
+					<value2>1.75</value2>
+					<storeAs>rewardValue</storeAs>
+				</li>
+				<li Class="QuestNode_SubScript">
+					<def>Util_GenerateSite</def>
+				</li>
+				<li Class="QuestNode_SpawnWorldObjects">
+					<worldObjects>$site</worldObjects>
+				</li>
+
+				<li Class="QuestNode_WorldObjectTimeout">
+					<worldObject>$site</worldObject>
+					<isQuestTimeout>true</isQuestTimeout>
+					<delayTicks>$(randInt(12,28)*60000)</delayTicks>
+					<inSignalDisable>site.MapGenerated</inSignalDisable>
+					<destroyOnCleanup>true</destroyOnCleanup>
+					<node Class="QuestNode_Sequence">
+						<nodes>
+							<li Class="QuestNode_Letter">
+								<label>Quest expired: [resolvedQuestName]</label>
+								<text>The hunters packed up and moved on. Hopefully not after anyone. The quest [resolvedQuestName] has expired.</text>
+							</li>
+							<li Class="QuestNode_End">
+								<outcome>Fail</outcome>
+							</li>
+						</nodes>
+					</node>
+				</li>
+
+				<li Class="QuestNode_Signal">
+					<inSignal>site.Destroyed</inSignal>
+					<node Class="QuestNode_Sequence">
+						<nodes>
+							<li Class="QuestNode_Letter">
+								<label>Quest failed: [resolvedQuestName]</label>
+								<text>After being found, the hunters scattered. The quest [resolvedQuestName] has ended.</text>
+							</li>
+							<li Class="QuestNode_End">
+								<outcome>Fail</outcome>
+							</li>
+						</nodes>
+					</node>
+				</li>
+
+				<li Class="QuestNode_Signal">
+					<inSignal>site.AllEnemiesDefeated</inSignal>
+					<node Class="QuestNode_Sequence">
+						<nodes>
+							<li Class="QuestNode_Notify_PlayerRaidedSomeone">
+								<getRaidersFromMapParent>$site</getRaidersFromMapParent>
+							</li>
+							<li Class="QuestNode_GiveRewards">
+								<parms>
+									<allowGoodwill>true</allowGoodwill>
+									<allowRoyalFavor>false</allowRoyalFavor>
+								</parms>
+								<addCampLootReward>true</addCampLootReward>
+								<customLetterLabel>Payment arrived</customLetterLabel>
+								<customLetterText>The hunters are dead, and whoever they were after gets to live a bit longer.\n\nThe payment from [asker_faction_name] has arrived.</customLetterText>
+							</li>
+						</nodes>
+					</node>
+				</li>
+				<li Class="QuestNode_End">
+					<inSignal>site.AllEnemiesDefeated</inSignal>
+					<outcome>Success</outcome>
+				</li>
+			</nodes>
+		</root>
+	</QuestScriptDef>
+
+	<QuestScriptDef>
+		<defName>MGC_AwakeningWatch</defName>
+		<rootSelectionWeight>0.1</rootSelectionWeight>
+		<rootMinPoints>0</rootMinPoints>
+		<autoAccept>true</autoAccept>
+		<questNameRules>
+			<rulesStrings>
+				<li>questName->[awakener_nameDef] Is Awakening</li>
+				<li>questName->The Keening Comes for [awakener_nameDef]</li>
+				<li>questName->A New Banshee</li>
+			</rulesStrings>
+		</questNameRules>
+		<questDescriptionRules>
+			<rulesStrings>
+				<li>questDescription->A banshee from [keening_name] named [banshee_nameDef] is coming to [map_definite]. [banshee_pronoun] says [awakener_nameDef] is about to awaken, and [banshee_pronoun] wants to be there to help it along.\n\nIf you're okay with it, send a colonist to hear [banshee_objective] out by selecting them and right-clicking on [banshee_objective]. [awakener_nameDef] will start hearing the whispers and wake up a banshee a few days later. There's no undoing it.\n\nIf nobody talks to [banshee_objective], [banshee_pronoun] will move on after [visitTicks_duration] and nothing will happen.</li>
+			</rulesStrings>
+		</questDescriptionRules>
+		<root Class="QuestNode_Sequence">
+			<nodes>
+				<li Class="QuestNode_GetMap" />
+
+				<li Class="MGConversion.QuestNode_GetFactionOfDef">
+					<factionDefs>
+						<li>MGC_Keening</li>
+					</factionDefs>
+					<mustNotBeHostile>true</mustNotBeHostile>
+					<required>true</required>
+					<storeAs>keening</storeAs>
+				</li>
+				<li Class="QuestNode_GetPawn">
+					<storeAs>awakener</storeAs>
+					<mustBeFreeColonist>true</mustBeFreeColonist>
+					<canGeneratePawn>false</canGeneratePawn>
+				</li>
+
+				<li Class="QuestNode_Set">
+					<name>visitTicks</name>
+					<value>60000</value>
+				</li>
+
+				<li Class="QuestNode_GeneratePawn">
+					<storeAs>banshee</storeAs>
+					<kindDef>MGC_WomanInBlack</kindDef>
+					<faction>$keening</faction>
+					<allowPregnant>false</allowPregnant>
+				</li>
+				<li Class="QuestNode_PawnsArrive">
+					<pawns>$banshee</pawns>
+					<joinPlayer>false</joinPlayer>
+					<customLetterLabel>Banshee coming</customLetterLabel>
+					<customLetterText>A banshee named [banshee_nameDef] is coming to [map_definite]. [banshee_pronoun] wants to talk about [awakener_nameDef].</customLetterText>
+				</li>
+				<li Class="QuestNode_VisitColony">
+					<pawns>$banshee</pawns>
+					<faction>$keening</faction>
+					<durationTicks>$visitTicks</durationTicks>
+				</li>
+				<li Class="QuestNode_LeaveOnCleanup">
+					<pawns>$banshee</pawns>
+					<sendStandardLetter>false</sendStandardLetter>
+				</li>
+
+				<li Class="MGConversion.QuestNode_HearOut">
+					<pawn>$banshee</pawn>
+					<outSignal>Heard</outSignal>
+				</li>
+				<li Class="QuestNode_AddHediff">
+					<inSignal>Heard</inSignal>
+					<pawns>$awakener</pawns>
+					<hediffDef>MGC_BansheeAwakening</hediffDef>
+				</li>
+				<li Class="QuestNode_Letter">
+					<inSignal>Heard</inSignal>
+					<label>Awakening started</label>
+					<text>[banshee_nameDef] sits with [awakener_nameDef] for a while and says something quiet. [awakener_nameDef] starts hearing the whispers right after.\n\nIn a few days [awakener_pronoun]'ll be a banshee.</text>
+				</li>
+				<li Class="QuestNode_ChangeFactionGoodwill">
+					<inSignal>Heard</inSignal>
+					<faction>$keening</faction>
+					<change>10</change>
+					<reason>QuestGoodwillReward</reason>
+				</li>
+				<li Class="QuestNode_Leave">
+					<inSignal>Heard</inSignal>
+					<pawns>$banshee</pawns>
+					<sendStandardLetter>false</sendStandardLetter>
+				</li>
+				<li Class="QuestNode_End">
+					<inSignal>Heard</inSignal>
+					<outcome>Success</outcome>
+				</li>
+				<li Class="QuestNode_End">
+					<inSignal>banshee.LeftMap</inSignal>
+					<outcome>Unknown</outcome>
+				</li>
+			</nodes>
+		</root>
+	</QuestScriptDef>
+
+</Defs>

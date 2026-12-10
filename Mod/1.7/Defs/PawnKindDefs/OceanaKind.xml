@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<PawnKindDef ParentName="BasePlayerPawnKind">
+		<defName>MGC_OceanaBase</defName>
+		<label>colonist</label>
+		<race>MGC_Oceana</race>
+		<defaultFactionType>PlayerColony</defaultFactionType>
+		<initialResistanceRange>13~21</initialResistanceRange>
+		<useFactionXenotypes>false</useFactionXenotypes>
+		<xenotypeSet Inherit="False">
+			<xenotypeChances>
+				<Highmate MayRequire="Ludeon.RimWorld.Biotech">999</Highmate>
+			</xenotypeChances>
+		</xenotypeSet>
+	</PawnKindDef>
+</Defs>

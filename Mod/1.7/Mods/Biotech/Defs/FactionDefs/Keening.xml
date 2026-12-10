@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<FactionDef ParentName="OutlanderFactionBase">
+		<defName>MGC_Keening</defName>
+		<label>keening</label>
+		<description>An old order of banshees. Every one of them is bound to some bloodline out there, and they keep track of all of them: the sea folk, the frostfur clans, the dune tribes, probably yours too. When someone in her family is about to die, a banshee hears it and shows up in black to stop it.\n\nThey don't build much and they don't trade much. Most people only ever meet one when everything's on fire. The free porcelain asked once if anyone keens for them. That's a sore subject.</description>
+		<pawnSingular>banshee</pawnSingular>
+		<pawnsPlural>banshees</pawnsPlural>
+		<leaderTitle>first mourner</leaderTitle>
+		<factionNameMaker>MGC_NamerFactionKeening</factionNameMaker>
+		<colorSpectrum>
+			<li>(0.15, 0.15, 0.18)</li>
+			<li>(0.45, 0.45, 0.52)</li>
+		</colorSpectrum>
+		<settlementGenerationWeight>0.15</settlementGenerationWeight>
+		<maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+		<configurationListOrderPriority>804</configurationListOrderPriority>
+		<backstoryFilters Inherit="False">
+			<li>
+				<categoriesChildhood>
+					<li>Offworld</li>
+					<li>Outlander</li>
+				</categoriesChildhood>
+				<categoriesAdulthood>
+					<li>MGC_Banshee</li>
+				</categoriesAdulthood>
+			</li>
+		</backstoryFilters>
+		<xenotypeSet Inherit="False">
+			<xenotypeChances>
+				<MGC_Banshee>999</MGC_Banshee>
+			</xenotypeChances>
+		</xenotypeSet>
+		<dialogFactionGreetingHostile>MGC_KeeningFactionGreetingHostile</dialogFactionGreetingHostile>
+		<dialogFactionGreetingHostileAppreciative>MGC_KeeningFactionGreetingHostileAppreciative</dialogFactionGreetingHostileAppreciative>
+		<dialogFactionGreetingWary>MGC_KeeningFactionGreetingWary</dialogFactionGreetingWary>
+		<dialogFactionGreetingWarm>MGC_KeeningFactionGreetingWarm</dialogFactionGreetingWarm>
+		<dialogMilitaryAidSent>MGC_KeeningMilitaryAidSent</dialogMilitaryAidSent>
+		<caravanTraderKinds Inherit="False">
+			<li>MGC_Caravan_Keening</li>
+			<li>Caravan_Outlander_CombatSupplier</li>
+		</caravanTraderKinds>
+	</FactionDef>
+
+	<RulePackDef>
+		<defName>MGC_NamerFactionKeening</defName>
+		<rulePack>
+			<rulesStrings>
+				<li>r_name->The Keening</li>
+				<li>r_name->The [veil] Keening</li>
+				<li>r_name->The Keening of [place]</li>
+				<li>veil->Black</li>
+				<li>veil->Grey</li>
+				<li>veil->Long</li>
+				<li>veil->Quiet</li>
+				<li>veil->Last</li>
+				<li>veil->Old</li>
+				<li>place->the Hollow</li>
+				<li>place->the Long Road</li>
+				<li>place->Ashfield</li>
+				<li>place->the Lantern</li>
+				<li>place->Saltmarsh</li>
+			</rulesStrings>
+		</rulePack>
+	</RulePackDef>
+
+	<PawnKindDef>
+		<defName>MGC_WomanInBlack</defName>
+		<label>woman in black</label>
+		<labelFemale>woman in black</labelFemale>
+		<labelPlural>women in black</labelPlural>
+		<race>Human</race>
+		<defaultFactionDef>OutlanderCivil</defaultFactionDef>
+		<combatPower>55</combatPower>
+		<minGenerationAge>20</minGenerationAge>
+		<maxGenerationAge>70</maxGenerationAge>
+		<isFighter>true</isFighter>
+		<chemicalAddictionChance>0.05</chemicalAddictionChance>
+		<backstoryCryptosleepCommonality>0.05</backstoryCryptosleepCommonality>
+		<backstoryFiltersOverride>
+			<li>
+				<categoriesChildhood>
+					<li>Offworld</li>
+					<li>Outlander</li>
+				</categoriesChildhood>
+				<categoriesAdulthood>
+					<li>MGC_Banshee</li>
+				</categoriesAdulthood>
+			</li>
+		</backstoryFiltersOverride>
+		<useFactionXenotypes>false</useFactionXenotypes>
+		<xenotypeSet>
+			<xenotypeChances>
+				<MGC_Banshee>999</MGC_Banshee>
+			</xenotypeChances>
+		</xenotypeSet>
+		<requiredWorkTags>
+			<li>Violent</li>
+			<li>Caring</li>
+		</requiredWorkTags>
+		<invNutrition>10.0</invNutrition>
+		<inventoryOptions>
+			<subOptionsChooseOne>
+				<li>
+					<thingDef>MedicineIndustrial</thingDef>
+					<countRange>5</countRange>
+				</li>
+			</subOptionsChooseOne>
+		</inventoryOptions>
+		<gearHealthRange>1~1</gearHealthRange>
+		<itemQuality>Good</itemQuality>
+		<weaponMoney>500~500</weaponMoney>
+		<weaponTags>
+			<li>Revolver</li>
+		</weaponTags>
+		<apparelTags>
+			<li>IndustrialBasic</li>
+			<li>IndustrialAdvanced</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>Apparel_CollarShirt</li>
+			<li>Apparel_Pants</li>
+			<li>Apparel_Duster</li>
+			<li>Apparel_FlakVest</li>
+			<li>Apparel_CowboyHat</li>
+		</apparelRequired>
+		<apparelColor>(0.2, 0.2, 0.2)</apparelColor>
+		<ignoreIdeoApparelColors>true</ignoreIdeoApparelColors>
+		<favoriteColor MayRequire="Ludeon.RimWorld.Ideology">Black</favoriteColor>
+		<initialWillRange>0~0</initialWillRange>
+		<initialResistanceRange>0~2</initialResistanceRange>
+		<humanPregnancyChance>0</humanPregnancyChance>
+		<skills>
+			<li>
+				<skill>Shooting</skill>
+				<range>8~16</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+</Defs>

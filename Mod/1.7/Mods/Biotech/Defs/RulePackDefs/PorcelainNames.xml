@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<RulePackDef Name="MGC_NamerPorcelainBase" Abstract="True">
+		<rulePack>
+			<rulesStrings>
+				<li>r_name(p=3)->[given] '[serial]' [line]</li>
+				<li>r_name->[serial] '[given]' [line]</li>
+
+				<li>serial->[prefix]-[d][d][d]</li>
+				<li>serial(p=0.4)->[prefix]-[d][d]</li>
+				<li>serial(p=0.3)->[prefix][d]-[d][d][d]</li>
+
+				<li>d->0</li>
+				<li>d->1</li>
+				<li>d->2</li>
+				<li>d->3</li>
+				<li>d->4</li>
+				<li>d->5</li>
+				<li>d->6</li>
+				<li>d->7</li>
+				<li>d->8</li>
+				<li>d->9</li>
+
+				<li>line->Bisque</li>
+				<li>line->Celadon</li>
+				<li>line->Kaolin</li>
+				<li>line->Parian</li>
+				<li>line->Faience</li>
+				<li>line->Majolica</li>
+				<li>line->Stoneware</li>
+				<li>line->Jasper</li>
+				<li>line->Raku</li>
+				<li>line->Glaze</li>
+				<li>line->Biscuit</li>
+				<li>line->Eggshell</li>
+				<li>line->Creamware</li>
+				<li>line->Bone</li>
+
+				<li>given->Lily</li>
+				<li>given->Dolly</li>
+				<li>given->Clara</li>
+				<li>given->Olympia</li>
+				<li>given->Pearl</li>
+				<li>given->Ivory</li>
+				<li>given->Bijou</li>
+				<li>given->Poppet</li>
+				<li>given->Mimi</li>
+				<li>given->Lotte</li>
+				<li>given->Cherie</li>
+				<li>given->Alice</li>
+				<li>given->Dot</li>
+				<li>given->Penny</li>
+				<li>given->Belle</li>
+				<li>given->Daisy</li>
+				<li>given->Violet</li>
+				<li>given->Rosie</li>
+				<li>given->Mabel</li>
+				<li>given->Odette</li>
+				<li>given->Coco</li>
+				<li>given->Lulu</li>
+				<li>given->Babette</li>
+				<li>given->Annie</li>
+				<li>given->Hazel</li>
+				<li>given->Junie</li>
+				<li>given->Pixie</li>
+				<li>given->Maisie</li>
+			</rulesStrings>
+		</rulePack>
+	</RulePackDef>
+
+	<RulePackDef ParentName="MGC_NamerPorcelainBase">
+		<defName>MGC_NamerPorcelainServant</defName>
+		<rulePack>
+			<rulesStrings>
+				<li>prefix->HS</li>
+				<li>prefix->MD</li>
+				<li>prefix->DS</li>
+				<li>prefix->CN</li>
+				<li>given->Tea</li>
+				<li>given->Honey</li>
+				<li>given->Sugar</li>
+				<li>given->Button</li>
+			</rulesStrings>
+		</rulePack>
+	</RulePackDef>
+
+	<RulePackDef ParentName="MGC_NamerPorcelainBase">
+		<defName>MGC_NamerPorcelainCombat</defName>
+		<rulePack>
+			<rulesStrings>
+				<li>prefix->CU</li>
+				<li>prefix->MX</li>
+				<li>prefix->SR</li>
+				<li>prefix->AT</li>
+				<li>given->Thistle</li>
+				<li>given->Rook</li>
+				<li>given->Vesper</li>
+				<li>given->Wren</li>
+			</rulesStrings>
+		</rulePack>
+	</RulePackDef>
+
+</Defs>

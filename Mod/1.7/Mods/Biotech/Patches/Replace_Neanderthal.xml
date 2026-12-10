@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/XenotypeDef[defName="Neanderthal"]</xpath>
+		<value>
+			<li Class="BigAndSmall.XenotypeExtension">
+				<setRace>MGC_Gargoyle</setRace>
+				<forceRace>true</forceRace>
+			</li>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/XenotypeDef[defName="Neanderthal"]/label</xpath>
+		<value><label>gargoyle</label></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/XenotypeDef[defName="Neanderthal"]/description</xpath>
+		<value><description>Gargoyles are stone-skinned girls with horns, wings and a tail. They're really hard to hurt: blades and blows bounce off, fire barely does anything and they almost never get sick. They're also slow, slow to learn, have no patience for books, art or talking, and they get aggressive.\n\nSomething ancient carved the first ones to guard temples and tombs, long before people showed up. Whoever made them is gone, but they're still out there guarding old ruins.</description></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/XenotypeDef[defName="Neanderthal"]/descriptionShort</xpath>
+		<value><descriptionShort>Stone-skinned girls with horns, wings and a tail. Really hard to hurt, resist fire and disease, hit hard. Slow, slow learners, bad at intellectual, social and art, and aggressive.</descriptionShort></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/FactionDef[defName="TribeRoughNeanderthal"]/label</xpath>
+		<value><label>fierce gargoyle tribe</label></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/FactionDef[defName="TribeRoughNeanderthal"]/description</xpath>
+		<value><description>A territorial gargoyle tribe. They'll trade, but that's about it, and they'll cave your skull in if they think you're a threat. They don't have much tech, but they take a ridiculous amount of damage before they go down.\n\nNobody knows who carved their first ancestors. Not even them.</description></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/FactionDef[defName="TribeRoughNeanderthal"]/pawnSingular</xpath>
+		<value><pawnSingular>gargoyle</pawnSingular></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/FactionDef[defName="TribeRoughNeanderthal"]/pawnsPlural</xpath>
+		<value><pawnsPlural>gargoyles</pawnsPlural></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/FactionDef[defName="TribeRoughNeanderthal"]/dialogFactionGreetingHostile</xpath>
+		<value><dialogFactionGreetingHostile>MGC_GargoyleFactionGreetingHostile</dialogFactionGreetingHostile></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/FactionDef[defName="TribeRoughNeanderthal"]/dialogFactionGreetingHostileAppreciative</xpath>
+		<value><dialogFactionGreetingHostileAppreciative>MGC_GargoyleFactionGreetingHostileAppreciative</dialogFactionGreetingHostileAppreciative></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/FactionDef[defName="TribeRoughNeanderthal"]/dialogFactionGreetingWary</xpath>
+		<value><dialogFactionGreetingWary>MGC_GargoyleFactionGreetingWary</dialogFactionGreetingWary></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/FactionDef[defName="TribeRoughNeanderthal"]/dialogFactionGreetingWarm</xpath>
+		<value><dialogFactionGreetingWarm>MGC_GargoyleFactionGreetingWarm</dialogFactionGreetingWarm></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/XenotypeDef[defName="Neanderthal"]/genes</xpath>
+		<value>
+			<genes>
+				<li>MeleeDamage_Strong</li>
+				<li>Robust</li>
+				<li>Immunity_Strong</li>
+				<li>Aggression_Aggressive</li>
+				<li>AptitudePoor_Intellectual</li>
+				<li>AptitudePoor_Social</li>
+				<li>AptitudePoor_Artistic</li>
+				<li>AptitudePoor_Shooting</li>
+				<li>Learning_Slow</li>
+				<li>MoveSpeed_Slow</li>
+				<li>Pain_Reduced</li>
+				<li>MinTemp_SmallDecrease</li>
+				<li>MaxTemp_SmallIncrease</li>
+				<li>FireResistant</li>
+				<li>ToxResist_Partial</li>
+				<li>MGC_RaceGene_Gargoyle</li>
+			</genes>
+		</value>
+	</Operation>
+</Patch>

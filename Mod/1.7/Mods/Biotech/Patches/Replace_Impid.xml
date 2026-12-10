@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/XenotypeDef[defName="Impid"]</xpath>
+		<value>
+			<li Class="BigAndSmall.XenotypeExtension">
+				<setRace>MGC_Salamander</setRace>
+				<forceRace>true</forceRace>
+			</li>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/XenotypeDef[defName="Impid"]/label</xpath>
+		<value><label>salamander</label></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/XenotypeDef[defName="Impid"]/description</xpath>
+		<value><description>Salamanders are lizard girls from the desert who breathe fire. They're fast, fine in the heat, shrug off fire and can spew flames. Outside the desert they struggle though. They're terrible at farming, weak up close and quick to start fights.\n\nOutlanders call them dustrunners. A salamander raid usually means a lot of fire, really fast.</description></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/XenotypeDef[defName="Impid"]/descriptionShort</xpath>
+		<value><descriptionShort>Fire-breathing desert lizard girls. Fast, spew fire, resist flames and heat. Good at range, weak up close, hot-tempered, bad at farming and sickly.</descriptionShort></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/XenotypeDef[defName="Impid"]/genes</xpath>
+		<value>
+			<genes>
+				<li>FireSpew</li>
+				<li>MoveSpeed_Quick</li>
+				<li>FireResistant</li>
+				<li>MaxTemp_LargeIncrease</li>
+				<li>MinTemp_SmallIncrease</li>
+				<li>Immunity_Weak</li>
+				<li>WoundHealing_Slow</li>
+				<li>AptitudePoor_Plants</li>
+				<li>AptitudePoor_Animals</li>
+				<li>MeleeDamage_Weak</li>
+				<li>Aggression_Aggressive</li>
+				<li>MGC_RaceGene_Salamander</li>
+			</genes>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs//xenotypeChances[Impid="999"]</xpath>
+		<value><MGC_Fennec>999</MGC_Fennec></value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs//xenotypeChances[Impid and Impid!="999"]</xpath>
+		<value><MGC_Fennec>0.025</MGC_Fennec></value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/XenotypeDef/doubleXenotypeChances[Impid]</xpath>
+		<value><MGC_Fennec>0.02</MGC_Fennec></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/FactionDef[defName="TribeSavageImpid"]/label</xpath>
+		<value><label>savage dune tribe</label></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/FactionDef[defName="TribeSavageImpid"]/description</xpath>
+		<value><description>A nasty tribe of salamanders and fennecs who don't want to get along with anyone. The salamanders burn everything down and the fennecs shoot whoever runs.\n\nThey've been here forever and nobody remembers where they came from.</description></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/FactionDef[defName="TribeSavageImpid"]/pawnSingular</xpath>
+		<value><pawnSingular>dune girl</pawnSingular></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/FactionDef[defName="TribeSavageImpid"]/pawnsPlural</xpath>
+		<value><pawnsPlural>dune girls</pawnsPlural></value>
+	</Operation>
+</Patch>

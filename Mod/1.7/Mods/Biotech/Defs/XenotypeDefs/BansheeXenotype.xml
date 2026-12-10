@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<XenotypeDef>
+		<defName>MGC_Banshee</defName>
+		<label>banshee</label>
+		<description>Nobody is born a banshee. Some women just wake up one day able to hear it when someone in their family is about to die, sometimes days before it happens. After that they're pale, they barely sleep, they see fine in the dark and they can't really switch the psychic stuff off anymore.\n\nOld folk tales say banshees only show up to mourn. The ones in the Keening got sick of that, so now they show up with a revolver and a bag of medicine instead. They're crack shots and good doctors, but they're bad company, a bit gloomy and they burn easy in the sun.\n\nIt doesn't pass down to kids. It's not that kind of thing.</description>
+		<descriptionShort>Pale women who can hear their family's deaths coming. Great shots and doctors, barely sleep, see in the dark and are psychically sensitive, but gloomy, bad at social and sun sensitive.</descriptionShort>
+		<iconPath>UI/Icons/Xenotypes/Sanguophage</iconPath>
+		<inheritable>false</inheritable>
+		<factionlessGenerationWeight>0</factionlessGenerationWeight>
+		<genes>
+			<li>LowSleep</li>
+			<li>DarkVision</li>
+			<li>AptitudeStrong_Shooting</li>
+			<li>AptitudeStrong_Medicine</li>
+			<li>PsychicAbility_Enhanced</li>
+			<li>AptitudePoor_Social</li>
+			<li>Mood_Pessimist</li>
+			<li>UVSensitivity_Mild</li>
+		</genes>
+		<modExtensions>
+			<li Class="BigAndSmall.XenotypeExtension">
+				<setRace>MGC_Banshee</setRace>
+				<forceRace>true</forceRace>
+			</li>
+		</modExtensions>
+	</XenotypeDef>
+</Defs>

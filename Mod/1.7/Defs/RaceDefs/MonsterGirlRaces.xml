@@ -1,0 +1,889 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<HediffDef ParentName="BS_DefaultRaceTracker">
+		<defName>MGC_Yttakin_Race</defName>
+		<label>wolfkin</label>
+		<description>Wolf girl with fluffy ears and a fluffy tail.</description>
+		<defaultLabelColor>(0.75, 0.8, 0.9)</defaultLabelColor>
+		<comps>
+			<li Class="BigAndSmall.CompProperties_Race">
+				<canSwapAwayFrom>true</canSwapAwayFrom>
+				<bodyDefOverride>Male</bodyDefOverride>
+				<bodyDefOverride_Female>Female</bodyDefOverride_Female>
+			</li>
+		</comps>
+		<renderNodeProperties>
+			<li>
+				<debugLabel>Wolf ears</debugLabel>
+				<nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
+				<workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
+				<texPath>Things/Pawn/BodyParts/Yttakin/Ears</texPath>
+				<parentTagDef>Head</parentTagDef>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<colorType>Hair</colorType>
+				<drawData>
+					<defaultData>
+						<layer>70</layer>
+					</defaultData>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+	</HediffDef>
+
+	<ThingDef ParentName="Human" BS_Alt="ThingDef_AlienRace">
+		<defName>MGC_Yttakin</defName>
+		<label>wolfkin</label>
+		<description>Wolf girl with fluffy ears and a fluffy tail.</description>
+		<race>
+			<body>BS_HumanoidWithTail_Body</body>
+		</race>
+		<modExtensions>
+			<li Class="BigAndSmall.RaceExtension">
+				<raceHediff>MGC_Yttakin_Race</raceHediff>
+				<femaleGenderChance>1</femaleGenderChance>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<HediffDef ParentName="BS_DefaultRaceTracker">
+		<defName>MGC_Goblin_Race</defName>
+		<label>goblin</label>
+		<description>Little green goblin girl with long pointy ears.</description>
+		<defaultLabelColor>(0.65, 0.75, 0.4)</defaultLabelColor>
+		<stages Inherit="False">
+			<li>
+				<statOffsets>
+					<SM_Cosmetic_BodySizeOffset>-0.2</SM_Cosmetic_BodySizeOffset>
+				</statOffsets>
+			</li>
+		</stages>
+		<comps>
+			<li Class="BigAndSmall.CompProperties_Race">
+				<canSwapAwayFrom>true</canSwapAwayFrom>
+				<bodyDefOverride>Male</bodyDefOverride>
+				<bodyDefOverride_Female>Female</bodyDefOverride_Female>
+				<skinColorOverride>
+					<li>(169, 182, 108)</li>
+				</skinColorOverride>
+			</li>
+		</comps>
+		<renderNodeProperties>
+			<li>
+				<debugLabel>Goblin ears</debugLabel>
+				<nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
+				<workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
+				<texPath>Things/Pawn/BodyParts/Goblin/Ears</texPath>
+				<parentTagDef>Head</parentTagDef>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<colorType>Skin</colorType>
+				<useSkinShader>true</useSkinShader>
+				<useRottenColor>true</useRottenColor>
+				<drawData>
+					<defaultData>
+						<layer>70</layer>
+					</defaultData>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+	</HediffDef>
+
+	<ThingDef ParentName="Human" BS_Alt="ThingDef_AlienRace">
+		<defName>MGC_Goblin</defName>
+		<label>goblin</label>
+		<description>Little green goblin girl with long pointy ears.</description>
+		<modExtensions>
+			<li Class="BigAndSmall.RaceExtension">
+				<raceHediff>MGC_Goblin_Race</raceHediff>
+				<femaleGenderChance>1</femaleGenderChance>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<HediffDef ParentName="BS_DefaultRaceTracker">
+		<defName>MGC_Sporeling_Race</defName>
+		<label>sporeling</label>
+		<description>Pale, quiet mushroom girl who lives underground.</description>
+		<defaultLabelColor>(0.85, 0.45, 0.45)</defaultLabelColor>
+		<comps>
+			<li Class="BigAndSmall.CompProperties_Race">
+				<canSwapAwayFrom>true</canSwapAwayFrom>
+				<bodyDefOverride>Male</bodyDefOverride>
+				<bodyDefOverride_Female>Female</bodyDefOverride_Female>
+				<skinColorOverride>
+					<li>(200, 200, 200)</li>
+				</skinColorOverride>
+				<hairColorOverride>
+					<li>(185, 40, 40)</li>
+					<li>(240, 235, 225)</li>
+					<li>(240, 235, 225)</li> <!-- dummy, b&s never picks the last one -->
+				</hairColorOverride>
+			</li>
+		</comps>
+		<renderNodeProperties>
+			<li>
+				<debugLabel>Mushroom cap</debugLabel>
+				<nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
+				<workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
+				<texPath>Things/Pawn/BodyParts/Sporeling/MushroomCap</texPath>
+				<parentTagDef>Head</parentTagDef>
+				<skipFlag>Hair</skipFlag>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<shaderTypeDef>CutoutComplex</shaderTypeDef>
+				<colorType>Hair</colorType>
+				<useSkinShader>false</useSkinShader>
+				<drawData>
+					<defaultData>
+						<layer>75</layer>
+					</defaultData>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+	</HediffDef>
+
+	<ThingDef ParentName="Human" BS_Alt="ThingDef_AlienRace">
+		<defName>MGC_Sporeling</defName>
+		<label>sporeling</label>
+		<description>Pale, quiet mushroom girl who lives underground.</description>
+		<modExtensions>
+			<li Class="BigAndSmall.RaceExtension">
+				<raceHediff>MGC_Sporeling_Race</raceHediff>
+				<femaleGenderChance>1</femaleGenderChance>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<HediffDef ParentName="BS_DefaultRaceTracker">
+		<defName>MGC_Arachne_Race</defName>
+		<label>arachne</label>
+		<description>Spider girl. Eight legs and really good hands.</description>
+		<defaultLabelColor>(0.7, 0.55, 0.85)</defaultLabelColor>
+		<comps>
+			<li Class="BigAndSmall.CompProperties_Race">
+				<canSwapAwayFrom>true</canSwapAwayFrom>
+				<bodyDefOverride>Male</bodyDefOverride>
+				<bodyDefOverride_Female>Female</bodyDefOverride_Female>
+			</li>
+		</comps>
+		<renderNodeProperties>
+			<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
+				<nodeClass>BigAndSmall.PawnRenderNode_Ultimate</nodeClass>
+				<workerClass>BigAndSmall.PawnRenderNodeWorker_LazyCentaur</workerClass>
+				<parentTagDef>Body</parentTagDef>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<conditionalGraphics>
+					<replacementDef>BS_SpooderGraphicSetUpper</replacementDef>
+				</conditionalGraphics>
+				<drawSize>(1.1,1.1)</drawSize>
+				<drawData>
+					<bodyTypeScales>
+						<Fat>1.5</Fat> <Female>1.05</Female> <Hulk>1.1</Hulk> <Thin>0.9</Thin>
+						<Child MayRequire="Ludeon.RimWorld.Biotech">0.9</Child>
+						<Baby MayRequire="Ludeon.RimWorld.Biotech">0.75</Baby>
+					</bodyTypeScales>
+					<dataNorth> <offset>(0, 0.000, -0.3)</offset> <layer>89.5</layer> </dataNorth>
+					<dataSouth> <offset>(0, -0.000, -0.1)</offset> <layer>89.5</layer> </dataSouth>
+					<dataEast> <offset>(-0.27, 0.0, -0.2)</offset> <layer>89.5</layer> </dataEast>
+					<dataWest> <offset>(0.27, 0.0, -0.12)</offset> <layer>89.5</layer> </dataWest>
+				</drawData>
+			</li>
+			<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
+				<nodeClass>BigAndSmall.PawnRenderNode_Ultimate</nodeClass>
+				<workerClass>BigAndSmall.PawnRenderNodeWorker_LazyCentaur</workerClass>
+				<parentTagDef>Body</parentTagDef>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<conditionalGraphics>
+					<replacementDef>BS_SpooderGraphicSetUnder</replacementDef>
+				</conditionalGraphics>
+				<drawSize>(1.08,1.08)</drawSize>
+				<visibleFacing> <li>South</li> <li>North</li> </visibleFacing>
+				<drawData>
+					<bodyTypeScales>
+						<Fat>1.5</Fat> <Female>1.05</Female> <Hulk>1.1</Hulk> <Thin>0.95</Thin>
+						<Child MayRequire="Ludeon.RimWorld.Biotech">0.9</Child>
+						<Baby MayRequire="Ludeon.RimWorld.Biotech">0.75</Baby>
+					</bodyTypeScales>
+					<dataNorth> <offset>(0, 0.0001, -0.3)</offset> <layer>-1</layer> </dataNorth>
+					<dataSouth> <offset>(0, 0.000, -0.1)</offset> <layer>-4</layer> </dataSouth>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+		<modExtensions>
+			<li Class="BigAndSmall.PawnExtension">
+				<traitIcon>BS_Traits/spooder</traitIcon>
+				<canWalkOnCreep>true</canWalkOnCreep>
+				<renderCacheOff>true</renderCacheOff>
+				<bodyPosOffset>0.6</bodyPosOffset>
+			</li>
+			<li Class="BigAndSmall.HasCustomizableGraphics">
+				<tag><AbdomenGraphics/></tag>
+				<colorA>true</colorA>
+				<colorB>true</colorB>
+			</li>
+		</modExtensions>
+	</HediffDef>
+
+	<ThingDef ParentName="Human" BS_Alt="ThingDef_AlienRace">
+		<defName>MGC_Arachne</defName>
+		<label>arachne</label>
+		<description>Spider girl. Eight legs and really good hands.</description>
+		<race>
+			<body>BS_SpiderHybrid</body>
+			<bloodDef>Filth_BloodInsect</bloodDef>
+		</race>
+		<modExtensions>
+			<li Class="BigAndSmall.RaceExtension">
+				<raceHediff>MGC_Arachne_Race</raceHediff>
+				<femaleGenderChance>1</femaleGenderChance>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<HediffDef ParentName="BS_DefaultRaceTracker">
+		<defName>MGC_Oni_Race</defName>
+		<label>oni</label>
+		<description>Demon girl with big horns and a short temper.</description>
+		<defaultLabelColor>(0.9, 0.4, 0.35)</defaultLabelColor>
+		<comps>
+			<li Class="BigAndSmall.CompProperties_Race">
+				<canSwapAwayFrom>true</canSwapAwayFrom>
+				<bodyDefOverride>Male</bodyDefOverride>
+				<bodyDefOverride_Female>Female</bodyDefOverride_Female>
+				<skinColorOverride>
+					<li>(225, 120, 105)</li>
+					<li>(125, 155, 215)</li>
+					<li>(125, 155, 215)</li> <!-- dummy, b&s never picks the last one -->
+				</skinColorOverride>
+			</li>
+		</comps>
+		<renderNodeProperties>
+			<li>
+				<debugLabel>Oni horns</debugLabel>
+				<nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
+				<workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
+				<texPath>Things/Pawn/BodyParts/Oni/Horns</texPath>
+				<parentTagDef>Head</parentTagDef>
+				<skipFlag>Hair</skipFlag>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<drawData>
+					<defaultData>
+						<layer>70</layer>
+					</defaultData>
+					<dataNorth>
+						<layer>10</layer>
+					</dataNorth>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+	</HediffDef>
+
+	<ThingDef ParentName="Human" BS_Alt="ThingDef_AlienRace">
+		<defName>MGC_Oni</defName>
+		<label>oni</label>
+		<description>Demon girl with big horns and a short temper.</description>
+		<modExtensions>
+			<li Class="BigAndSmall.RaceExtension">
+				<raceHediff>MGC_Oni_Race</raceHediff>
+				<femaleGenderChance>1</femaleGenderChance>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<HediffDef ParentName="BS_DefaultRaceTracker">
+		<defName>MGC_Gargoyle_Race</defName>
+		<label>gargoyle</label>
+		<description>Stone girl with horns, wings and a tail. Really hard to hurt.</description>
+		<defaultLabelColor>(0.65, 0.68, 0.72)</defaultLabelColor>
+		<stages Inherit="False">
+			<li>
+				<statOffsets>
+					<ArmorRating_Sharp>0.2</ArmorRating_Sharp>
+					<ArmorRating_Blunt>0.2</ArmorRating_Blunt>
+				</statOffsets>
+			</li>
+		</stages>
+		<comps>
+			<li Class="BigAndSmall.CompProperties_Race">
+				<canSwapAwayFrom>true</canSwapAwayFrom>
+				<bodyDefOverride>Male</bodyDefOverride>
+				<bodyDefOverride_Female>Female</bodyDefOverride_Female>
+				<skinColorOverride>
+					<li>(165, 165, 170)</li>
+					<li>(115, 125, 140)</li>
+					<li>(205, 180, 145)</li>
+					<li>(140, 155, 128)</li>
+					<li>(140, 155, 128)</li> <!-- dummy, b&s never picks the last one -->
+				</skinColorOverride>
+			</li>
+		</comps>
+		<renderNodeProperties>
+			<li>
+				<debugLabel>Gargoyle horns</debugLabel>
+				<nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
+				<workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
+				<texPath>Things/Pawn/BodyParts/Gargoyle/Horns</texPath>
+				<parentTagDef>Head</parentTagDef>
+				<skipFlag>Hair</skipFlag>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<colorType>Skin</colorType>
+				<useSkinShader>true</useSkinShader>
+				<useRottenColor>true</useRottenColor>
+				<drawData>
+					<defaultData><layer>70</layer></defaultData>
+					<dataNorth><layer>10</layer></dataNorth>
+				</drawData>
+			</li>
+
+			<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
+				<debugLabel>Gargoyle tail</debugLabel>
+				<nodeClass>BigAndSmall.PawnRenderNode_Ultimate</nodeClass>
+				<parentTagDef>Body</parentTagDef>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<colorType>Skin</colorType>
+				<shader>Cutout</shader>
+				<conditionalGraphics>
+					<texturePaths><li>Things/Pawn/BodyParts/Gargoyle/Tail</li></texturePaths>
+					<colorA><skinColor>true</skinColor><useRottedColor>true</useRottedColor></colorA>
+					<alts>
+						<li>
+							<triggerBodyPart>
+								<li><bodyPartDef>Tail</bodyPartDef><partMissing>true</partMissing></li>
+							</triggerBodyPart>
+							<texturePaths><default>BS_Blank</default></texturePaths>
+						</li>
+					</alts>
+				</conditionalGraphics>
+				<drawData>
+					<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+					<defaultData><layer>-2</layer></defaultData>
+					<dataNorth><layer>90</layer></dataNorth>
+				</drawData>
+			</li>
+
+			<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
+				<debugLabel>Gargoyle wing (right, Front)</debugLabel>
+				<nodeClass>BigAndSmall.PawnRenderNode_Ultimate</nodeClass>
+				<workerClass>BigAndSmall.UltimateRenderNodeWorker</workerClass>
+				<parentTagDef>Body</parentTagDef>
+				<shader>BS_TransparentThreeColor</shader>
+				<conditionalGraphics>
+					<texturePaths><li>RaceDefaults/Wings/BS_FeatheredWingFront</li></texturePaths>
+					<colorA><skinColor>true</skinColor><brightness>0.8</brightness><useRottedColor>true</useRottedColor></colorA>
+					<colorB><skinColor>true</skinColor><brightness>0.8</brightness><useRottedColor>true</useRottedColor></colorB>
+					<alts>
+						<li>
+							<triggerBodyPart>
+								<li><bodyPartDef>BS_Wing</bodyPartDef><mirrored>false</mirrored><partMissing>true</partMissing></li>
+							</triggerBodyPart>
+							<texturePaths><default>BS_Blank</default></texturePaths>
+						</li>
+					</alts>
+				</conditionalGraphics>
+				<drawSize>(1.23,1.23)</drawSize>
+				<visibleFacing><li>South</li><li>East</li></visibleFacing>
+				<drawData>
+					<defaultData><layer>92</layer></defaultData>
+				</drawData>
+			</li>
+			<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
+				<debugLabel>Gargoyle wing (right, Inner)</debugLabel>
+				<nodeClass>BigAndSmall.PawnRenderNode_Ultimate</nodeClass>
+				<workerClass>BigAndSmall.UltimateRenderNodeWorker</workerClass>
+				<parentTagDef>Body</parentTagDef>
+				<shader>BS_TransparentThreeColor</shader>
+				<conditionalGraphics>
+					<texturePaths><li>RaceDefaults/Wings/BS_FeatheredWing</li></texturePaths>
+					<colorA><skinColor>true</skinColor><useRottedColor>true</useRottedColor></colorA>
+					<colorB><skinColor>true</skinColor><brightness>0.95</brightness><useRottedColor>true</useRottedColor></colorB>
+					<alts>
+						<li>
+							<triggerBodyPart>
+								<li><bodyPartDef>BS_Wing</bodyPartDef><mirrored>false</mirrored><partMissing>true</partMissing></li>
+							</triggerBodyPart>
+							<texturePaths><default>BS_Blank</default></texturePaths>
+						</li>
+					</alts>
+				</conditionalGraphics>
+				<drawSize>(1.23,1.23)</drawSize>
+				<visibleFacing><li>South</li><li>East</li><li>North</li></visibleFacing>
+				<drawData>
+					<defaultData><layer>-1</layer></defaultData>
+					<dataNorth><layer>92</layer><flip>true</flip></dataNorth>
+				</drawData>
+			</li>
+			<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
+				<debugLabel>Gargoyle wing (right, Back)</debugLabel>
+				<nodeClass>BigAndSmall.PawnRenderNode_Ultimate</nodeClass>
+				<workerClass>BigAndSmall.UltimateRenderNodeWorker</workerClass>
+				<parentTagDef>Body</parentTagDef>
+				<shader>BS_TransparentThreeColor</shader>
+				<conditionalGraphics>
+					<texturePaths><li>RaceDefaults/Wings/BS_FeatheredWingBack</li></texturePaths>
+					<colorA><skinColor>true</skinColor><brightness>0.95</brightness><useRottedColor>true</useRottedColor></colorA>
+					<colorB><skinColor>true</skinColor><brightness>0.8</brightness><useRottedColor>true</useRottedColor></colorB>
+					<alts>
+						<li>
+							<triggerBodyPart>
+								<li><bodyPartDef>BS_Wing</bodyPartDef><mirrored>false</mirrored><partMissing>true</partMissing></li>
+							</triggerBodyPart>
+							<texturePaths><default>BS_Blank</default></texturePaths>
+						</li>
+					</alts>
+				</conditionalGraphics>
+				<drawSize>(1.23,1.23)</drawSize>
+				<visibleFacing><li>West</li></visibleFacing>
+				<drawData>
+					<defaultData><layer>-2</layer></defaultData>
+					<dataEast><flip>true</flip></dataEast>
+				</drawData>
+			</li>
+			<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
+				<debugLabel>Gargoyle wing (left, Front)</debugLabel>
+				<nodeClass>BigAndSmall.PawnRenderNode_Ultimate</nodeClass>
+				<workerClass>BigAndSmall.UltimateRenderNodeWorker</workerClass>
+				<parentTagDef>Body</parentTagDef>
+				<shader>BS_TransparentThreeColor</shader>
+				<conditionalGraphics>
+					<texturePaths><li>RaceDefaults/Wings/BS_FeatheredWingFront</li></texturePaths>
+					<colorA><skinColor>true</skinColor><brightness>0.8</brightness><useRottedColor>true</useRottedColor></colorA>
+					<colorB><skinColor>true</skinColor><brightness>0.8</brightness><useRottedColor>true</useRottedColor></colorB>
+					<alts>
+						<li>
+							<triggerBodyPart>
+								<li><bodyPartDef>BS_Wing</bodyPartDef><mirrored>true</mirrored><partMissing>true</partMissing></li>
+							</triggerBodyPart>
+							<texturePaths><default>BS_Blank</default></texturePaths>
+						</li>
+					</alts>
+				</conditionalGraphics>
+				<drawSize>(1.23,1.23)</drawSize>
+				<visibleFacing><li>South</li><li>West</li></visibleFacing>
+				<drawData>
+					<defaultData><layer>92</layer></defaultData>
+					<dataNorth><layer>91</layer><flip>true</flip></dataNorth>
+					<dataSouth><layer>92</layer><flip>true</flip></dataSouth>
+				</drawData>
+			</li>
+			<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
+				<debugLabel>Gargoyle wing (left, Inner)</debugLabel>
+				<nodeClass>BigAndSmall.PawnRenderNode_Ultimate</nodeClass>
+				<workerClass>BigAndSmall.UltimateRenderNodeWorker</workerClass>
+				<parentTagDef>Body</parentTagDef>
+				<shader>BS_TransparentThreeColor</shader>
+				<conditionalGraphics>
+					<texturePaths><li>RaceDefaults/Wings/BS_FeatheredWing</li></texturePaths>
+					<colorA><skinColor>true</skinColor><useRottedColor>true</useRottedColor></colorA>
+					<colorB><skinColor>true</skinColor><brightness>0.95</brightness><useRottedColor>true</useRottedColor></colorB>
+					<alts>
+						<li>
+							<triggerBodyPart>
+								<li><bodyPartDef>BS_Wing</bodyPartDef><mirrored>true</mirrored><partMissing>true</partMissing></li>
+							</triggerBodyPart>
+							<texturePaths><default>BS_Blank</default></texturePaths>
+						</li>
+					</alts>
+				</conditionalGraphics>
+				<drawSize>(1.23,1.23)</drawSize>
+				<visibleFacing><li>West</li><li>South</li><li>North</li></visibleFacing>
+				<drawData>
+					<defaultData><layer>-1</layer></defaultData>
+					<dataSouth><layer>-1</layer><flip>true</flip></dataSouth>
+					<dataNorth><layer>92</layer><flip>false</flip></dataNorth>
+				</drawData>
+			</li>
+			<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
+				<debugLabel>Gargoyle wing (left, Back)</debugLabel>
+				<nodeClass>BigAndSmall.PawnRenderNode_Ultimate</nodeClass>
+				<workerClass>BigAndSmall.UltimateRenderNodeWorker</workerClass>
+				<parentTagDef>Body</parentTagDef>
+				<shader>BS_TransparentThreeColor</shader>
+				<conditionalGraphics>
+					<texturePaths><li>RaceDefaults/Wings/BS_FeatheredWingBack</li></texturePaths>
+					<colorA><skinColor>true</skinColor><brightness>0.95</brightness><useRottedColor>true</useRottedColor></colorA>
+					<colorB><skinColor>true</skinColor><brightness>0.8</brightness><useRottedColor>true</useRottedColor></colorB>
+					<alts>
+						<li>
+							<triggerBodyPart>
+								<li><bodyPartDef>BS_Wing</bodyPartDef><mirrored>true</mirrored><partMissing>true</partMissing></li>
+							</triggerBodyPart>
+							<texturePaths><default>BS_Blank</default></texturePaths>
+						</li>
+					</alts>
+				</conditionalGraphics>
+				<drawSize>(1.23,1.23)</drawSize>
+				<visibleFacing><li>East</li></visibleFacing>
+				<drawData>
+					<defaultData><layer>-2</layer></defaultData>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+	</HediffDef>
+
+	<ThingDef ParentName="Human" BS_Alt="ThingDef_AlienRace">
+		<defName>MGC_Gargoyle</defName>
+		<label>gargoyle</label>
+		<description>Stone girl with horns, wings and a tail. Really hard to hurt.</description>
+		<race>
+			<body>MGC_Gargoyle_Body</body>
+		</race>
+		<modExtensions>
+			<li Class="BigAndSmall.RaceExtension">
+				<raceHediff>MGC_Gargoyle_Race</raceHediff>
+				<femaleGenderChance>1</femaleGenderChance>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<HediffDef ParentName="BS_DefaultRaceTracker">
+		<defName>MGC_Salamander_Race</defName>
+		<label>salamander</label>
+		<description>Lizard girl from the desert. Fast and easy to piss off.</description>
+		<defaultLabelColor>(1.0, 0.55, 0.25)</defaultLabelColor>
+		<comps>
+			<li Class="BigAndSmall.CompProperties_Race">
+				<canSwapAwayFrom>true</canSwapAwayFrom>
+				<bodyDefOverride>Male</bodyDefOverride>
+				<bodyDefOverride_Female>Female</bodyDefOverride_Female>
+				<skinColorOverride>
+					<li>(240, 205, 140)</li>
+					<li>(235, 150, 90)</li>
+					<li>(205, 90, 65)</li>
+					<li>(205, 90, 65)</li>   <!-- dummy, b&s never picks the last one -->
+				</skinColorOverride>
+				<hairColorOverride>
+					<li>(205, 65, 35)</li>
+					<li>(240, 140, 45)</li>
+					<li>(240, 140, 45)</li>  <!-- dummy, b&s never picks the last one -->
+				</hairColorOverride>
+			</li>
+		</comps>
+		<renderNodeProperties>
+			<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
+				<debugLabel>Salamander tail</debugLabel>
+				<nodeClass>BigAndSmall.PawnRenderNode_Ultimate</nodeClass>
+				<parentTagDef>Body</parentTagDef>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<shader>Cutout</shader>
+				<conditionalGraphics>
+					<texturePaths><li>Things/Pawn/BodyParts/Salamander/Tail</li></texturePaths>
+					<colorA><skinColor>true</skinColor><useRottedColor>true</useRottedColor></colorA>
+					<alts>
+						<li>
+							<triggerBodyPart>
+								<li><bodyPartDef>Tail</bodyPartDef><partMissing>true</partMissing></li>
+							</triggerBodyPart>
+							<texturePaths><default>BS_Blank</default></texturePaths>
+						</li>
+					</alts>
+				</conditionalGraphics>
+				<drawData>
+					<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+					<defaultData><layer>-2</layer></defaultData>
+					<dataNorth><layer>90</layer></dataNorth>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+	</HediffDef>
+
+	<ThingDef ParentName="Human" BS_Alt="ThingDef_AlienRace">
+		<defName>MGC_Salamander</defName>
+		<label>salamander</label>
+		<description>Lizard girl from the desert. Fast and easy to piss off.</description>
+		<race>
+			<body>BS_HumanoidWithTail_Body</body>
+		</race>
+		<modExtensions>
+			<li Class="BigAndSmall.RaceExtension">
+				<raceHediff>MGC_Salamander_Race</raceHediff>
+				<femaleGenderChance>1</femaleGenderChance>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<HediffDef ParentName="BS_DefaultRaceTracker">
+		<defName>MGC_Fennec_Race</defName>
+		<label>fennec</label>
+		<description>Desert fox girl with huge ears. Fast and skittish.</description>
+		<defaultLabelColor>(0.95, 0.8, 0.55)</defaultLabelColor>
+		<comps>
+			<li Class="BigAndSmall.CompProperties_Race">
+				<canSwapAwayFrom>true</canSwapAwayFrom>
+				<bodyDefOverride>Male</bodyDefOverride>
+				<bodyDefOverride_Female>Female</bodyDefOverride_Female>
+				<hairColorOverride>
+					<li>(240, 220, 175)</li>
+					<li>(220, 175, 115)</li>
+					<li>(225, 150, 90)</li>
+					<li>(225, 150, 90)</li>  <!-- dummy, b&s never picks the last one -->
+				</hairColorOverride>
+			</li>
+		</comps>
+		<renderNodeProperties>
+			<li>
+				<debugLabel>Fennec ears</debugLabel>
+				<nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
+				<workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
+				<texPath>Things/Pawn/BodyParts/Fennec/Ears</texPath>
+				<parentTagDef>Head</parentTagDef>
+				<skipFlag>Hair</skipFlag>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<colorType>Hair</colorType>
+				<drawData>
+					<defaultData><layer>70</layer></defaultData>
+				</drawData>
+			</li>
+
+			<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
+				<debugLabel>Fennec tail</debugLabel>
+				<nodeClass>BigAndSmall.PawnRenderNode_Ultimate</nodeClass>
+				<parentTagDef>Body</parentTagDef>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<shader>Cutout</shader>
+				<conditionalGraphics>
+					<texturePaths><li>Things/Pawn/BodyParts/Fennec/Tail</li></texturePaths>
+					<colorA><hairColor>true</hairColor><useRottedColor>true</useRottedColor></colorA>
+					<alts>
+						<li>
+							<triggerBodyPart>
+								<li><bodyPartDef>Tail</bodyPartDef><partMissing>true</partMissing></li>
+							</triggerBodyPart>
+							<texturePaths><default>BS_Blank</default></texturePaths>
+						</li>
+					</alts>
+				</conditionalGraphics>
+				<drawData>
+					<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+					<defaultData><layer>-2</layer></defaultData>
+					<dataNorth><layer>90</layer></dataNorth>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+	</HediffDef>
+
+	<ThingDef ParentName="Human" BS_Alt="ThingDef_AlienRace">
+		<defName>MGC_Fennec</defName>
+		<label>fennec</label>
+		<description>Desert fox girl with huge ears. Fast and skittish.</description>
+		<race>
+			<body>BS_HumanoidWithTail_Body</body>
+		</race>
+		<modExtensions>
+			<li Class="BigAndSmall.RaceExtension">
+				<raceHediff>MGC_Fennec_Race</raceHediff>
+				<femaleGenderChance>1</femaleGenderChance>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<HediffDef ParentName="BS_DefaultRaceTracker">
+		<defName>MGC_Slime_Race</defName>
+		<label>slime</label>
+		<description>Gooey slime girl. Loves toxic waste, never gets sick.</description>
+		<defaultLabelColor>(0.5, 0.9, 0.35)</defaultLabelColor>
+		<comps>
+			<li Class="BigAndSmall.CompProperties_Race">
+				<canSwapAwayFrom>true</canSwapAwayFrom>
+				<bodyDefOverride>Male</bodyDefOverride>
+				<bodyDefOverride_Female>Female</bodyDefOverride_Female>
+				<hairColorOverride>
+					<li>(125, 220, 85)</li>
+					<li>(215, 230, 75)</li>
+					<li>(80, 205, 185)</li>
+					<li>(170, 115, 220)</li>
+					<li>(240, 135, 190)</li>
+					<li>(240, 135, 190)</li> <!-- dummy, b&s never picks the last one -->
+				</hairColorOverride>
+				<skinIsHairColor>true</skinIsHairColor>
+			</li>
+			<li Class="MGConversion.HediffCompProperties_DropOnDeath">
+				<thing>MGC_SlimeGel</thing>
+				<count>20~35</count>
+			</li>
+		</comps>
+		<modExtensions>
+			<li Class="BigAndSmall.PawnExtension">
+				<traitIcon>BS_Traits/slime</traitIcon>
+				<isAmorphous>true</isAmorphous>
+			</li>
+		</modExtensions>
+	</HediffDef>
+
+	<ThingDef ParentName="Human" BS_Alt="ThingDef_AlienRace">
+		<defName>MGC_Slime</defName>
+		<label>slime</label>
+		<description>Gooey slime girl. Loves toxic waste, never gets sick.</description>
+		<modExtensions>
+			<li Class="BigAndSmall.RaceExtension">
+				<raceHediff>MGC_Slime_Race</raceHediff>
+				<femaleGenderChance>1</femaleGenderChance>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<HediffDef ParentName="BS_DefaultRaceTracker">
+		<defName>MGC_MoonRabbit_Race</defName>
+		<label>moon rabbit</label>
+		<description>Bunny girl from the moon (supposedly).</description>
+		<defaultLabelColor>(0.8, 0.8, 1.0)</defaultLabelColor>
+		<comps>
+			<li Class="BigAndSmall.CompProperties_Race">
+				<canSwapAwayFrom>true</canSwapAwayFrom>
+				<bodyDefOverride>Male</bodyDefOverride>
+				<bodyDefOverride_Female>Female</bodyDefOverride_Female>
+				<hairColorOverride>
+					<li>(240, 240, 245)</li>
+					<li>(195, 200, 215)</li>
+					<li>(205, 190, 235)</li>
+					<li>(240, 225, 170)</li>
+					<li>(240, 225, 170)</li> <!-- dummy, b&s never picks the last one -->
+				</hairColorOverride>
+			</li>
+		</comps>
+		<renderNodeProperties>
+			<li>
+				<debugLabel>Moon rabbit ears</debugLabel>
+				<nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
+				<workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
+				<texPath>Things/Pawn/BodyParts/MoonRabbit/Ears</texPath>
+				<parentTagDef>Head</parentTagDef>
+				<skipFlag>Hair</skipFlag>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<colorType>Hair</colorType>
+				<drawData>
+					<defaultData><layer>70</layer></defaultData>
+				</drawData>
+			</li>
+
+			<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
+				<debugLabel>Moon rabbit tail</debugLabel>
+				<nodeClass>BigAndSmall.PawnRenderNode_Ultimate</nodeClass>
+				<parentTagDef>Body</parentTagDef>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<shader>Cutout</shader>
+				<conditionalGraphics>
+					<texturePaths><li>Things/Pawn/BodyParts/MoonRabbit/Tail</li></texturePaths>
+					<colorA><hairColor>true</hairColor><useRottedColor>true</useRottedColor></colorA>
+					<alts>
+						<li>
+							<triggerBodyPart>
+								<li><bodyPartDef>Tail</bodyPartDef><partMissing>true</partMissing></li>
+							</triggerBodyPart>
+							<texturePaths><default>BS_Blank</default></texturePaths>
+						</li>
+					</alts>
+				</conditionalGraphics>
+				<drawData>
+					<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+					<defaultData><layer>-2</layer></defaultData>
+					<dataNorth><layer>90</layer></dataNorth>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+	</HediffDef>
+
+	<ThingDef ParentName="Human" BS_Alt="ThingDef_AlienRace">
+		<defName>MGC_MoonRabbit</defName>
+		<label>moon rabbit</label>
+		<description>Bunny girl from the moon (supposedly).</description>
+		<race>
+			<body>BS_HumanoidWithTail_Body</body>
+		</race>
+		<modExtensions>
+			<li Class="BigAndSmall.RaceExtension">
+				<raceHediff>MGC_MoonRabbit_Race</raceHediff>
+				<femaleGenderChance>1</femaleGenderChance>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<HediffDef ParentName="BS_DefaultRaceTracker">
+		<defName>MGC_Cowgirl_Race</defName>
+		<label>cow girl</label>
+		<description>Cow girl with floppy ears, little horns and a tail. Calm and sturdy.</description>
+		<defaultLabelColor>(0.85, 0.75, 0.65)</defaultLabelColor>
+		<comps>
+			<li Class="BigAndSmall.CompProperties_Race">
+				<canSwapAwayFrom>true</canSwapAwayFrom>
+				<bodyDefOverride>Male</bodyDefOverride>
+				<bodyDefOverride_Female>Female</bodyDefOverride_Female>
+				<hairColorOverride>
+					<li>(245, 243, 238)</li>
+					<li>(40, 36, 34)</li>
+					<li>(120, 78, 50)</li>
+					<li>(225, 200, 160)</li>
+					<li>(160, 90, 55)</li>
+					<li>(160, 90, 55)</li>   <!-- dummy, b&s never picks the last one -->
+				</hairColorOverride>
+				<skinIsHairColor>true</skinIsHairColor>
+			</li>
+		</comps>
+		<renderNodeProperties>
+			<li>
+				<debugLabel>Cow girl ears</debugLabel>
+				<nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
+				<workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
+				<texPath>Things/Pawn/BodyParts/Cowgirl/Ears</texPath>
+				<parentTagDef>Head</parentTagDef>
+				<skipFlag>Hair</skipFlag>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<colorType>Hair</colorType>
+				<drawData>
+					<defaultData><layer>70</layer></defaultData>
+				</drawData>
+			</li>
+
+			<li>
+				<debugLabel>Cow girl horns</debugLabel>
+				<nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
+				<workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
+				<texPath>Things/Pawn/BodyParts/Cowgirl/Horns</texPath>
+				<parentTagDef>Head</parentTagDef>
+				<skipFlag>Hair</skipFlag>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<drawData>
+					<defaultData><layer>71</layer></defaultData>
+					<dataNorth><layer>69</layer></dataNorth>
+				</drawData>
+			</li>
+
+			<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
+				<debugLabel>Cow girl tail</debugLabel>
+				<nodeClass>BigAndSmall.PawnRenderNode_Ultimate</nodeClass>
+				<parentTagDef>Body</parentTagDef>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<shader>Cutout</shader>
+				<conditionalGraphics>
+					<texturePaths><li>Things/Pawn/BodyParts/Cowgirl/Tail</li></texturePaths>
+					<colorA><hairColor>true</hairColor><useRottedColor>true</useRottedColor></colorA>
+					<alts>
+						<li>
+							<triggerBodyPart>
+								<li><bodyPartDef>Tail</bodyPartDef><partMissing>true</partMissing></li>
+							</triggerBodyPart>
+							<texturePaths><default>BS_Blank</default></texturePaths>
+						</li>
+					</alts>
+				</conditionalGraphics>
+				<drawData>
+					<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+					<defaultData><layer>-2</layer></defaultData>
+					<dataNorth><layer>90</layer></dataNorth>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+	</HediffDef>
+
+	<ThingDef ParentName="Human" BS_Alt="ThingDef_AlienRace">
+		<defName>MGC_Cowgirl</defName>
+		<label>cow girl</label>
+		<description>Cow girl with floppy ears, little horns and a tail. Calm and sturdy.</description>
+		<race>
+			<body>BS_HumanoidWithTail_Body</body>
+		</race>
+		<modExtensions>
+			<li Class="BigAndSmall.RaceExtension">
+				<raceHediff>MGC_Cowgirl_Race</raceHediff>
+				<femaleGenderChance>1</femaleGenderChance>
+			</li>
+		</modExtensions>
+	</ThingDef>
+</Defs>

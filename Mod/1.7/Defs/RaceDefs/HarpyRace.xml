@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<HediffDef ParentName="BS_DefaultRaceTracker">
+		<defName>MGC_Harpy_Race</defName>
+		<label>harpy</label>
+		<description>Bird girl with big feathered wings. Fast, chatty and always on the way somewhere.</description>
+		<defaultLabelColor>(0.75, 0.82, 0.95)</defaultLabelColor>
+		<comps>
+			<li Class="BigAndSmall.CompProperties_Race">
+				<canSwapAwayFrom>true</canSwapAwayFrom>
+				<bodyDefOverride>Male</bodyDefOverride>
+				<bodyDefOverride_Female>Female</bodyDefOverride_Female>
+				<hairColorOverride>
+					<li>(110, 125, 145)</li>
+					<li>(170, 80, 55)</li>
+					<li>(150, 110, 70)</li>
+					<li>(235, 232, 228)</li>
+					<li>(35, 35, 40)</li>
+					<li>(35, 35, 40)</li> <!-- dummy, b&s never picks the last one -->
+				</hairColorOverride>
+			</li>
+		</comps>
+	<renderNodeProperties>
+				<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
+					<nodeClass>BigAndSmall.PawnRenderNode_Ultimate</nodeClass>
+					<workerClass>BigAndSmall.UltimateRenderNodeWorker</workerClass>
+					<parentTagDef>Body</parentTagDef>
+					<shader>BS_TransparentThreeColor</shader>
+					<conditionalGraphics>
+						<props><replaceFlags><WingGraphics/></replaceFlags></props>
+						<conditionalPaths><altDefs><li>BS_FeatheredWingFront</li></altDefs></conditionalPaths>
+						<colorA> <altDefs> <li>BS_WingClrDark_A</li> </altDefs> </colorA>
+						<colorB> <altDefs> <li>BS_WingClrDark_B</li> </altDefs> </colorB>
+						<alts>
+							<li>
+								<triggerGeneTag> <acceptlist><li>Wing</li><li>Wings</li></acceptlist> </triggerGeneTag>
+								<triggerFlags><blacklist><ShowBaseWingsRight/></blacklist></triggerFlags>
+								<texturePaths><default>BS_Blank</default></texturePaths>
+							</li>
+							<li>
+								<triggerBodyPart>
+									<li> <bodyPartDef>BS_Wing</bodyPartDef><mirrored>false</mirrored> <partMissing>true</partMissing> </li>
+									<li> <bodyPartDef>BS_Mech_Wing</bodyPartDef><mirrored>false</mirrored> <partMissing>true</partMissing> </li>
+								</triggerBodyPart>
+								<texturePaths><default>BS_Blank</default></texturePaths>
+							</li>
+						</alts>
+					</conditionalGraphics>
+					<drawSize>(1.23,1.23)</drawSize>
+					<visibleFacing> <li>South</li> <li>East</li> </visibleFacing>
+					<drawData> <defaultData> <layer>92</layer> </defaultData> </drawData>
+				</li>
+				<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
+					<nodeClass>BigAndSmall.PawnRenderNode_Ultimate</nodeClass>
+					<workerClass>BigAndSmall.UltimateRenderNodeWorker</workerClass>
+					<parentTagDef>Body</parentTagDef>
+					<shader>BS_TransparentThreeColor</shader>
+					<conditionalGraphics>
+						<props><replaceFlags><WingGraphics/></replaceFlags></props>
+						<conditionalPaths><altDefs><li>BS_FeatheredWingInner</li></altDefs></conditionalPaths>
+						<colorA> <altDefs> <li>BS_WingClr_A</li> </altDefs> </colorA>
+						<colorB> <altDefs> <li>BS_WingClrSaturated_B</li> </altDefs> </colorB>
+						<alts>
+							<li>
+								<triggerGeneTag> <acceptlist><li>Wing</li><li>Wings</li></acceptlist> </triggerGeneTag>
+								<triggerFlags><blacklist><ShowBaseWingsRight/></blacklist></triggerFlags>
+								<texturePaths><default>BS_Blank</default></texturePaths>
+							</li>
+							<li>
+								<triggerBodyPart>
+									<li> <bodyPartDef>BS_Wing</bodyPartDef><mirrored>false</mirrored> <partMissing>true</partMissing> </li>
+									<li> <bodyPartDef>BS_Mech_Wing</bodyPartDef><mirrored>false</mirrored> <partMissing>true</partMissing> </li>
+								</triggerBodyPart>
+								<texturePaths> <default>BS_Blank</default> </texturePaths>
+							</li>
+						</alts>
+					</conditionalGraphics>
+					<drawSize>(1.23,1.23)</drawSize>
+					<visibleFacing> <li>South</li> <li>East</li> <li>North</li></visibleFacing>
+					<drawData>
+						<defaultData> <layer>-1</layer> </defaultData>
+						<dataNorth>   <layer>92</layer> <flip>true</flip></dataNorth>
+					</drawData>
+				</li>
+				<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
+					<nodeClass>BigAndSmall.PawnRenderNode_Ultimate</nodeClass>
+					<workerClass>BigAndSmall.UltimateRenderNodeWorker</workerClass>
+					<parentTagDef>Body</parentTagDef>
+					<shader>BS_TransparentThreeColor</shader>
+					<conditionalGraphics>
+						<props><replaceFlags><WingGraphics/></replaceFlags></props>
+						<conditionalPaths><altDefs><li>BS_FeatheredWingBack</li></altDefs></conditionalPaths>
+						<colorA> <altDefs> <li>BS_WingClrSaturated_A</li> </altDefs> </colorA>
+						<colorB> <altDefs> <li>BS_WingClrDark_B</li> </altDefs> </colorB>
+						<alts>
+							<li>
+								<triggerGeneTag> <acceptlist><li>Wing</li><li>Wings</li></acceptlist> </triggerGeneTag>
+								<triggerFlags><blacklist><ShowBaseWingsRight/></blacklist></triggerFlags>
+								<texturePaths><default>BS_Blank</default></texturePaths>
+							</li>
+							<li>
+								<triggerBodyPart>
+									<li> <bodyPartDef>BS_Wing</bodyPartDef><mirrored>false</mirrored> <partMissing>true</partMissing> </li>
+									<li> <bodyPartDef>BS_Mech_Wing</bodyPartDef><mirrored>false</mirrored> <partMissing>true</partMissing> </li>
+								</triggerBodyPart>
+								<texturePaths> <default>BS_Blank</default> </texturePaths>
+							</li>
+						</alts>
+					</conditionalGraphics>
+					<drawSize>(1.23,1.23)</drawSize>
+					<visibleFacing> <li>West</li> </visibleFacing>
+					<drawData> <defaultData> <layer>-2</layer> </defaultData> <dataEast><flip>true</flip></dataEast> </drawData>
+				</li>
+				<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
+					<nodeClass>BigAndSmall.PawnRenderNode_Ultimate</nodeClass>
+					<workerClass>BigAndSmall.UltimateRenderNodeWorker</workerClass>
+					<parentTagDef>Body</parentTagDef>
+					<shader>BS_TransparentThreeColor</shader>
+					<conditionalGraphics>
+						<props><replaceFlags><WingGraphics/></replaceFlags></props>
+						<conditionalPaths><altDefs><li>BS_FeatheredWingFront</li></altDefs></conditionalPaths>
+						<colorA> <altDefs> <li>BS_WingClrDark_A</li> </altDefs> </colorA>
+						<colorB> <altDefs> <li>BS_WingClrDark_B</li> </altDefs> </colorB>
+						<alts>
+							<li>
+								<triggerGeneTag> <acceptlist><li>Wing</li><li>Wings</li></acceptlist> </triggerGeneTag>
+								<triggerFlags><blacklist><ShowBaseWingsLeft/></blacklist></triggerFlags>
+								<texturePaths><default>BS_Blank</default></texturePaths>
+							</li>
+							<li>
+								<triggerBodyPart>
+									<li> <bodyPartDef>BS_Wing</bodyPartDef><mirrored>true</mirrored> <partMissing>true</partMissing> </li>
+									<li> <bodyPartDef>BS_Mech_Wing</bodyPartDef><mirrored>true</mirrored> <partMissing>true</partMissing> </li>
+								</triggerBodyPart>
+								<texturePaths><default>BS_Blank</default></texturePaths>
+							</li>
+						</alts>
+					</conditionalGraphics>
+					<drawSize>(1.23,1.23)</drawSize>
+					<visibleFacing> <li>South</li> <li>West</li> </visibleFacing>
+					<drawData> <defaultData> <layer>92</layer> </defaultData> <dataNorth> <layer>91</layer> <flip>true</flip></dataNorth> <dataSouth><layer>92</layer><flip>true</flip></dataSouth></drawData>
+				</li>
+				<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
+					<nodeClass>BigAndSmall.PawnRenderNode_Ultimate</nodeClass>
+					<workerClass>BigAndSmall.UltimateRenderNodeWorker</workerClass>
+					<parentTagDef>Body</parentTagDef>
+					<shader>BS_TransparentThreeColor</shader>
+					<conditionalGraphics>
+						<props><replaceFlags><WingGraphics/></replaceFlags></props>
+						<conditionalPaths><altDefs><li>BS_FeatheredWingInner</li></altDefs></conditionalPaths>
+						<colorA> <altDefs> <li>BS_WingClr_A</li> </altDefs> </colorA>
+						<colorB> <altDefs> <li>BS_WingClrSaturated_B</li> </altDefs> </colorB>
+						<alts>
+							<li>
+								<triggerGeneTag> <acceptlist><li>Wing</li><li>Wings</li></acceptlist> </triggerGeneTag>
+								<triggerFlags><blacklist><ShowBaseWingsLeft/></blacklist></triggerFlags>
+								<texturePaths><default>BS_Blank</default></texturePaths>
+							</li>
+							<li>
+								<triggerBodyPart>
+									<li> <bodyPartDef>BS_Wing</bodyPartDef><mirrored>true</mirrored> <partMissing>true</partMissing> </li>
+									<li> <bodyPartDef>BS_Mech_Wing</bodyPartDef><mirrored>true</mirrored> <partMissing>true</partMissing> </li>
+								</triggerBodyPart>
+								<texturePaths> <default>BS_Blank</default> </texturePaths>
+							</li>
+						</alts>
+					</conditionalGraphics>
+					<drawSize>(1.23,1.23)</drawSize>
+					<visibleFacing> <li>West</li> <li>South</li> <li>North</li></visibleFacing>
+					<drawData>
+						<defaultData> <layer>-1</layer> </defaultData>
+						<dataSouth>   <layer>-1</layer> <flip>true</flip></dataSouth>
+						<dataNorth>   <layer>92</layer> <flip>false</flip></dataNorth>
+					</drawData>
+				</li>
+				<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
+					<nodeClass>BigAndSmall.PawnRenderNode_Ultimate</nodeClass>
+					<workerClass>BigAndSmall.UltimateRenderNodeWorker</workerClass>
+					<parentTagDef>Body</parentTagDef>
+					<shader>BS_TransparentThreeColor</shader>
+					<conditionalGraphics>
+						<props><replaceFlags><WingGraphics/></replaceFlags></props>
+						<conditionalPaths><altDefs><li>BS_FeatheredWingBack</li></altDefs></conditionalPaths>
+						<colorA> <altDefs> <li>BS_WingClrSaturated_A</li> </altDefs> </colorA>
+						<colorB> <altDefs> <li>BS_WingClrDark_B</li> </altDefs> </colorB>
+						<alts>
+							<li>
+								<triggerGeneTag> <acceptlist><li>Wing</li><li>Wings</li></acceptlist> </triggerGeneTag>
+								<triggerFlags><blacklist><ShowBaseWingsLeft/></blacklist></triggerFlags>
+								<texturePaths><default>BS_Blank</default></texturePaths>
+							</li>
+							<li>
+								<triggerBodyPart>
+									<li> <bodyPartDef>BS_Wing</bodyPartDef><mirrored>true</mirrored> <partMissing>true</partMissing> </li>
+									<li> <bodyPartDef>BS_Mech_Wing</bodyPartDef><mirrored>true</mirrored> <partMissing>true</partMissing> </li>
+								</triggerBodyPart>
+								<texturePaths> <default>BS_Blank</default> </texturePaths>
+							</li>
+						</alts>
+					</conditionalGraphics>
+					<drawSize>(1.23,1.23)</drawSize>
+					<visibleFacing> <li>East</li></visibleFacing>
+					<drawData> <defaultData> <layer>-2</layer> </defaultData> </drawData>
+				</li>
+			</renderNodeProperties>
+	</HediffDef>
+
+	<ThingDef ParentName="Human" BS_Alt="ThingDef_AlienRace">
+		<defName>MGC_Harpy</defName>
+		<label>harpy</label>
+		<description>Bird girl with big feathered wings. Fast, chatty and always on the way somewhere.</description>
+		<race>
+			<body>BS_HumanoidWithWings_Body</body>
+		</race>
+		<modExtensions>
+			<li Class="BigAndSmall.RaceExtension">
+				<raceHediff>MGC_Harpy_Race</raceHediff>
+				<femaleGenderChance>1</femaleGenderChance>
+			</li>
+		</modExtensions>
+	</ThingDef>
+</Defs>

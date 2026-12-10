@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<XenotypeDef>
+		<defName>MGC_Cowgirl</defName>
+		<label>cow girl</label>
+		<description>Cow girls are sturdy, sweet farm girls with floppy ears, little horns and tails. They're tough, super calm and nice to everyone, and they're great with animals and plants. They're slow though, and they can't shoot to save their lives. Pretty upbeat about it.</description>
+		<descriptionShort>Tough, calm, nice cow girls. Great with animals and plants, slow and bad at shooting.</descriptionShort>
+		<iconPath>UI/Icons/Xenotypes/Pigskin</iconPath>
+		<inheritable>true</inheritable>
+		<factionlessGenerationWeight>4</factionlessGenerationWeight>
+		<combatPowerFactor>1.1</combatPowerFactor>
+		<genes>
+			<li>Robust</li>
+			<li>Aggression_DeadCalm</li>
+			<li>KindInstinct</li>
+			<li>Mood_Optimist</li>
+			<li>AptitudeStrong_Animals</li>
+			<li>AptitudeStrong_Plants</li>
+			<li>AptitudePoor_Shooting</li>
+			<li>MoveSpeed_Slow</li>
+			<li>MGC_Milky</li>
+		</genes>
+		<modExtensions>
+			<li Class="BigAndSmall.XenotypeExtension">
+				<setRace>MGC_Cowgirl</setRace>
+				<forceRace>true</forceRace>
+			</li>
+		</modExtensions>
+	</XenotypeDef>
+</Defs>

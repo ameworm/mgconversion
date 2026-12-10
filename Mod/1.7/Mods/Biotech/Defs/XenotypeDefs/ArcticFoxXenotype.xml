@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<XenotypeDef>
+		<defName>MGC_ArcticFox</defName>
+		<label>arctic fox</label>
+		<description>Arctic foxes are snow fox girls with thick white or blue-grey fur and big fluffy tails. They don't care about the cold at all, see fine through the long polar nights, can eat pretty much anything and get along great with animals. They're also annoyingly cheerful.\n\nThey hate the heat though, can't grow anything to save their lives, aren't very bright and don't hit very hard.</description>
+		<descriptionShort>Cheerful snow fox girls. Great in the cold, see in the dark, eat anything and good with animals, but hate the heat, bad at farming and research and weak in melee.</descriptionShort>
+		<iconPath>UI/Icons/Xenotypes/Impid</iconPath>
+		<inheritable>true</inheritable>
+		<factionlessGenerationWeight>3</factionlessGenerationWeight>
+		<genes>
+			<li>MinTemp_LargeDecrease</li>
+			<li>MoveSpeed_Quick</li>
+			<li>DarkVision</li>
+			<li>RobustDigestion</li>
+			<li>AptitudeStrong_Animals</li>
+			<li>Mood_Optimist</li>
+			<li>MaxTemp_SmallDecrease</li>
+			<li>AptitudePoor_Plants</li>
+			<li>AptitudePoor_Intellectual</li>
+			<li>MeleeDamage_Weak</li>
+		</genes>
+		<modExtensions>
+			<li Class="BigAndSmall.XenotypeExtension">
+				<setRace>MGC_ArcticFox</setRace>
+				<forceRace>true</forceRace>
+			</li>
+		</modExtensions>
+	</XenotypeDef>
+</Defs>

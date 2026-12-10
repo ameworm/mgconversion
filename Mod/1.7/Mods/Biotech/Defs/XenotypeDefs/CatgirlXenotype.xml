@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<XenotypeDef>
+		<defName>MGC_Catgirl</defName>
+		<label>catgirl</label>
+		<description>Catgirls are fast, scrappy cat girls who see fine in the dark and go straight for the face in a fight. Most of them grew up wild and never really got the hang of clothes, books or sitting still.\n\nThey nap constantly, pick fights for no reason, hate the cold and can't be bothered with research.</description>
+		<descriptionShort>Fast, scrappy cat girls. See in the dark and great at melee, but sleepy, aggressive, bad in the cold and bad at research.</descriptionShort>
+		<iconPath>UI/Icons/Xenotypes/Yttakin</iconPath>
+		<inheritable>true</inheritable>
+		<factionlessGenerationWeight>2</factionlessGenerationWeight>
+		<genes>
+			<li>MoveSpeed_Quick</li>
+			<li>DarkVision</li>
+			<li>AptitudeStrong_Melee</li>
+			<li>MaxTemp_SmallIncrease</li>
+			<li>Sleepy</li>
+			<li>Aggression_Aggressive</li>
+			<li>MinTemp_SmallIncrease</li>
+			<li>AptitudePoor_Intellectual</li>
+		</genes>
+		<modExtensions>
+			<li Class="BigAndSmall.XenotypeExtension">
+				<setRace>MGC_Catgirl</setRace>
+				<forceRace>true</forceRace>
+			</li>
+		</modExtensions>
+	</XenotypeDef>
+</Defs>

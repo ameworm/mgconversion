@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ThingDef ParentName="ResourceBase">
+		<defName>MGC_Brain</defName>
+		<label>brain</label>
+		<description>Someone's whole brain, carefully taken out and kept alive. Everything that made them who they were is in here. Put it in a fresh body with a head and they'll wake up in it, or swap it into someone who's out cold.\n\nIt won't keep for long unless it's frozen.</description>
+		<graphicData>
+			<texPath>Things/Item/Brain</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>0.7</drawSize>
+		</graphicData>
+		<tickerType>Rare</tickerType>
+		<stackLimit>1</stackLimit>
+		<tradeability>None</tradeability>
+		<resourceReadoutPriority>Last</resourceReadoutPriority>
+		<statBases>
+			<MarketValue>0</MarketValue>
+			<Mass>1.5</Mass>
+			<MaxHitPoints>30</MaxHitPoints>
+			<DeteriorationRate>4</DeteriorationRate>
+		</statBases>
+		<thingCategories>
+			<li>ItemsMisc</li>
+		</thingCategories>
+		<comps>
+			<li Class="CompProperties">
+				<compClass>MGConversion.CompBrain</compClass>
+			</li>
+			<li Class="CompProperties_Rottable">
+				<daysToRotStart>3</daysToRotStart>
+				<rotDestroys>true</rotDestroys>
+			</li>
+			<li Class="CompProperties_Usable">
+				<useJob>UseItem</useJob>
+				<useLabel>Transplant {0_label}</useLabel>
+				<useDuration>0</useDuration>
+				<showUseGizmo>true</showUseGizmo>
+			</li>
+			<li Class="CompProperties_Targetable">
+				<compClass>MGConversion.CompTargetable_BrainHost</compClass>
+			</li>
+			<li Class="CompProperties">
+				<compClass>MGConversion.CompTargetEffect_TransplantBrain</compClass>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<RecipeDef ParentName="SurgeryFlesh">
+		<defName>MGC_ExtractBrain</defName>
+		<label>extract brain</label>
+		<description>Take someone's brain out, whole and alive. They die, but everything that made them who they are stays in the brain, and it can go into another body later.</description>
+		<workerClass>MGConversion.Recipe_ExtractBrain</workerClass>
+		<jobString>Extracting TargetA's brain.</jobString>
+		<workAmount>3000</workAmount>
+		<hideBodyPartNames>true</hideBodyPartNames>
+		<targetsBodyPart>false</targetsBodyPart>
+		<isViolation>true</isViolation>
+		<humanlikeOnly>true</humanlikeOnly>
+		<skillRequirements>
+			<Medicine>8</Medicine>
+		</skillRequirements>
+		<ingredients>
+			<li>
+				<filter><categories><li>Medicine</li></categories></filter>
+				<count>2</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<categories><li>Medicine</li></categories>
+		</fixedIngredientFilter>
+	</RecipeDef>
+
+	<JobDef>
+		<defName>MGC_TransplantBrain</defName>
+		<driverClass>MGConversion.JobDriver_TransplantBrain</driverClass>
+		<reportString>transplanting a brain into TargetA.</reportString>
+		<casualInterruptible>false</casualInterruptible>
+	</JobDef>
+</Defs>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<XenotypeDef>
+		<defName>MGC_Dhampir</defName>
+		<label>dhampir</label>
+		<description>Dhampirs are what you get when a vampire has a kid and then leaves. They don't need blood, but they got enough of the rest: they see in the dark, they're quick, they shrug off pain, they heal fast and they're vicious up close.\n\nThey also got the temper, burn a bit in the sun and don't really know how to talk to people. A lot of them end up in the Red Vigil, hunting the parents who walked out on them.</description>
+		<descriptionShort>Half-vampires. See in the dark, quick, tough, heal fast and great in melee, but aggressive, sun sensitive and bad at social.</descriptionShort>
+		<iconPath>UI/Icons/Xenotypes/Sanguophage</iconPath>
+		<inheritable>true</inheritable>
+		<factionlessGenerationWeight>1</factionlessGenerationWeight>
+		<genes>
+			<li>DarkVision</li>
+			<li>MoveSpeed_Quick</li>
+			<li>AptitudeStrong_Melee</li>
+			<li>Pain_Reduced</li>
+			<li>WoundHealing_Fast</li>
+			<li>Aggression_Aggressive</li>
+			<li>UVSensitivity_Mild</li>
+			<li>AptitudePoor_Social</li>
+		</genes>
+		<modExtensions>
+			<li Class="BigAndSmall.XenotypeExtension">
+				<setRace>MGC_Dhampir</setRace>
+				<forceRace>true</forceRace>
+			</li>
+		</modExtensions>
+	</XenotypeDef>
+</Defs>

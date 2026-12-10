@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<HediffDef>
+		<defName>MGC_BansheeAwakening</defName>
+		<label>banshee awakening</label>
+		<description>Started hearing things. Deaths, mostly, days before they happen. It can't be treated or stopped, and in a few days there'll be a banshee here who wasn't one before.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(0.78, 0.80, 0.88)</defaultLabelColor>
+		<isBad>false</isBad>
+		<initialSeverity>0.01</initialSeverity>
+		<maxSeverity>1</maxSeverity>
+		<comps>
+			<li Class="HediffCompProperties_SeverityPerDay">
+				<severityPerDay>0.22</severityPerDay>
+			</li>
+			<li Class="HediffCompProperties_Disappears">
+				<disappearsAfterTicks>270000~330000</disappearsAfterTicks>
+				<showRemainingTime>false</showRemainingTime>
+				<letterLabelOnDisappear>Awakened</letterLabelOnDisappear>
+				<letterTextOnDisappear>The whispers finally make sense. She's pale now, she barely sleeps, and she can hear when someone's about to die.\n\nThere's a banshee in your colony. The Keening will want to say hi.</letterTextOnDisappear>
+			</li>
+			<li Class="BigAndSmall.SwapRaceHediffCompProperties">
+				<swapTarget>MGC_Banshee</swapTarget>
+				<xenotype>MGC_Banshee</xenotype>
+			</li>
+		</comps>
+		<stages>
+			<li>
+				<label>whispers</label>
+			</li>
+			<li>
+				<minSeverity>0.35</minSeverity>
+				<label>hearing voices</label>
+				<restFallFactor>1.2</restFallFactor>
+				<capMods>
+					<li>
+						<capacity>Consciousness</capacity>
+						<offset>-0.05</offset>
+					</li>
+				</capMods>
+			</li>
+			<li>
+				<minSeverity>0.7</minSeverity>
+				<label>can't stop listening</label>
+				<restFallFactor>1.4</restFallFactor>
+				<capMods>
+					<li>
+						<capacity>Consciousness</capacity>
+						<offset>-0.1</offset>
+					</li>
+				</capMods>
+			</li>
+		</stages>
+	</HediffDef>
+
+	<ThoughtDef>
+		<defName>MGC_HearingWhispers</defName>
+		<workerClass>ThoughtWorker_Hediff</workerClass>
+		<hediff>MGC_BansheeAwakening</hediff>
+		<validWhileDespawned>true</validWhileDespawned>
+		<stages>
+			<li>
+				<label>whispers</label>
+				<description>Something keeps whispering just out of earshot. Nobody else hears it.</description>
+				<baseMoodEffect>-3</baseMoodEffect>
+			</li>
+			<li>
+				<label>hearing voices</label>
+				<description>The whispers have names in them now. Names of people I know.</description>
+				<baseMoodEffect>-6</baseMoodEffect>
+			</li>
+			<li>
+				<label>can't stop listening</label>
+				<description>I can't sleep. I can't stop listening. I know who's next.</description>
+				<baseMoodEffect>-10</baseMoodEffect>
+			</li>
+		</stages>
+	</ThoughtDef>
+
+	<IncidentDef>
+		<defName>MGC_BansheeAwakening</defName>
+		<label>banshee awakening</label>
+		<category>Misc</category>
+		<workerClass>IncidentWorker_DiseaseHuman</workerClass>
+		<targetTags>
+			<li>Map_PlayerHome</li>
+		</targetTags>
+		<baseChance>0.03</baseChance>
+		<minRefireDays>180</minRefireDays>
+		<earliestDay>60</earliestDay>
+		<diseaseIncident>MGC_BansheeAwakening</diseaseIncident>
+		<diseaseVictimFractionRange>0.01~0.01</diseaseVictimFractionRange>
+		<diseaseMaxVictims>1</diseaseMaxVictims>
+		<letterLabel>Banshee awakening</letterLabel>
+		<letterText>{0} of your {1} started hearing whispers nobody else can hear.\n\nIt's a banshee awakening. It can't be treated or stopped, and in a few days she won't be the same anymore.\n\nHearing the whispers</letterText>
+		<letterDef>NeutralEvent</letterDef>
+	</IncidentDef>
+
+	<ThingDef ParentName="MechSerumBase">
+		<defName>MGC_KeeningBell</defName>
+		<label>keening bell</label>
+		<description>A small brass bell the Keening hands out very rarely. Ring it and whoever's holding it starts hearing the whispers. A few days later, there's a new banshee.\n\nThere's no undoing it.</description>
+		<graphicData>
+			<texPath>Things/Item/Bell</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>0.7</drawSize>
+		</graphicData>
+		<stackLimit>5</stackLimit>
+		<statBases>
+			<MarketValue>1200</MarketValue>
+		</statBases>
+		<thingCategories Inherit="False">
+			<li>ItemsMisc</li>
+		</thingCategories>
+		<tradeability>Sellable</tradeability>
+		<comps>
+			<li Class="CompProperties_Usable">
+				<useJob>UseItem</useJob>
+				<useLabel>Ring {0_label}</useLabel>
+				<useDuration>300</useDuration>
+				<showUseGizmo>true</showUseGizmo>
+			</li>
+			<li Class="CompProperties_UseEffectAddHediff">
+				<hediffDef>MGC_BansheeAwakening</hediffDef>
+			</li>
+			<li Class="CompProperties_UseEffectDestroySelf" />
+		</comps>
+	</ThingDef>
+
+	<TraderKindDef>
+		<defName>MGC_Caravan_Keening</defName>
+		<label>keening supplier</label>
+		<stockGenerators>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>Silver</thingDef>
+				<countRange>400~800</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>MedicineIndustrial</thingDef>
+				<countRange>4~10</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>MedicineHerbal</thingDef>
+				<countRange>5~15</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>MGC_KeeningBell</thingDef>
+				<countRange>0~1</countRange>
+			</li>
+			<li Class="StockGenerator_MarketValue">
+				<tradeTag>WeaponRanged</tradeTag>
+				<countRange>2~3</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>Apparel_Duster</thingDef>
+				<countRange>1~2</countRange>
+			</li>
+			<li Class="StockGenerator_MarketValue">
+				<tradeTag>BasicClothing</tradeTag>
+				<countRange>2~4</countRange>
+			</li>
+			<li Class="StockGenerator_BuyExpensiveSimple" />
+		</stockGenerators>
+	</TraderKindDef>
+
+</Defs>

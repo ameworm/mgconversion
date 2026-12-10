@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ThingDef ParentName="ResourceBase" Name="MGC_DollShellBase" Abstract="True">
+		<thingClass>ThingWithComps</thingClass>
+		<graphicData>
+			<texPath>Things/Item/Unfinished/UnfinishedSculpture</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<color>(250, 240, 235)</color>
+		</graphicData>
+		<stackLimit>1</stackLimit>
+		<useHitPoints>true</useHitPoints>
+		<resourceReadoutPriority>Middle</resourceReadoutPriority>
+		<techLevel>Spacer</techLevel>
+		<statBases>
+			<MaxHitPoints>150</MaxHitPoints>
+			<Mass>30</Mass>
+			<Flammability>0</Flammability>
+			<DeteriorationRate>0.5</DeteriorationRate>
+			<WorkToMake>24000</WorkToMake>
+		</statBases>
+		<thingCategories>
+			<li>ItemsMisc</li>
+		</thingCategories>
+		<tradeability>All</tradeability>
+		<tradeTags>
+			<li>ExoticMisc</li>
+		</tradeTags>
+		<recipeMaker>
+			<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+			<workSkill>Crafting</workSkill>
+			<effectWorking>Smith</effectWorking>
+			<soundWorking>Recipe_Machining</soundWorking>
+			<unfinishedThingDef>UnfinishedComponent</unfinishedThingDef>
+			<researchPrerequisite>Fabrication</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>8</Crafting>
+			</skillRequirements>
+			<recipeUsers>
+				<li>FabricationBench</li>
+			</recipeUsers>
+		</recipeMaker>
+	</ThingDef>
+
+	<ThingDef ParentName="MGC_DollShellBase">
+		<defName>MGC_DollShell_Servant</defName>
+		<label>empty porcelain servant</label>
+		<description>A porcelain servant body straight off the bench. Everything works, there's just nobody in it.\n\nPut a brain in and whoever it belonged to wakes up as a porcelain servant.</description>
+		<costList>
+			<Steel>60</Steel>
+			<ComponentIndustrial>5</ComponentIndustrial>
+			<MedicineIndustrial>3</MedicineIndustrial>
+		</costList>
+		<modExtensions>
+			<li Class="MGConversion.DollShellExtension">
+				<xenotype>MGC_DollServant</xenotype>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<ThingDef ParentName="MGC_DollShellBase">
+		<defName>MGC_DollShell_Combat</defName>
+		<label>empty porcelain soldier</label>
+		<description>A porcelain soldier body straight off the bench. Everything works, there's just nobody in it.\n\nPut a brain in and whoever it belonged to wakes up as a porcelain soldier.</description>
+		<costList>
+			<Steel>60</Steel>
+			<Plasteel>20</Plasteel>
+			<ComponentIndustrial>6</ComponentIndustrial>
+			<MedicineIndustrial>3</MedicineIndustrial>
+		</costList>
+		<modExtensions>
+			<li Class="MGConversion.DollShellExtension">
+				<xenotype>MGC_DollCombat</xenotype>
+			</li>
+		</modExtensions>
+	</ThingDef>
+</Defs>

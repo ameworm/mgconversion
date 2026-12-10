@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<XenotypeDef>
+		<defName>MGC_SnowHare</defName>
+		<label>snow hare</label>
+		<description>Snow hares are bunny girls with long ears and thick fur that goes white in winter. They're crazy fast, fine in the cold, really good at growing stuff even where nothing should grow, and they sew most of the fur clothes up north.\n\nThey're also jumpy, feel pain more than most, can't hit anything with a gun and don't hit hard up close either. They live with the arctic foxes, which nobody really gets, least of all the hares.</description>
+		<descriptionShort>Fast snow bunny girls. Fine in the cold, great farmers and crafters, but they hate heat, feel extra pain and are bad fighters.</descriptionShort>
+		<iconPath>UI/Icons/Xenotypes/Highmate</iconPath>
+		<inheritable>true</inheritable>
+		<factionlessGenerationWeight>3</factionlessGenerationWeight>
+		<genes>
+			<li>MinTemp_LargeDecrease</li>
+			<li>MoveSpeed_VeryQuick</li>
+			<li>AptitudeStrong_Plants</li>
+			<li>AptitudeStrong_Crafting</li>
+			<li>KindInstinct</li>
+			<li>MaxTemp_SmallDecrease</li>
+			<li>Pain_Extra</li>
+			<li>MeleeDamage_Weak</li>
+			<li>AptitudePoor_Shooting</li>
+		</genes>
+		<modExtensions>
+			<li Class="BigAndSmall.XenotypeExtension">
+				<setRace>MGC_SnowHare</setRace>
+				<forceRace>true</forceRace>
+			</li>
+		</modExtensions>
+	</XenotypeDef>
+</Defs>

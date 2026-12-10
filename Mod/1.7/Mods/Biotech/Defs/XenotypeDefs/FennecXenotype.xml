@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<XenotypeDef>
+		<defName>MGC_Fennec</defName>
+		<label>fennec</label>
+		<description>Fennecs are desert fox girls with huge ears and fluffy tails. They're really fast, fine in the heat and great shots, but they hit like wet paper in melee, get gloomy easily, suck at farming and get sick a lot.\n\nThey hang out with the salamanders. The salamanders set everything on fire and the fennecs shoot whoever runs.</description>
+		<descriptionShort>Fast desert fox girls. Great shots and fine in the heat, but weak in melee, gloomy, bad at farming and sickly.</descriptionShort>
+		<iconPath>UI/Icons/Xenotypes/Impid</iconPath>
+		<inheritable>true</inheritable>
+		<combatPowerFactor>1.2</combatPowerFactor>
+		<nameMaker>NamerPersonImpid</nameMaker>
+		<chanceToUseNameMaker>1</chanceToUseNameMaker>
+		<genes>
+			<li>MoveSpeed_VeryQuick</li>
+			<li>AptitudeStrong_Shooting</li>
+			<li>MaxTemp_LargeIncrease</li>
+			<li>MinTemp_SmallIncrease</li>
+			<li>Immunity_Weak</li>
+			<li>WoundHealing_Slow</li>
+			<li>AptitudePoor_Plants</li>
+			<li>AptitudePoor_Animals</li>
+			<li>MeleeDamage_Weak</li>
+			<li>Mood_Pessimist</li>
+		</genes>
+		<modExtensions>
+			<li Class="BigAndSmall.XenotypeExtension">
+				<setRace>MGC_Fennec</setRace>
+				<forceRace>true</forceRace>
+			</li>
+		</modExtensions>
+	</XenotypeDef>
+</Defs>

@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<BackstoryDef>
+		<defName>MGC_Banshee_Nurse</defName>
+		<title>awakened nurse</title>
+		<titleShort>nurse</titleShort>
+		<description>[PAWN_nameDef] was a nurse for years before [PAWN_pronoun] started hearing it. A patient's brother, a patient's daughter, days before it happened. [PAWN_pronoun] quit the ward and went to go stop it instead.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Medicine>5</Medicine>
+			<Shooting>2</Shooting>
+			<Social>1</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_Banshee</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Banshee_Widow</defName>
+		<title>widow in black</title>
+		<titleShort>widow</titleShort>
+		<description>The first death [PAWN_nameDef] ever heard coming was [PAWN_possessive] husband's, three days early. [PAWN_pronoun] couldn't stop it. [PAWN_pronoun] joined the Keening so it wouldn't happen to anyone else's.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>4</Shooting>
+			<Medicine>3</Medicine>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_Banshee</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Banshee_Gravekeeper</defName>
+		<title>gravekeeper</title>
+		<titleShort>gravekeeper</titleShort>
+		<description>[PAWN_nameDef] dug graves and kept a cemetery tidy for most of [PAWN_possessive] life. Then [PAWN_pronoun] started knowing whose graves [PAWN_pronoun]'d be digging next. [PAWN_pronoun] decided [PAWN_pronoun]'d rather dig fewer.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Plants>3</Plants>
+			<Construction>2</Construction>
+			<Medicine>2</Medicine>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_Banshee</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Banshee_Gunslinger</defName>
+		<title>keening gunslinger</title>
+		<titleShort>gunslinger</titleShort>
+		<description>Some banshees sit at bedsides. [PAWN_nameDef] goes after whatever's about to put someone in one. [PAWN_pronoun] has a long coat, a good revolver and not a lot to say.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>6</Shooting>
+			<Melee>2</Melee>
+		</skillGains>
+		<workDisables>
+			<li>Artistic</li>
+		</workDisables>
+		<spawnCategories>
+			<li>MGC_Banshee</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Banshee_Bedside</defName>
+		<title>deathbed sitter</title>
+		<titleShort>sitter</titleShort>
+		<description>Not every death can be stopped. When it can't, [PAWN_nameDef] is the one who sits with them and sings the old keening songs so they don't go alone.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Medicine>4</Medicine>
+			<Artistic>3</Artistic>
+			<Social>1</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_Banshee</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Banshee_RoadWarden</defName>
+		<title>road warden</title>
+		<titleShort>warden</titleShort>
+		<description>[PAWN_nameDef]'s family is spread out all over, so [PAWN_pronoun] spends most of [PAWN_possessive] life on the road between them. [PAWN_pronoun] knows every shortcut, every safe camp and every pack animal's bad side.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>3</Shooting>
+			<Animals>3</Animals>
+			<Cooking>2</Cooking>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_Banshee</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Banshee_Archivist</defName>
+		<title>bloodline archivist</title>
+		<titleShort>archivist</titleShort>
+		<description>The Keening keeps track of every family it's bound to, and [PAWN_nameDef] was one of the ones keeping the books. Births, marriages, feuds, who owes who. [PAWN_pronoun] probably knows more about your family than you do.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>5</Intellectual>
+			<Artistic>2</Artistic>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_Banshee</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Banshee_LateBloomer</defName>
+		<title>late awakening</title>
+		<titleShort>late bloomer</titleShort>
+		<description>[PAWN_nameDef] lived a whole normal life, farm, workshop, grandkids, before [PAWN_pronoun] woke up hearing things at sixty. The Keening came to get [PAWN_objective] a week later. [PAWN_pronoun] still isn't over how pale [PAWN_pronoun] got.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Crafting>3</Crafting>
+			<Plants>3</Plants>
+			<Medicine>2</Medicine>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_Banshee</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Banshee_Socialite</defName>
+		<title>awakened socialite</title>
+		<titleShort>socialite</titleShort>
+		<description>[PAWN_nameDef] heard [PAWN_possessive] first death coming in the middle of a fancy party, the host's, and made a scene about it. Nobody believed [PAWN_objective] until the next morning. [PAWN_pronoun] hasn't been invited anywhere since.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>3</Intellectual>
+			<Artistic>3</Artistic>
+			<Shooting>2</Shooting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_Banshee</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+</Defs>

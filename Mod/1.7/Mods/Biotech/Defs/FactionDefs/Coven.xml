@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<FactionDef ParentName="OutlanderFactionBase">
+		<defName>MGC_Coven</defName>
+		<label>coven</label>
+		<description>A coven of witches. Nobody's born one. Some woman has the spark, the coven finds her, and after a few nights of strange dreams she wakes up able to do things nobody else can.\n\nThey live out in the quiet places and trade in psychic odds and ends. They also carry guns, which surprises people. As far as a witch is concerned, a gun is just a wand that's easier to aim. Every so often one of them turns up at a colony because she can tell someone there has the spark too. They get along with the Keening, mostly. Both of them know what it's like to wake up different.</description>
+		<pawnSingular>witch</pawnSingular>
+		<pawnsPlural>witches</pawnsPlural>
+		<leaderTitle>eldest</leaderTitle>
+		<factionNameMaker>MGC_NamerFactionCoven</factionNameMaker>
+		<colorSpectrum>
+			<li>(0.30, 0.15, 0.36)</li>
+			<li>(0.55, 0.40, 0.65)</li>
+		</colorSpectrum>
+		<settlementGenerationWeight>0.2</settlementGenerationWeight>
+		<maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+		<configurationListOrderPriority>809</configurationListOrderPriority>
+		<backstoryFilters Inherit="False">
+			<li>
+				<categoriesChildhood>
+					<li>Offworld</li>
+					<li>Outlander</li>
+				</categoriesChildhood>
+				<categoriesAdulthood>
+					<li>MGC_Witch</li>
+				</categoriesAdulthood>
+			</li>
+		</backstoryFilters>
+		<xenotypeSet Inherit="False">
+			<xenotypeChances>
+				<MGC_Witch>999</MGC_Witch>
+			</xenotypeChances>
+		</xenotypeSet>
+		<dialogFactionGreetingHostile>MGC_CovenFactionGreetingHostile</dialogFactionGreetingHostile>
+		<dialogFactionGreetingHostileAppreciative>MGC_CovenFactionGreetingHostileAppreciative</dialogFactionGreetingHostileAppreciative>
+		<dialogFactionGreetingWary>MGC_CovenFactionGreetingWary</dialogFactionGreetingWary>
+		<dialogFactionGreetingWarm>MGC_CovenFactionGreetingWarm</dialogFactionGreetingWarm>
+		<dialogMilitaryAidSent>MGC_CovenMilitaryAidSent</dialogMilitaryAidSent>
+		<caravanTraderKinds Inherit="False">
+			<li>MGC_Caravan_Coven</li>
+			<li>Caravan_Outlander_BulkGoods</li>
+		</caravanTraderKinds>
+	</FactionDef>
+
+	<RulePackDef>
+		<defName>MGC_NamerFactionCoven</defName>
+		<rulePack>
+			<rulesStrings>
+				<li>r_name->The [adj] Coven</li>
+				<li>r_name->The Coven of [place]</li>
+				<li>adj->Hollow</li>
+				<li>adj->Ninth</li>
+				<li>adj->Ashen</li>
+				<li>adj->Thorn</li>
+				<li>adj->Candle</li>
+				<li>adj->Moth</li>
+				<li>place->the Thornwood</li>
+				<li>place->Greymere</li>
+				<li>place->the Long Dark</li>
+				<li>place->Hollowell</li>
+				<li>place->the Ninth Hill</li>
+			</rulesStrings>
+		</rulePack>
+	</RulePackDef>
+
+	<PawnKindDef>
+		<defName>MGC_CovenWitch</defName>
+		<label>witch</label>
+		<labelFemale>witch</labelFemale>
+		<labelPlural>witches</labelPlural>
+		<race>Human</race>
+		<defaultFactionDef>MGC_Coven</defaultFactionDef>
+		<combatPower>50</combatPower>
+		<minGenerationAge>25</minGenerationAge>
+		<maxGenerationAge>80</maxGenerationAge>
+		<isFighter>true</isFighter>
+		<chemicalAddictionChance>0</chemicalAddictionChance>
+		<backstoryCryptosleepCommonality>0</backstoryCryptosleepCommonality>
+		<backstoryFiltersOverride>
+			<li>
+				<categoriesChildhood>
+					<li>Offworld</li>
+					<li>Outlander</li>
+				</categoriesChildhood>
+				<categoriesAdulthood>
+					<li>MGC_Witch</li>
+				</categoriesAdulthood>
+			</li>
+		</backstoryFiltersOverride>
+		<useFactionXenotypes>false</useFactionXenotypes>
+		<xenotypeSet>
+			<xenotypeChances>
+				<MGC_Witch>999</MGC_Witch>
+			</xenotypeChances>
+		</xenotypeSet>
+		<invNutrition>10.0</invNutrition>
+		<gearHealthRange>1~1</gearHealthRange>
+		<itemQuality>Good</itemQuality>
+		<weaponMoney>300~600</weaponMoney>
+		<weaponTags>
+			<li>SimpleGun</li>
+			<li>Gun</li>
+		</weaponTags>
+		<skills>
+			<li>
+				<skill>Shooting</skill>
+				<range>8~15</range>
+			</li>
+		</skills>
+		<apparelTags>
+			<li>IndustrialBasic</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>MGC_WitchHat</li>
+			<li MayRequire="Ludeon.RimWorld.Royalty">Apparel_PsyfocusRobe</li>
+		</apparelRequired>
+		<apparelColor>(0.30, 0.15, 0.36)</apparelColor>
+		<ignoreIdeoApparelColors>true</ignoreIdeoApparelColors>
+		<initialWillRange>2~4</initialWillRange>
+		<initialResistanceRange>8~14</initialResistanceRange>
+		<humanPregnancyChance>0</humanPregnancyChance>
+	</PawnKindDef>
+
+	<TraderKindDef>
+		<defName>MGC_Caravan_Coven</defName>
+		<label>coven peddler</label>
+		<stockGenerators>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>Silver</thingDef>
+				<countRange>400~900</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>MedicineHerbal</thingDef>
+				<countRange>8~20</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>MedicineIndustrial</thingDef>
+				<countRange>2~6</countRange>
+			</li>
+			<li Class="StockGenerator_Category" MayRequire="Ludeon.RimWorld.Royalty">
+				<categoryDef>NeurotrainersPsycast</categoryDef>
+				<thingDefCountRange>1~2</thingDefCountRange>
+				<countRange>1~1</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef" MayRequire="Ludeon.RimWorld.Royalty">
+				<thingDef>Apparel_PsyfocusRobe</thingDef>
+				<countRange>0~2</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>MGC_WitchHat</thingDef>
+				<countRange>1~3</countRange>
+			</li>
+			<li Class="StockGenerator_MarketValue">
+				<tradeTag>BasicClothing</tradeTag>
+				<countRange>2~4</countRange>
+			</li>
+			<li Class="StockGenerator_BuyExpensiveSimple" />
+		</stockGenerators>
+	</TraderKindDef>
+</Defs>

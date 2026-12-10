@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<MGC_GargoyleFactionGreetingHostile>{0} growls and hangs up.</MGC_GargoyleFactionGreetingHostile>
+	<MGC_GargoyleFactionGreetingHostileAppreciative>{0} glares at you. Until you make a gesture of goodwill, {0_pronoun} will not do business with you. You can improve relations through a number of activities, like bringing gifts to one of {0_possessive} settlements or releasing {0_possessive} faction's prisoners unharmed.\n\n{0_pronoun} growls and hangs up.</MGC_GargoyleFactionGreetingHostileAppreciative>
+	<MGC_GargoyleFactionGreetingWary>{0} gives you a slow, gravelly hello.</MGC_GargoyleFactionGreetingWary>
+	<MGC_GargoyleFactionGreetingWarm>{0} rumbles a friendly hello to {NEGOTIATOR_labelShort}.</MGC_GargoyleFactionGreetingWarm>
+
+	<MGC_CowgirlFactionGreetingHostile>{0} snorts and hangs up.</MGC_CowgirlFactionGreetingHostile>
+	<MGC_CowgirlFactionGreetingHostileAppreciative>{0} crosses {0_possessive} arms and stares at you. Until you make a gesture of goodwill, {0_pronoun} will not do business with you. You can improve relations through a number of activities, like bringing gifts to one of {0_possessive} settlements or releasing {0_possessive} faction's prisoners unharmed.\n\n{0_pronoun} flicks an ear and hangs up.</MGC_CowgirlFactionGreetingHostileAppreciative>
+	<MGC_CowgirlFactionGreetingWary>{0} chews on something for a bit, then says hi. Carefully.</MGC_CowgirlFactionGreetingWary>
+	<MGC_CowgirlFactionGreetingWarm>{0} waves at {NEGOTIATOR_labelShort}, tail swishing, and asks how the harvest is going.</MGC_CowgirlFactionGreetingWarm>
+	<MGC_CowgirlMilitaryAidSent>{0} sends a bunch of cow girls to help you out.</MGC_CowgirlMilitaryAidSent>
+
+	<MGC_SeaFolkFactionGreetingHostile>{0} stops singing and hangs up.</MGC_SeaFolkFactionGreetingHostile>
+	<MGC_SeaFolkFactionGreetingHostileAppreciative>{0} looks at you sadly, fins drooping. Until you make a gesture of goodwill, {0_pronoun} will not do business with you. You can improve relations through a number of activities, like bringing gifts to one of {0_possessive} settlements or releasing {0_possessive} faction's prisoners unharmed.\n\nAn isopod clicks at you before the line cuts out.</MGC_SeaFolkFactionGreetingHostileAppreciative>
+	<MGC_SeaFolkFactionGreetingWary>{0} says hi politely. There's an isopod guard watching you over {0_possessive} shoulder.</MGC_SeaFolkFactionGreetingWary>
+	<MGC_SeaFolkFactionGreetingWarm>{0} hums a little tune for {NEGOTIATOR_labelShort} and asks how things are going.</MGC_SeaFolkFactionGreetingWarm>
+	<MGC_SeaFolkMilitaryAidSent>{0} sends a wall of isopods to help you out.</MGC_SeaFolkMilitaryAidSent>
+
+	<MGC_DollFactionGreetingHostile>{0} stares at you without blinking and hangs up.</MGC_DollFactionGreetingHostile>
+	<MGC_DollFactionGreetingHostileAppreciative>{0} looks at you coldly. Until you make a gesture of goodwill, {0_pronoun} will not do business with you. You can improve relations through a number of activities, like bringing gifts to one of {0_possessive} settlements or releasing {0_possessive} faction's prisoners unharmed.\n\n"Nobody owns us anymore."</MGC_DollFactionGreetingHostileAppreciative>
+	<MGC_DollFactionGreetingWary>{0} gives you a stiff, formal greeting. Old programming. Then {0_pronoun} waits.</MGC_DollFactionGreetingWary>
+	<MGC_DollFactionGreetingWarm>{0} smiles at {NEGOTIATOR_labelShort}, a real smile, and says hi like you're old friends.</MGC_DollFactionGreetingWarm>
+	<MGC_DollMilitaryAidSent>{0} sends a squad of porcelain soldiers to help you out.</MGC_DollMilitaryAidSent>
+
+	<MGC_FrostfurFactionGreetingHostile>{0} flattens {0_possessive} ears and hangs up.</MGC_FrostfurFactionGreetingHostile>
+	<MGC_FrostfurFactionGreetingHostileAppreciative>{0} stares at you from under a big fur hood. Until you make a gesture of goodwill, {0_pronoun} will not do business with you. You can improve relations through a number of activities, like bringing gifts to one of {0_possessive} settlements or releasing {0_possessive} faction's prisoners unharmed.\n\n{0_pronoun} sniffs and hangs up.</MGC_FrostfurFactionGreetingHostileAppreciative>
+	<MGC_FrostfurFactionGreetingWary>{0} says hi, ears twitching, like {0_pronoun} hasn't decided about you yet.</MGC_FrostfurFactionGreetingWary>
+	<MGC_FrostfurFactionGreetingWarm>{0} waves at {NEGOTIATOR_labelShort}, tail wagging, and asks if you're staying warm down there.</MGC_FrostfurFactionGreetingWarm>
+	<MGC_FrostfurMilitaryAidSent>{0} sends a pack of foxes and hares to help you out. Mostly the foxes.</MGC_FrostfurMilitaryAidSent>
+
+	<MGC_KeeningFactionGreetingHostile>{0} doesn't say anything. The line just goes quiet.</MGC_KeeningFactionGreetingHostile>
+	<MGC_KeeningFactionGreetingHostileAppreciative>{0} looks at you like {0_pronoun}'s already planning your funeral. Until you make a gesture of goodwill, {0_pronoun} will not do business with you. You can improve relations through a number of activities, like bringing gifts to one of {0_possessive} settlements or releasing {0_possessive} faction's prisoners unharmed.\n\n{0_pronoun} hangs up without a word.</MGC_KeeningFactionGreetingHostileAppreciative>
+	<MGC_KeeningFactionGreetingWary>{0} answers quietly and asks who's sick.</MGC_KeeningFactionGreetingWary>
+	<MGC_KeeningFactionGreetingWarm>{0} nods at {NEGOTIATOR_labelShort} and says it's nice to talk to someone who isn't dying for once.</MGC_KeeningFactionGreetingWarm>
+	<MGC_KeeningMilitaryAidSent>{0} sends a few banshees in black. They don't say much.</MGC_KeeningMilitaryAidSent>
+
+	<MGC_VigilFactionGreetingHostile>{0} says {0_pronoun}'ll see you soon and hangs up.</MGC_VigilFactionGreetingHostile>
+	<MGC_VigilFactionGreetingHostileAppreciative>{0} looks you over like {0_pronoun}'s checking for bite marks. Until you make a gesture of goodwill, {0_pronoun} will not do business with you. You can improve relations through a number of activities, like bringing gifts to one of {0_possessive} settlements or releasing {0_possessive} faction's prisoners unharmed.\n\n{0_pronoun} hangs up.</MGC_VigilFactionGreetingHostileAppreciative>
+	<MGC_VigilFactionGreetingWary>{0} says hi and asks, very casually, if anyone at your colony sleeps all day.</MGC_VigilFactionGreetingWary>
+	<MGC_VigilFactionGreetingWarm>{0} grins at {NEGOTIATOR_labelShort} and asks if you've had any trouble with the bloodsucking kind lately.</MGC_VigilFactionGreetingWarm>
+	<MGC_VigilMilitaryAidSent>{0} sends a squad of vigil hunters. They brought stakes, just in case.</MGC_VigilMilitaryAidSent>
+
+	<MGC_LunarFactionGreetingHostile>{0} sniffs and cuts the line. You weren't worth the bandwidth.</MGC_LunarFactionGreetingHostile>
+	<MGC_LunarFactionGreetingHostileAppreciative>{0} looks down at you, which is easy from orbit. Until you make a gesture of goodwill, {0_pronoun} will not do business with you. You can improve relations through a number of activities, like bringing gifts to one of {0_possessive} settlements or releasing {0_possessive} faction's prisoners unharmed.\n\n{0_pronoun} cuts the line.</MGC_LunarFactionGreetingHostileAppreciative>
+	<MGC_LunarFactionGreetingWary>{0} answers like {0_pronoun}'s doing you a favor, ears perfectly still.</MGC_LunarFactionGreetingWary>
+	<MGC_LunarFactionGreetingWarm>{0} waves at {NEGOTIATOR_labelShort}, ears bouncing, and asks how the gravity's treating you down there.</MGC_LunarFactionGreetingWarm>
+
+	<MGC_HarpyFactionGreetingHostile>{0} says "return to sender" and hangs up.</MGC_HarpyFactionGreetingHostile>
+	<MGC_HarpyFactionGreetingHostileAppreciative>{0} fluffs up {0_possessive} feathers and glares. Until you make a gesture of goodwill, {0_pronoun} will not do business with you. You can improve relations through a number of activities, like bringing gifts to one of {0_possessive} settlements or releasing {0_possessive} faction's prisoners unharmed.\n\n{0_pronoun} hangs up.</MGC_HarpyFactionGreetingHostileAppreciative>
+	<MGC_HarpyFactionGreetingWary>{0} says hi like {0_pronoun}'s got three other calls waiting, which {0_pronoun} probably does.</MGC_HarpyFactionGreetingWary>
+	<MGC_HarpyFactionGreetingWarm>{0} chirps hello at {NEGOTIATOR_labelShort} and immediately starts telling you who's feuding with who this week.</MGC_HarpyFactionGreetingWarm>
+	<MGC_HarpyMilitaryAidSent>{0} sends a flight of courier escorts. Express delivery.</MGC_HarpyMilitaryAidSent>
+
+	<MGC_SilkFactionGreetingHostile>{0} smiles very politely and hangs up. That was worse than yelling.</MGC_SilkFactionGreetingHostile>
+	<MGC_SilkFactionGreetingHostileAppreciative>{0} taps all eight fingers on the desk, one at a time. Until you make a gesture of goodwill, {0_pronoun} will not do business with you. You can improve relations through a number of activities, like bringing gifts to one of {0_possessive} settlements or releasing {0_possessive} faction's prisoners unharmed.\n\n{0_pronoun} hangs up.</MGC_SilkFactionGreetingHostileAppreciative>
+	<MGC_SilkFactionGreetingWary>{0} says hi and is already looking at what {NEGOTIATOR_labelShort} is wearing. {0_pronoun} doesn't comment. Out loud.</MGC_SilkFactionGreetingWary>
+	<MGC_SilkFactionGreetingWarm>{0} greets {NEGOTIATOR_labelShort} warmly and asks if you've thought about getting some real clothes, as a friend.</MGC_SilkFactionGreetingWarm>
+	<MGC_SilkMilitaryAidSent>{0} sends a squad of syndicate enforcers. The invoice comes later.</MGC_SilkMilitaryAidSent>
+	<MGC_CovenFactionGreetingHostile>{0} blows out a candle and the line goes dead.</MGC_CovenFactionGreetingHostile>
+	<MGC_CovenFactionGreetingHostileAppreciative>{0} looks at you like {0_pronoun}'s deciding which hex to use. Until you make a gesture of goodwill, {0_pronoun} will not do business with you. You can improve relations through a number of activities, like bringing gifts to one of {0_possessive} settlements or releasing {0_possessive} faction's prisoners unharmed.\n\n{0_pronoun} blows out a candle and hangs up.</MGC_CovenFactionGreetingHostileAppreciative>
+	<MGC_CovenFactionGreetingWary>{0} answers before the call even connects, which is a little unsettling.</MGC_CovenFactionGreetingWary>
+	<MGC_CovenFactionGreetingWarm>{0} says {0_pronoun} knew {NEGOTIATOR_labelShort} would call today and already made tea.</MGC_CovenFactionGreetingWarm>
+	<MGC_CovenMilitaryAidSent>{0} sends a few witches. The air gets very quiet around them.</MGC_CovenMilitaryAidSent>
+
+	<MGC_FeralCatFactionGreetingHostile>{0} hisses and hangs up.</MGC_FeralCatFactionGreetingHostile>
+	<MGC_FeralCatFactionGreetingHostileAppreciative>{0} glares at you with {0_possessive} ears pinned back. Until you make a gesture of goodwill, {0_pronoun} will not do business with you. You can improve relations through a number of activities, like bringing gifts to one of {0_possessive} settlements or releasing {0_possessive} faction's prisoners unharmed.\n\n{0_pronoun} hisses and hangs up.</MGC_FeralCatFactionGreetingHostileAppreciative>
+	<MGC_FeralCatFactionGreetingWary>{0} yawns, stretches, and eventually says hi.</MGC_FeralCatFactionGreetingWary>
+	<MGC_FeralCatFactionGreetingWarm>{0} purrs at {NEGOTIATOR_labelShort} and asks why you're still wearing all that.</MGC_FeralCatFactionGreetingWarm>
+	<MGC_FeralCatMilitaryAidSent>{0} sends some catgirls over. They might even fight.</MGC_FeralCatMilitaryAidSent>
+</LanguageData>

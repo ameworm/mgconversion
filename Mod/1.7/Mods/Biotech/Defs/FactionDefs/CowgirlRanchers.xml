@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<FactionDef ParentName="OutlanderFactionBase">
+		<defName>MGC_CowgirlRanchers</defName>
+		<label>cow girl ranchers</label>
+		<description>A big union of cow girl ranches. They raise herds, grow crops, feed half the region and trade with anyone who treats them fair. Slow to anger, slower to forget.\n\nThey can't shoot, but good luck putting down a ranch full of very sturdy cow girls.</description>
+		<pawnSingular>cow girl</pawnSingular>
+		<pawnsPlural>cow girls</pawnsPlural>
+		<leaderTitle>head rancher</leaderTitle>
+		<factionNameMaker>MGC_NamerFactionCowgirl</factionNameMaker>
+		<colorSpectrum>
+			<li>(0.55, 0.35, 0.20)</li>
+			<li>(0.90, 0.80, 0.60)</li>
+		</colorSpectrum>
+		<maxConfigurableAtWorldCreation>9999</maxConfigurableAtWorldCreation>
+		<configurationListOrderPriority>800</configurationListOrderPriority>
+		<xenotypeSet Inherit="False">
+			<xenotypeChances>
+				<MGC_Cowgirl>999</MGC_Cowgirl>
+			</xenotypeChances>
+		</xenotypeSet>
+		<dialogFactionGreetingHostile>MGC_CowgirlFactionGreetingHostile</dialogFactionGreetingHostile>
+		<dialogFactionGreetingHostileAppreciative>MGC_CowgirlFactionGreetingHostileAppreciative</dialogFactionGreetingHostileAppreciative>
+		<dialogFactionGreetingWary>MGC_CowgirlFactionGreetingWary</dialogFactionGreetingWary>
+		<dialogFactionGreetingWarm>MGC_CowgirlFactionGreetingWarm</dialogFactionGreetingWarm>
+		<dialogMilitaryAidSent>MGC_CowgirlMilitaryAidSent</dialogMilitaryAidSent>
+		<caravanTraderKinds Inherit="False">
+			<li>MGC_Caravan_Rancher</li>
+			<li>MGC_Caravan_Rancher</li>
+			<li>Caravan_Outlander_BulkGoods</li>
+		</caravanTraderKinds>
+		<pawnGroupMakers Inherit="False">
+			<li>
+				<kindDef>Combat</kindDef>
+				<options>
+					<Villager>10</Villager>
+					<Town_Guard>10</Town_Guard>
+					<Mercenary_Slasher>10</Mercenary_Slasher>
+					<Mercenary_Gunner>5</Mercenary_Gunner>
+					<Mercenary_Elite>5</Mercenary_Elite>
+					<Town_Councilman>10</Town_Councilman>
+				</options>
+			</li>
+			<li>
+				<kindDef>Peaceful</kindDef>
+				<options>
+					<Villager>20</Villager>
+					<Villager_Child>10</Villager_Child>
+					<Town_Guard>10</Town_Guard>
+					<Town_Councilman>10</Town_Councilman>
+				</options>
+			</li>
+			<li>
+				<kindDef>Trader</kindDef>
+				<traders>
+					<Town_Trader>1</Town_Trader>
+				</traders>
+				<carriers>
+					<Muffalo>6</Muffalo>
+					<Dromedary>3</Dromedary>
+					<Alpaca>4</Alpaca>
+					<Elephant>1</Elephant>
+				</carriers>
+				<guards>
+					<Villager>10</Villager>
+					<Town_Guard>10</Town_Guard>
+					<Mercenary_Slasher>7</Mercenary_Slasher>
+					<Mercenary_Gunner>5</Mercenary_Gunner>
+				</guards>
+			</li>
+			<li>
+				<kindDef>Settlement</kindDef>
+				<options>
+					<Villager>15</Villager>
+					<Town_Guard>10</Town_Guard>
+					<Mercenary_Slasher>10</Mercenary_Slasher>
+					<Mercenary_Gunner>5</Mercenary_Gunner>
+					<Mercenary_Elite>5</Mercenary_Elite>
+					<Town_Councilman>10</Town_Councilman>
+				</options>
+			</li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
+				<kindDef>Hunters</kindDef>
+				<commonality>1</commonality>
+				<options><Hunter>1</Hunter></options>
+			</li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
+				<kindDef>Loggers</kindDef>
+				<commonality>1</commonality>
+				<options><Logger>1</Logger></options>
+			</li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
+				<kindDef>Farmers</kindDef>
+				<commonality>3</commonality>
+				<options><Farmer>1</Farmer></options>
+			</li>
+		</pawnGroupMakers>
+	</FactionDef>
+
+	<RulePackDef>
+		<defName>MGC_NamerFactionCowgirl</defName>
+		<include>
+			<li>OutlanderPlaceNameUtility</li>
+		</include>
+		<rulePack>
+			<rulesStrings>
+				<li>r_name->[place] [ranchgroup]</li>
+				<li>r_name->The [place] [ranchgroup]</li>
+				<li>r_name->[pasture] [ranchgroup]</li>
+				<li>r_name->The [pasture] [ranchgroup]</li>
+				<li>r_name->[ranchgroup] of [place]</li>
+				<li>place(p=2)->[PlaceOutlander]</li>
+				<li>place->[PlaceOutlander] Valley</li>
+				<li>place->[PlaceOutlander] Meadow</li>
+				<li>ranchgroup->Ranchers</li>
+				<li>ranchgroup->Ranches</li>
+				<li>ranchgroup->Homesteads</li>
+				<li>ranchgroup->Herders</li>
+				<li>ranchgroup->Dairy Union</li>
+				<li>ranchgroup->Ranch Co-op</li>
+				<li>ranchgroup->Grazing Union</li>
+				<li>pasture->Clover</li>
+				<li>pasture->Greenpasture</li>
+				<li>pasture->Sweetgrass</li>
+				<li>pasture->Buttercup</li>
+				<li>pasture->Haystack</li>
+				<li>pasture->Longhorn</li>
+				<li>pasture->Big Sky</li>
+				<li>pasture->Meadowlark</li>
+			</rulesStrings>
+		</rulePack>
+	</RulePackDef>
+
+	<TraderKindDef>
+		<defName>MGC_Caravan_Rancher</defName>
+		<label>rancher</label>
+		<stockGenerators>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>Silver</thingDef>
+				<countRange>600~1000</countRange>
+			</li>
+			<li Class="StockGenerator_Category">
+				<categoryDef>PlantFoodRaw</categoryDef>
+				<thingDefCountRange>2~3</thingDefCountRange>
+				<totalPriceRange>150~500</totalPriceRange>
+			</li>
+			<li Class="StockGenerator_Category">
+				<categoryDef>AnimalProductRaw</categoryDef>
+				<thingDefCountRange>1~2</thingDefCountRange>
+				<totalPriceRange>100~300</totalPriceRange>
+				<excludedCategories>
+					<li>EggsFertilized</li>
+				</excludedCategories>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>Milk</thingDef>
+				<countRange>40~90</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>MGC_CowgirlMilk</thingDef>
+				<countRange>30~70</countRange>
+			</li>
+			<li Class="StockGenerator_Category">
+				<categoryDef>MeatRaw</categoryDef>
+				<thingDefCountRange>1~2</thingDefCountRange>
+				<totalPriceRange>100~300</totalPriceRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>Hay</thingDef>
+				<countRange>200~400</countRange>
+			</li>
+			<li Class="StockGenerator_MultiDef">
+				<thingDefs>
+					<li>Kibble</li>
+					<li>Pemmican</li>
+				</thingDefs>
+			</li>
+			<li Class="StockGenerator_Category">
+				<categoryDef>Leathers</categoryDef>
+				<thingDefCountRange>2~3</thingDefCountRange>
+				<excludedThingDefs>
+					<li MayRequire="Ludeon.RimWorld.Anomaly">Leather_Dread</li>
+				</excludedThingDefs>
+			</li>
+			<li Class="StockGenerator_Category">
+				<categoryDef>Wools</categoryDef>
+				<thingDefCountRange>1~2</thingDefCountRange>
+			</li>
+			<li Class="StockGenerator_MarketValue">
+				<tradeTag>BasicClothing</tradeTag>
+				<countRange>3~5</countRange>
+			</li>
+			<li Class="StockGenerator_Animals">
+				<maxWildness>0.70</maxWildness>
+				<tradeTagsSell>
+					<li>AnimalFarm</li>
+					<li>AnimalPet</li>
+				</tradeTagsSell>
+				<tradeTagsBuy>
+					<li>AnimalUncommon</li>
+					<li>AnimalExotic</li>
+				</tradeTagsBuy>
+				<kindCountRange>3~4</kindCountRange>
+				<countRange>3~5</countRange>
+				<createMatingPair>
+					<li>AnimalFarm</li>
+				</createMatingPair>
+			</li>
+			<li Class="StockGenerator_BuyExpensiveSimple" />
+			<li Class="StockGenerator_BuyTradeTag"><tag>Art</tag></li>
+			<li Class="StockGenerator_BuyTradeTag"><tag>MusicalInstrument</tag></li>
+		</stockGenerators>
+	</TraderKindDef>
+</Defs>

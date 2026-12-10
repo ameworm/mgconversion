@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<HediffDef ParentName="BS_DefaultRaceTracker">
+		<defName>MGC_Oceana_Race</defName>
+		<label>oceana</label>
+		<description>Sea girl with fins and a big fish tail.</description>
+		<defaultLabelColor>(0.55, 0.75, 1.0)</defaultLabelColor>
+		<comps>
+			<li Class="BigAndSmall.CompProperties_Race">
+				<canSwapAwayFrom>true</canSwapAwayFrom>
+				<bodyDefOverride>Male</bodyDefOverride>
+				<bodyDefOverride_Female>Female</bodyDefOverride_Female>
+				<skinColorOverride>
+					<li>(150, 200, 255)</li>
+					<li>(220, 180, 240)</li>
+					<li>(220, 180, 240)</li> <!-- dummy, b&s never picks the last one -->
+				</skinColorOverride>
+			</li>
+		</comps>
+
+		<renderNodeProperties>
+			<li>
+				<debugLabel>Oceana fins</debugLabel>
+				<nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
+				<workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
+				<texPath>Things/Pawn/BodyParts/Oceana/Fin</texPath>
+				<parentTagDef>Head</parentTagDef>
+				<skipFlag>Hair</skipFlag>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<colorType>Skin</colorType>
+				<useSkinShader>true</useSkinShader>
+				<useRottenColor>true</useRottenColor>
+				<drawData>
+					<defaultData>
+						<layer>65</layer>
+					</defaultData>
+				</drawData>
+			</li>
+
+			<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
+				<debugLabel>Oceana tail</debugLabel>
+				<nodeClass>BigAndSmall.PawnRenderNode_Ultimate</nodeClass>
+				<parentTagDef>Body</parentTagDef>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<colorType>Skin</colorType>
+				<shader>Cutout</shader>
+				<conditionalGraphics>
+					<texturePaths><li>Things/Pawn/BodyParts/Oceana/Tail</li></texturePaths>
+					<colorA>
+						<skinColor>true</skinColor>
+						<useRottedColor>true</useRottedColor>
+					</colorA>
+					<alts>
+						<li>
+							<triggerBodyPart>
+								<li>
+									<bodyPartDef>Tail</bodyPartDef>
+									<partMissing>true</partMissing>
+								</li>
+							</triggerBodyPart>
+							<texturePaths><default>BS_Blank</default></texturePaths>
+						</li>
+					</alts>
+				</conditionalGraphics>
+				<drawData>
+					<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+					<defaultData>
+						<layer>-2</layer>
+					</defaultData>
+					<dataNorth>
+						<layer>90</layer>
+					</dataNorth>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+	</HediffDef>
+
+	<ThingDef ParentName="Human" BS_Alt="ThingDef_AlienRace">
+		<defName>MGC_Oceana</defName>
+		<label>Oceana</label>
+		<description>Sea girl with fins and a big fish tail.</description>
+		<race>
+			<body>BS_HumanoidWithTail_Body</body>
+		</race>
+		<modExtensions>
+			<li Class="BigAndSmall.RaceExtension">
+				<raceHediff>MGC_Oceana_Race</raceHediff>
+			</li>
+		</modExtensions>
+	</ThingDef>
+</Defs>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/PawnKindDef[defName="Megascarab" or defName="Spelopede" or defName="Megaspider"]</xpath>
+		<value>
+			<xenotypeSet>
+				<xenotypeChances>
+					<MGC_Insectoid>1</MGC_Insectoid>
+				</xenotypeChances>
+			</xenotypeSet>
+		</value>
+	</Operation>
+</Patch>

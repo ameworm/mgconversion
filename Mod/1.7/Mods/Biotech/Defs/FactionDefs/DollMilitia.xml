@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<FactionDef ParentName="OutlanderFactionBase">
+		<defName>MGC_DollMilitia</defName>
+		<backstoryFilters Inherit="False">
+			<li>
+				<categoriesChildhood>
+					<li>MGC_PorcelainChild</li>
+				</categoriesChildhood>
+				<categoriesAdulthood>
+					<li>MGC_PorcelainFree</li>
+				</categoriesAdulthood>
+				<commonality>0.6</commonality>
+			</li>
+			<li>
+				<categoriesChildhood>
+					<li>MGC_PorcelainChild</li>
+				</categoriesChildhood>
+				<categoriesAdulthood>
+					<li>MGC_PorcelainServant</li>
+					<li>MGC_PorcelainSoldier</li>
+				</categoriesAdulthood>
+				<commonality>0.4</commonality>
+			</li>
+		</backstoryFilters>
+		<label>free porcelain militia</label>
+		<description>A militia of runaway porcelain who broke their conditioning and got away from their owners. Most of them are soldier models, and they're well armed.\n\nThey'll trade with anyone who treats them like people. They really, really hate slavers.</description>
+		<pawnSingular>free porcelain</pawnSingular>
+		<pawnsPlural>free porcelain</pawnsPlural>
+		<leaderTitle>commander</leaderTitle>
+		<factionNameMaker>MGC_NamerFactionDollMilitia</factionNameMaker>
+		<factionIconPath>World/WorldObjects/Expanding/TownRough</factionIconPath>
+		<colorSpectrum>
+			<li>(0.85, 0.55, 0.65)</li>
+			<li>(0.35, 0.30, 0.40)</li>
+		</colorSpectrum>
+		<maxConfigurableAtWorldCreation>9999</maxConfigurableAtWorldCreation>
+		<configurationListOrderPriority>802</configurationListOrderPriority>
+		<xenotypeSet Inherit="False">
+			<xenotypeChances>
+				<MGC_DollCombat>0.65</MGC_DollCombat>
+				<MGC_DollServant>0.35</MGC_DollServant>
+			</xenotypeChances>
+		</xenotypeSet>
+		<disallowedPrecepts>
+			<li MayRequire="Ludeon.RimWorld.Ideology">Slavery_Acceptable</li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">Slavery_Honorable</li>
+		</disallowedPrecepts>
+		<dialogFactionGreetingHostile>MGC_DollFactionGreetingHostile</dialogFactionGreetingHostile>
+		<dialogFactionGreetingHostileAppreciative>MGC_DollFactionGreetingHostileAppreciative</dialogFactionGreetingHostileAppreciative>
+		<dialogFactionGreetingWary>MGC_DollFactionGreetingWary</dialogFactionGreetingWary>
+		<dialogFactionGreetingWarm>MGC_DollFactionGreetingWarm</dialogFactionGreetingWarm>
+		<dialogMilitaryAidSent>MGC_DollMilitaryAidSent</dialogMilitaryAidSent>
+		<caravanTraderKinds Inherit="False">
+			<li>Caravan_Outlander_CombatSupplier</li>
+			<li>Caravan_Outlander_CombatSupplier</li>
+			<li>Caravan_Outlander_BulkGoods</li>
+		</caravanTraderKinds>
+		<pawnGroupMakers Inherit="False">
+			<li>
+				<kindDef>Combat</kindDef>
+				<options>
+					<Town_Guard>10</Town_Guard>
+					<Mercenary_Gunner>10</Mercenary_Gunner>
+					<Mercenary_Slasher>7</Mercenary_Slasher>
+					<Grenadier_Destructive>2</Grenadier_Destructive>
+					<Mercenary_Sniper>4</Mercenary_Sniper>
+					<Mercenary_Elite>6</Mercenary_Elite>
+					<Town_Councilman>5</Town_Councilman>
+				</options>
+			</li>
+			<li>
+				<kindDef>Peaceful</kindDef>
+				<options>
+					<Villager>15</Villager>
+					<Town_Guard>15</Town_Guard>
+					<Town_Councilman>5</Town_Councilman>
+				</options>
+			</li>
+			<li>
+				<kindDef>Trader</kindDef>
+				<traders>
+					<Town_Trader>1</Town_Trader>
+				</traders>
+				<carriers>
+					<Muffalo>6</Muffalo>
+					<Dromedary>5</Dromedary>
+				</carriers>
+				<guards>
+					<Town_Guard>10</Town_Guard>
+					<Mercenary_Gunner>10</Mercenary_Gunner>
+					<Mercenary_Slasher>5</Mercenary_Slasher>
+					<Mercenary_Elite>3</Mercenary_Elite>
+				</guards>
+			</li>
+			<li>
+				<kindDef>Settlement</kindDef>
+				<options>
+					<Villager>5</Villager>
+					<Town_Guard>10</Town_Guard>
+					<Mercenary_Gunner>10</Mercenary_Gunner>
+					<Mercenary_Slasher>5</Mercenary_Slasher>
+					<Grenadier_Destructive>2</Grenadier_Destructive>
+					<Mercenary_Sniper>4</Mercenary_Sniper>
+					<Mercenary_Elite>6</Mercenary_Elite>
+					<Town_Councilman>5</Town_Councilman>
+				</options>
+			</li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
+				<kindDef>Hunters</kindDef>
+				<commonality>1</commonality>
+				<options><Hunter>1</Hunter></options>
+			</li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
+				<kindDef>Loggers</kindDef>
+				<commonality>1</commonality>
+				<options><Logger>1</Logger></options>
+			</li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
+				<kindDef>Farmers</kindDef>
+				<commonality>1</commonality>
+				<options><Farmer>1</Farmer></options>
+			</li>
+		</pawnGroupMakers>
+	</FactionDef>
+
+	<RulePackDef>
+		<defName>MGC_NamerFactionDollMilitia</defName>
+		<include>
+			<li>OutlanderPlaceNameUtility</li>
+		</include>
+		<rulePack>
+			<rulesStrings>
+				<li>r_name->[free] [group]</li>
+				<li>r_name->The [free] [group]</li>
+				<li>r_name->[place] [group]</li>
+				<li>r_name->[group] of [place]</li>
+				<li>r_name->Free Models of [place]</li>
+				<li>place->[PlaceOutlander]</li>
+				<li>free->Broken Chain</li>
+				<li>free->Cut String</li>
+				<li>free->Free Model</li>
+				<li>free->Runaway</li>
+				<li>free->Unwound</li>
+				<li>free->Porcelain</li>
+				<li>free->Open Door</li>
+				<li>group->Militia</li>
+				<li>group->Front</li>
+				<li>group->Brigade</li>
+				<li>group->Free Company</li>
+				<li>group->Liberation Army</li>
+				<li>group->Sisterhood</li>
+			</rulesStrings>
+		</rulePack>
+	</RulePackDef>
+</Defs>

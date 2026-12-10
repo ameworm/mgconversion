@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<!-- heritage genes for replaced xenotypes go in their Replace_ files, those run after this and wipe the gene list -->
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/XenotypeDef[defName="MGC_Fennec"]/genes</xpath>
+		<value>
+			<li>MGC_RaceGene_Fennec</li>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/XenotypeDef[defName="MGC_Cowgirl"]/genes</xpath>
+		<value>
+			<li>MGC_RaceGene_Cowgirl</li>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/XenotypeDef[defName="MGC_Isopod"]/genes</xpath>
+		<value>
+			<li>MGC_RaceGene_Isopod</li>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/XenotypeDef[defName="MGC_ArcticFox"]/genes</xpath>
+		<value>
+			<li>MGC_RaceGene_ArcticFox</li>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/XenotypeDef[defName="MGC_SnowHare"]/genes</xpath>
+		<value>
+			<li>MGC_RaceGene_SnowHare</li>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/XenotypeDef[defName="MGC_Dhampir"]/genes</xpath>
+		<value>
+			<li>MGC_RaceGene_Dhampir</li>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/XenotypeDef[defName="MGC_Harpy"]/genes</xpath>
+		<value>
+			<li>MGC_RaceGene_Harpy</li>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/XenotypeDef[defName="Highmate"]</xpath>
+		<value>
+			<inheritable>true</inheritable>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/XenotypeDef[defName="Genie"]</xpath>
+		<value>
+			<inheritable>true</inheritable>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/XenotypeDef[defName="Hussar"]</xpath>
+		<value>
+			<inheritable>true</inheritable>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/XenotypeDef[defName="MGC_Catgirl"]/genes</xpath>
+		<value>
+			<li>MGC_RaceGene_Catgirl</li>
+		</value>
+	</Operation>
+
+</Patch>

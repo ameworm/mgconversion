@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<GeneDef>
+		<defName>MGC_SilkSpinner</defName>
+		<label>silk spinner</label>
+		<description>Carriers spin silk all the time. Every couple of days there's a fresh bundle of spider silk next to her, ready for the loom. Kids don't make any, and neither does anyone who's starving.\n\nSpinning makes her a bit hungrier.</description>
+		<iconPath>UI/Icons/Genes/Gene_ElongatedFingers</iconPath>
+		<displayCategory>Miscellaneous</displayCategory>
+		<biostatCpx>1</biostatCpx>
+		<biostatMet>-1</biostatMet>
+		<modExtensions>
+			<li Class="BigAndSmall.PawnExtension">
+				<applyBodyHediff>
+					<li>
+						<hediff>MGC_SilkSpinner</hediff>
+					</li>
+				</applyBodyHediff>
+			</li>
+		</modExtensions>
+	</GeneDef>
+
+	<HediffDef>
+		<defName>MGC_SilkSpinner</defName>
+		<label>silk spinner</label>
+		<description>She spins silk all the time. Every couple of days there's a fresh bundle.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(0.92, 0.9, 0.85)</defaultLabelColor>
+		<isBad>false</isBad>
+		<everCurableByItem>false</everCurableByItem>
+		<stages>
+			<li>
+				<hungerRateFactorOffset>0.15</hungerRateFactorOffset>
+			</li>
+		</stages>
+		<comps>
+			<li Class="MGConversion.HediffCompProperties_Produce">
+				<thing>MGC_SpiderSilk</thing>
+				<count>12</count>
+				<intervalDays>2</intervalDays>
+			</li>
+		</comps>
+	</HediffDef>
+
+	<ThingDef ParentName="ResourceBase">
+		<defName>MGC_SpiderSilk</defName>
+		<label>spider silk</label>
+		<description>Silk spun by an arachne. It's light, soft and surprisingly tough, and it takes dye beautifully. Better than plain cloth for just about everything.</description>
+		<graphicData>
+			<texPath>Things/Item/Resource/Cloth</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+			<color>(236,232,222)</color>
+		</graphicData>
+		<statBases>
+			<StuffPower_Armor_Sharp>0.6</StuffPower_Armor_Sharp>
+			<StuffPower_Armor_Blunt>0</StuffPower_Armor_Blunt>
+			<StuffPower_Armor_Heat>0.2</StuffPower_Armor_Heat>
+			<StuffPower_Insulation_Cold>20</StuffPower_Insulation_Cold>
+			<StuffPower_Insulation_Heat>20</StuffPower_Insulation_Heat>
+			<MaxHitPoints>100</MaxHitPoints>
+			<MarketValue>3.5</MarketValue>
+			<Mass>0.02</Mass>
+			<Flammability>1</Flammability>
+			<DeteriorationRate>2</DeteriorationRate>
+		</statBases>
+		<burnableByRecipe>true</burnableByRecipe>
+		<healthAffectsPrice>false</healthAffectsPrice>
+		<minRewardCount>30</minRewardCount>
+		<stuffProps>
+			<statFactors>
+				<Flammability>1</Flammability>
+				<Beauty>1.5</Beauty>
+			</statFactors>
+			<categories>
+				<li>Fabric</li>
+			</categories>
+			<color>(236,232,222)</color>
+			<commonality>0.3</commonality>
+			<allowColorGenerators>true</allowColorGenerators>
+		</stuffProps>
+		<thingCategories>
+			<li>Textiles</li>
+		</thingCategories>
+		<tradeTags>
+			<li>Textiles</li>
+		</tradeTags>
+	</ThingDef>
+</Defs>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<FactionDef ParentName="TradersGuild">
+		<defName>MGC_LunarCourt</defName>
+		<label>lunar court</label>
+		<description>Moon rabbits who never came down. They live up on their orbital stations, sell the good stuff to anyone who can reach them, and think everyone down on the surface is a little sad.\n\nThey swear they still make the elixir of life up there, same as their ancestors did on the moon. Nobody's ever actually seen it. Ask about it and they just smile.\n\nThey hardly ever come down to the surface, and when they do they complain about the gravity the whole time.</description>
+		<pawnSingular>courtier</pawnSingular>
+		<pawnsPlural>courtiers</pawnsPlural>
+		<leaderTitle>jade regent</leaderTitle>
+		<categoryTag>MGC_LunarCourt</categoryTag>
+		<factionNameMaker>MGC_NamerFactionLunarCourt</factionNameMaker>
+		<colorSpectrum Inherit="False">
+			<li>(0.82, 0.86, 0.95)</li>
+			<li>(0.55, 0.78, 0.65)</li>
+		</colorSpectrum>
+		<requiredCountAtGameStart>0</requiredCountAtGameStart>
+		<maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+		<configurationListOrderPriority>806</configurationListOrderPriority>
+		<xenotypeSet Inherit="False">
+			<xenotypeChances>
+				<Starjack>999</Starjack>
+			</xenotypeChances>
+		</xenotypeSet>
+		<dialogFactionGreetingHostile>MGC_LunarFactionGreetingHostile</dialogFactionGreetingHostile>
+		<dialogFactionGreetingHostileAppreciative>MGC_LunarFactionGreetingHostileAppreciative</dialogFactionGreetingHostileAppreciative>
+		<dialogFactionGreetingWary>MGC_LunarFactionGreetingWary</dialogFactionGreetingWary>
+		<dialogFactionGreetingWarm>MGC_LunarFactionGreetingWarm</dialogFactionGreetingWarm>
+		<orbitalTraderKinds Inherit="False">
+			<li>MGC_Orbital_LunarCourt</li>
+			<li>MGC_Orbital_LunarCourt</li>
+			<li>Orbital_Exotic</li>
+			<li>Orbital_BulkGoods</li>
+		</orbitalTraderKinds>
+	</FactionDef>
+
+	<RulePackDef>
+		<defName>MGC_NamerFactionLunarCourt</defName>
+		<rulePack>
+			<rulesStrings>
+				<li>r_name->The Lunar Court</li>
+				<li>r_name->The [adj] Court</li>
+				<li>r_name->The Court of the [adj] Moon</li>
+				<li>adj->Jade</li>
+				<li>adj->Silver</li>
+				<li>adj->Pale</li>
+				<li>adj->High</li>
+				<li>adj->Full</li>
+				<li>adj->Mochi</li>
+			</rulesStrings>
+		</rulePack>
+	</RulePackDef>
+
+	<TraderKindDef>
+		<defName>MGC_Orbital_LunarCourt</defName>
+		<label>lunar court</label>
+		<orbital>true</orbital>
+		<faction>MGC_LunarCourt</faction>
+		<stockGenerators>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>Silver</thingDef>
+				<countRange>1500~3000</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>Jade</thingDef>
+				<countRange>60~150</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>Gold</thingDef>
+				<countRange>40~100</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>MedicineUltratech</thingDef>
+				<countRange>4~10</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>MechSerumHealer</thingDef>
+				<countRange>0~1</countRange>
+			</li>
+			<li Class="StockGenerator_MarketValue">
+				<tradeTag>Art</tradeTag>
+				<countRange>3~6</countRange>
+			</li>
+			<li Class="StockGenerator_BuyTradeTag"><tag>Art</tag></li>
+			<li Class="StockGenerator_BuyExpensiveSimple" />
+		</stockGenerators>
+	</TraderKindDef>
+</Defs>

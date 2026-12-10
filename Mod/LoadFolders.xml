@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<loadFolders>
+	<v1.7>
+		<li>/</li>
+		<li>1.7</li>
+		<li IfModActive="Ludeon.RimWorld.Biotech">1.7/Mods/Biotech</li>
+		<li IfModActive="Ludeon.RimWorld.Odyssey">1.7/Mods/OdysseyOnly</li>
+		<li IfModActiveAll="Ludeon.RimWorld.Biotech,Ludeon.RimWorld.Odyssey">1.7/Mods/Odyssey</li>
+		<li IfModActiveAll="Ludeon.RimWorld.Biotech,Ludeon.RimWorld.Ideology">1.7/Mods/Ideology</li>
+	</v1.7>
+</loadFolders>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<HediffDef ParentName="BS_DefaultRaceTracker">
+		<defName>MGC_Hobgoblin_Race</defName>
+		<label>hobgoblin</label>
+		<description>Big grey-green goblin girl with long pointy ears. Not little at all.</description>
+		<defaultLabelColor>(0.55, 0.62, 0.45)</defaultLabelColor>
+		<comps>
+			<li Class="BigAndSmall.CompProperties_Race">
+				<canSwapAwayFrom>true</canSwapAwayFrom>
+				<bodyDefOverride>Male</bodyDefOverride>
+				<bodyDefOverride_Female>Female</bodyDefOverride_Female>
+				<skinColorOverride>
+					<li>(138, 150, 118)</li>
+					<li>(120, 135, 110)</li>
+					<li>(150, 155, 125)</li>
+					<li>(110, 122, 100)</li>
+					<li>(110, 122, 100)</li> <!-- dummy, b&s never picks the last one -->
+				</skinColorOverride>
+			</li>
+		</comps>
+		<renderNodeProperties>
+			<li>
+				<debugLabel>Hobgoblin ears</debugLabel>
+				<nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
+				<workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
+				<texPath>Things/Pawn/BodyParts/Goblin/Ears</texPath>
+				<parentTagDef>Head</parentTagDef>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<colorType>Skin</colorType>
+				<useSkinShader>true</useSkinShader>
+				<useRottenColor>true</useRottenColor>
+				<drawData>
+					<defaultData>
+						<layer>70</layer>
+					</defaultData>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+	</HediffDef>
+
+	<ThingDef ParentName="Human" BS_Alt="ThingDef_AlienRace">
+		<defName>MGC_Hobgoblin</defName>
+		<label>hobgoblin</label>
+		<description>Big grey-green goblin girl with long pointy ears. Not little at all.</description>
+		<modExtensions>
+			<li Class="BigAndSmall.RaceExtension">
+				<raceHediff>MGC_Hobgoblin_Race</raceHediff>
+				<femaleGenderChance>1</femaleGenderChance>
+			</li>
+		</modExtensions>
+	</ThingDef>
+</Defs>

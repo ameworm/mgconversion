@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<HediffDef>
+		<defName>MGC_HiveStrings</defName>
+		<label>hive strings</label>
+		<description>Mechanites from the hive have crawled into her joints and pull her around like a puppet. She's still in there somewhere, watching everything. While the strings are in she can't be talked into anything.\n\nSomebody with a steady hand could cut her free.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(0.6, 0.8, 0.9)</defaultLabelColor>
+		<isBad>true</isBad>
+		<makesSickThought>false</makesSickThought>
+		<everCurableByItem>false</everCurableByItem>
+		<stages>
+			<li>
+				<painFactor>0</painFactor>
+				<blocksMentalBreaks>true</blocksMentalBreaks>
+				<disablesNeeds>
+					<li>Food</li>
+					<li>Rest</li>
+					<li>Joy</li>
+					<li>Mood</li>
+				</disablesNeeds>
+				<capMods>
+					<li>
+						<capacity>Talking</capacity>
+						<setMax>0</setMax>
+					</li>
+				</capMods>
+				<statOffsets>
+					<MoveSpeed>-0.3</MoveSpeed>
+				</statOffsets>
+			</li>
+		</stages>
+		<comps>
+			<li Class="MGConversion.HediffCompProperties_HiveStrings">
+				<freedThought>MGC_CutFree</freedThought>
+			</li>
+		</comps>
+	</HediffDef>
+
+	<ThoughtDef>
+		<defName>MGC_CutFree</defName>
+		<durationDays>15</durationDays>
+		<stages>
+			<li>
+				<label>cut free</label>
+				<description>The hive had me on strings. I saw everything my hands did and couldn't stop any of it. Now they're mine again.</description>
+				<baseMoodEffect>10</baseMoodEffect>
+			</li>
+		</stages>
+	</ThoughtDef>
+
+	<RecipeDef ParentName="SurgeryFlesh">
+		<defName>MGC_CutHiveStrings</defName>
+		<label>cut hive strings</label>
+		<description>Carefully cut the hive's mechanite strings out of a hollow porcelain's joints. If it goes wrong she might not make it.</description>
+		<workerClass>Recipe_RemoveHediff</workerClass>
+		<jobString>Cutting hive strings out of TargetA.</jobString>
+		<workAmount>4500</workAmount>
+		<hideBodyPartNames>true</hideBodyPartNames>
+		<isViolation>false</isViolation>
+		<targetsBodyPart>false</targetsBodyPart>
+		<removesHediff>MGC_HiveStrings</removesHediff>
+		<successfullyRemovedHediffMessage>{0} cut the hive strings out of {1}. She's free.</successfullyRemovedHediffMessage>
+		<deathOnFailedSurgeryChance>0.15</deathOnFailedSurgeryChance>
+		<skillRequirements>
+			<Medicine>8</Medicine>
+		</skillRequirements>
+		<recipeUsers>
+			<li>MGC_Doll</li>
+		</recipeUsers>
+		<ingredients>
+			<li>
+				<filter><categories><li>Medicine</li></categories></filter>
+				<count>2</count>
+			</li>
+			<li>
+				<filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<categories><li>Medicine</li></categories>
+			<thingDefs><li>ComponentIndustrial</li></thingDefs>
+		</fixedIngredientFilter>
+	</RecipeDef>
+
+	<PawnKindDef ParentName="SpaceRefugeeBase">
+		<defName>MGC_HollowDoll</defName>
+		<label>hollow porcelain</label>
+		<race>MGC_Doll</race>
+		<defaultFactionDef>Mechanoid</defaultFactionDef>
+		<combatPower>60</combatPower>
+		<isFighter>true</isFighter>
+		<backstoryCryptosleepCommonality>0</backstoryCryptosleepCommonality>
+		<backstoryFiltersOverride Inherit="False">
+			<li>
+				<categoriesChildhood>
+					<li>MGC_PorcelainChild</li>
+				</categoriesChildhood>
+				<categoriesAdulthood>
+					<li>MGC_PorcelainServant</li>
+					<li>MGC_PorcelainSoldier</li>
+				</categoriesAdulthood>
+			</li>
+		</backstoryFiltersOverride>
+		<chemicalAddictionChance>0</chemicalAddictionChance>
+		<techHediffsChance>0</techHediffsChance>
+		<apparelMoney>100~400</apparelMoney>
+		<gearHealthRange>0.2~0.6</gearHealthRange>
+		<weaponMoney>200~500</weaponMoney>
+		<weaponTags>
+			<li>SimpleGun</li>
+			<li>Gun</li>
+			<li>MedievalMeleeDecent</li>
+		</weaponTags>
+		<startingHediffs>
+			<li>
+				<def>MGC_HiveStrings</def>
+				<chance>1</chance>
+			</li>
+		</startingHediffs>
+		<preventIdeo>true</preventIdeo>
+		<initialWillRange>1~3</initialWillRange>
+		<initialResistanceRange>6~12</initialResistanceRange>
+		<useFactionXenotypes>false</useFactionXenotypes>
+		<xenotypeSet Inherit="False">
+			<xenotypeChances>
+				<MGC_DollCombat>0.6</MGC_DollCombat>
+				<MGC_DollServant>0.4</MGC_DollServant>
+			</xenotypeChances>
+		</xenotypeSet>
+	</PawnKindDef>
+</Defs>

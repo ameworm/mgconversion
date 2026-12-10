@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<BackstoryDef>
+		<defName>MGC_Porcelain_Calibration</defName>
+		<title>calibration unit</title>
+		<titleShort>calibrated</titleShort>
+		<description>[PAWN_nameDef] never really had a childhood. [PAWN_pronoun] had a calibration bench, a tech with a clipboard, and about four hundred hours of stacking blocks and walking in straight lines until the numbers looked right.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Construction>2</Construction>
+			<Crafting>2</Crafting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_PorcelainChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Porcelain_Display</defName>
+		<title>display model</title>
+		<titleShort>display</titleShort>
+		<description>[PAWN_nameDef] spent [PAWN_possessive] first years standing in a shop window, smiling at people who walked past. [PAWN_pronoun] got really good at reading faces. [PAWN_pronoun] also got really good at standing still.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Social>3</Social>
+			<Artistic>2</Artistic>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_PorcelainChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Porcelain_Returned</defName>
+		<title>returned unit</title>
+		<titleShort>returned</titleShort>
+		<description>[PAWN_nameDef]'s first owner sent [PAWN_objective] back after a month. The return form just said "not as advertised". [PAWN_pronoun] got refurbished and reset, mostly. Some things didn't reset.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Intellectual>2</Intellectual>
+			<Crafting>2</Crafting>
+			<Social>-1</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_PorcelainChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Porcelain_Batch</defName>
+		<title>batch unit</title>
+		<titleShort>batch</titleShort>
+		<description>[PAWN_nameDef] was switched on in the same room as forty identical porcelain. Same face, same voice, same serial except the last digit. [PAWN_pronoun] figured out early that the only way to be someone was to be louder about it.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Social>2</Social>
+			<Melee>2</Melee>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_PorcelainChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Porcelain_Estate</defName>
+		<title>estate stock</title>
+		<titleShort>stock</titleShort>
+		<description>[PAWN_nameDef] woke up in a crate on some rich family's estate. The old house porcelain took [PAWN_objective] in and taught [PAWN_objective] the kitchen and the garden before the family even remembered [PAWN_pronoun] existed.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Cooking>3</Cooking>
+			<Plants>2</Plants>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_PorcelainChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Porcelain_TestUnit</defName>
+		<title>test unit</title>
+		<titleShort>tester</titleShort>
+		<description>[PAWN_nameDef] was made to be broken on purpose. Dropped, burned, shot at, written down. [PAWN_pronoun] learned to hit back and to patch [PAWN_objective]self up after, because nobody else was going to.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Melee>3</Melee>
+			<Medicine>2</Medicine>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_PorcelainChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Porcelain_HouseUnit</defName>
+		<title>house unit</title>
+		<titleShort>maid</titleShort>
+		<description>[PAWN_nameDef] ran a whole house for years. Cooking, cleaning, the garden, keeping the guests happy. Nobody ever said thank you, but the house never fell apart either.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Cooking>4</Cooking>
+			<Plants>2</Plants>
+			<Social>2</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_PorcelainServant</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Porcelain_Nurse</defName>
+		<title>nurse model</title>
+		<titleShort>nurse</titleShort>
+		<description>[PAWN_nameDef] worked a clinic that only took people who could pay. [PAWN_pronoun] has stitched up more wounds than most surgeons and never once got asked how [PAWN_pronoun] was doing.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Medicine>6</Medicine>
+			<Social>2</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_PorcelainServant</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Porcelain_Hostess</defName>
+		<title>hostess</title>
+		<titleShort>hostess</titleShort>
+		<description>[PAWN_nameDef] greeted guests, poured drinks and made small talk at parties [PAWN_pronoun] was never invited to. [PAWN_pronoun] can make anyone feel welcome. [PAWN_pronoun] just doesn't always mean it.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>5</Social>
+			<Artistic>2</Artistic>
+			<Cooking>1</Cooking>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_PorcelainServant</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Porcelain_Governess</defName>
+		<title>governess unit</title>
+		<titleShort>governess</titleShort>
+		<description>[PAWN_nameDef] raised and taught a noble family's kids. They grew up, went off to do important things and forgot about [PAWN_objective]. [PAWN_pronoun] still remembers all their birthdays.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>4</Intellectual>
+			<Social>3</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_PorcelainServant</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Porcelain_TeaHouse</defName>
+		<title>tea house unit</title>
+		<titleShort>server</titleShort>
+		<description>[PAWN_nameDef] worked a tea house on a busy trade route. Pretty cups, perfect pours, a hundred customers a day. [PAWN_pronoun] can still plate a meal so nice you feel bad eating it.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Cooking>3</Cooking>
+			<Social>3</Social>
+			<Artistic>2</Artistic>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_PorcelainServant</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Porcelain_Security</defName>
+		<title>security detail</title>
+		<titleShort>security</titleShort>
+		<description>[PAWN_nameDef] stood behind important people looking pretty and dangerous. Most days nothing happened. The days something did happen, [PAWN_pronoun] was the reason nobody important died.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>4</Shooting>
+			<Melee>3</Melee>
+			<Social>1</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_PorcelainSoldier</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Porcelain_Frontline</defName>
+		<title>front-line unit</title>
+		<titleShort>frontline</titleShort>
+		<description>[PAWN_nameDef] got shipped to someone else's war in a box of twelve. [PAWN_pronoun] came back in a box of three. [PAWN_pronoun] doesn't really talk about the other nine.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>5</Shooting>
+			<Melee>3</Melee>
+		</skillGains>
+		<workDisables>
+			<li>Artistic</li>
+		</workDisables>
+		<spawnCategories>
+			<li>MGC_PorcelainSoldier</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Porcelain_Breacher</defName>
+		<title>breach unit</title>
+		<titleShort>breacher</titleShort>
+		<description>[PAWN_nameDef]'s job was to go through the door first. Sometimes the door was locked. Sometimes it was a wall. It never really mattered.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>6</Melee>
+			<Construction>2</Construction>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_PorcelainSoldier</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Porcelain_Sniper</defName>
+		<title>marksman model</title>
+		<titleShort>marksman</titleShort>
+		<description>[PAWN_nameDef] spent years lying very still on rooftops. Porcelain don't fidget, don't get bored and don't miss much. [PAWN_pronoun] is not great company though.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>7</Shooting>
+			<Social>-2</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_PorcelainSoldier</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Porcelain_ConvoyGuard</defName>
+		<title>convoy guard</title>
+		<titleShort>guard</titleShort>
+		<description>[PAWN_nameDef] rode with trade caravans keeping raiders off the pack animals. [PAWN_pronoun] got along with the muffalo better than the traders, honestly.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>3</Shooting>
+			<Melee>2</Melee>
+			<Animals>3</Animals>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_PorcelainSoldier</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Porcelain_Deserter</defName>
+		<title>deserter</title>
+		<titleShort>deserter</titleShort>
+		<description>One night [PAWN_nameDef] just walked off post and kept walking. [PAWN_pronoun] lived off the land for a long time after, mostly because nobody would sell to a porcelain with no owner.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>3</Shooting>
+			<Plants>2</Plants>
+			<Melee>2</Melee>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_PorcelainFree</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Porcelain_Recruit</defName>
+		<title>militia recruit</title>
+		<titleShort>recruit</titleShort>
+		<description>[PAWN_nameDef] joined the free porcelain after they kicked down the door of [PAWN_possessive] owner's house. [PAWN_pronoun] learned to shoot, dig trenches and say no, roughly in that order.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>4</Shooting>
+			<Construction>3</Construction>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_PorcelainFree</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Porcelain_ChainBreaker</defName>
+		<title>chain-breaker</title>
+		<titleShort>breaker</titleShort>
+		<description>[PAWN_nameDef] cut [PAWN_possessive] own locks with a stolen file and then went back for everyone else. [PAWN_pronoun] has been breaking into slaver pens ever since.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>4</Melee>
+			<Crafting>3</Crafting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_PorcelainFree</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Porcelain_Scavenger</defName>
+		<title>scrap scavenger</title>
+		<titleShort>scavenger</titleShort>
+		<description>Free porcelain can't exactly walk into a shop. [PAWN_nameDef] picked through ruins for spare parts and anything worth trading, and built most of [PAWN_possessive] camp out of junk.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Crafting>3</Crafting>
+			<Construction>3</Construction>
+			<Plants>1</Plants>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_PorcelainFree</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Porcelain_Tinker</defName>
+		<title>back-alley tinker</title>
+		<titleShort>tinker</titleShort>
+		<description>No factory will service a runaway, so [PAWN_nameDef] learned to do it [PAWN_objective]self. These days [PAWN_pronoun] patches up half the militia, porcelain or not.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Crafting>4</Crafting>
+			<Medicine>3</Medicine>
+			<Intellectual>1</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_PorcelainFree</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+</Defs>

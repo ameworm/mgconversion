@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/XenotypeDef[defName="Genie"]</xpath>
+		<value>
+			<li Class="BigAndSmall.XenotypeExtension">
+				<setRace>MGC_Arachne</setRace>
+				<forceRace>true</forceRace>
+			</li>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/XenotypeDef[defName="Genie"]/label</xpath>
+		<value><label>arachne</label></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/XenotypeDef[defName="Genie"]/description</xpath>
+		<value><description>Arachne are spider girls who are born engineers. Their long fingers and knack for machines make them super precise, and they stay calm when everyone else panics. They're fragile though, pain hits them extra hard, and they're not great with people since their brains are all machines and no feelings.\n\nWay back, an old space navy bred their ancestors to work on big starships, where eight legs make climbing around machinery easy. These days they just have kids like anyone else and do all kinds of jobs.</description></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/XenotypeDef[defName="Genie"]/descriptionShort</xpath>
+		<value><descriptionShort>Spider girls who are born engineers. Great with machines and very calm, but fragile, sensitive to pain and kinda awkward with people.</descriptionShort></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/XenotypeDef[defName="Genie"]/genes</xpath>
+		<value>
+			<genes>
+				<li>ElongatedFingers</li>
+				<li>AptitudeRemarkable_Intellectual</li>
+				<li>AptitudeRemarkable_Crafting</li>
+				<li>AptitudeTerrible_Social</li>
+				<li>AptitudePoor_Animals</li>
+				<li>AptitudePoor_Plants</li>
+				<li>Pain_Extra</li>
+				<li>Delicate</li>
+				<li>Aggression_DeadCalm</li>
+				<li>MGC_SilkSpinner</li>
+				<li>MGC_RaceGene_Arachne</li>
+			</genes>
+		</value>
+	</Operation>
+</Patch>

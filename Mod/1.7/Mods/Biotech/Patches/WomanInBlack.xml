@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/IncidentDef[defName="StrangerInBlackJoin"]/pawnKind</xpath>
+		<value><pawnKind>MGC_WomanInBlack</pawnKind></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/IncidentDef[defName="StrangerInBlackJoin"]/pawnFixedGender</xpath>
+		<value><pawnFixedGender>Female</pawnFixedGender></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/IncidentDef[defName="StrangerInBlackJoin"]/label</xpath>
+		<value><label>woman in black</label></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/IncidentDef[defName="StrangerInBlackJoin"]/letterLabel</xpath>
+		<value><letterLabel>Woman in black</letterLabel></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/IncidentDef[defName="StrangerInBlackJoin"]/letterText</xpath>
+		<value><letterText>A banshee of the Keening has shown up in black. Someone here is about to die, and [PAWN_pronoun] heard it coming. [PAWN_pronoun] isn't going to let that happen.\n\n[PAWN_pronoun] might even be family.</letterText></value>
+	</Operation>
+</Patch>

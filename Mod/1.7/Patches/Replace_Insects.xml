@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<!-- editing vanilla pawnkinds bc infestations and ancient pods use them hardcoded -->
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/PawnKindDef[defName="Megascarab"]/race</xpath>
+		<value><race>MGC_Megascarab</race></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/PawnKindDef[defName="Spelopede"]/race</xpath>
+		<value><race>MGC_Spelopede</race></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/PawnKindDef[defName="Megaspider"]/race</xpath>
+		<value><race>MGC_Megaspider</race></value>
+	</Operation>
+
+	<Operation Class="PatchOperationRemove">
+		<xpath>Defs/PawnKindDef[defName="Megascarab" or defName="Spelopede" or defName="Megaspider"]/lifeStages</xpath>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/PawnKindDef[defName="Megascarab" or defName="Spelopede" or defName="Megaspider"]</xpath>
+		<value>
+			<startingHediffs>
+				<li>
+					<def>MGC_HiveReserves</def>
+					<chance>1</chance>
+				</li>
+			</startingHediffs>
+			<preventIdeo>true</preventIdeo>
+			<apparelMoney>0~0</apparelMoney>
+			<weaponMoney>0~0</weaponMoney>
+			<chemicalAddictionChance>0</chemicalAddictionChance>
+			<combatEnhancingDrugsChance>0</combatEnhancingDrugsChance>
+			<invNutrition>0</invNutrition>
+			<initialResistanceRange>10~20</initialResistanceRange>
+			<initialWillRange>2~5</initialWillRange>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationRemove">
+		<success>Always</success>
+		<xpath>Defs/BiomeDef/*/Megascarab</xpath>
+	</Operation>
+</Patch>

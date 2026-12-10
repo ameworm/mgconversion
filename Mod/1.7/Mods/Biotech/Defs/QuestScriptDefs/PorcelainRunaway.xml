@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<PawnKindDef ParentName="SpaceRefugeeBase">
+		<defName>MGC_DollRunaway</defName>
+		<backstoryFiltersOverride Inherit="False">
+			<li>
+				<categoriesChildhood>
+					<li>MGC_PorcelainChild</li>
+				</categoriesChildhood>
+				<categoriesAdulthood>
+					<li>MGC_PorcelainServant</li>
+					<li>MGC_PorcelainSoldier</li>
+				</categoriesAdulthood>
+				<commonality>0.7</commonality>
+			</li>
+			<li>
+				<categoriesChildhood>
+					<li>MGC_PorcelainChild</li>
+				</categoriesChildhood>
+				<categoriesAdulthood>
+					<li>MGC_PorcelainFree</li>
+				</categoriesAdulthood>
+				<commonality>0.3</commonality>
+			</li>
+		</backstoryFiltersOverride>
+		<label>runaway porcelain</label>
+		<apparelMoney>0~400</apparelMoney>
+		<chemicalAddictionChance>0</chemicalAddictionChance>
+		<initialWillRange>1~3</initialWillRange>
+		<initialResistanceRange>6~12</initialResistanceRange>
+		<useFactionXenotypes>false</useFactionXenotypes>
+		<xenotypeSet Inherit="False">
+			<xenotypeChances>
+				<MGC_DollServant>0.6</MGC_DollServant>
+				<MGC_DollCombat>0.4</MGC_DollCombat>
+			</xenotypeChances>
+		</xenotypeSet>
+	</PawnKindDef>
+
+	<QuestScriptDef>
+		<defName>MGC_PorcelainRunaway</defName>
+		<rootSelectionWeight>0.4</rootSelectionWeight>
+		<rootMinPoints>0</rootMinPoints>
+		<expireDaysRange>0.3</expireDaysRange>
+		<rootIncreasesPopulation>true</rootIncreasesPopulation>
+		<defaultCharity>true</defaultCharity>
+		<successHistoryEvent MayRequire="Ludeon.RimWorld.Ideology">CharityFulfilled_ThreatReward_Joiner</successHistoryEvent>
+		<failedOrExpiredHistoryEvent MayRequire="Ludeon.RimWorld.Ideology">CharityRefused_ThreatReward_Joiner</failedOrExpiredHistoryEvent>
+		<questNameRules>
+			<rulesStrings>
+				<li>questName->Runaway Porcelain</li>
+				<li>questName->Cut Strings</li>
+				<li>questName->[joiner_nameDef] Ran Away</li>
+				<li>questName->[joiner_nameDef] and the Slavers</li>
+				<li>questName->Hiding [joiner_nameDef]</li>
+				<li>questName->Not For Sale</li>
+			</rulesStrings>
+		</questNameRules>
+		<questDescriptionRules>
+			<rulesStrings>
+				<li>questDescription->A porcelain named [joiner_nameDef] is calling out from nearby. [joiner_pronoun] got out of a slaver pen and [enemyFaction_pawnsPlural] from [enemyFaction_name] are right behind [joiner_objective].
+\n[joiner_pronoun] wants to stay at [map_definite] for good.
+\nIf you take [joiner_objective] in, you'll have to deal with the [enemyFaction_pawnsPlural] too. They're bringing: \n\n[raid/raidPawnKinds]</li>
+			</rulesStrings>
+		</questDescriptionRules>
+		<root Class="QuestNode_Sequence">
+			<nodes>
+				<li Class="QuestNode_SubScript">
+					<def>Util_RandomizePointsChallengeRating</def>
+				</li>
+				<li Class="QuestNode_GetMap" />
+				<li Class="QuestNode_GetWalkInSpot" />
+
+				<li Class="MGConversion.QuestNode_GetFactionOfDef">
+					<factionDefs>
+						<li>Pirate</li>
+						<li MayRequire="Ludeon.RimWorld.Biotech">PirateWaster</li>
+						<li MayRequire="Ludeon.RimWorld.Biotech">PirateYttakin</li>
+					</factionDefs>
+					<mustBeHostile>true</mustBeHostile>
+					<storeAs>enemyFaction</storeAs>
+				</li>
+				<li Class="QuestNode_GetFaction">
+					<allowEnemy>true</allowEnemy>
+					<mustBePermanentEnemy>true</mustBePermanentEnemy>
+					<storeAs>enemyFaction</storeAs>
+				</li>
+
+				<li Class="MGConversion.QuestNode_GetFactionOfDef">
+					<factionDefs>
+						<li>MGC_DollMilitia</li>
+					</factionDefs>
+					<storeAs>militia</storeAs>
+				</li>
+
+				<li Class="QuestNode_RecordHistoryEvent" MayRequire="Ludeon.RimWorld.Ideology">
+					<historyDef>CharityFulfilled_ThreatReward_Joiner</historyDef>
+				</li>
+
+				<li Class="QuestNode_GeneratePawn">
+					<storeAs>joiner</storeAs>
+					<kindDef>MGC_DollRunaway</kindDef>
+					<allowAddictions>false</allowAddictions>
+					<allowPregnant>false</allowPregnant>
+				</li>
+				<li Class="QuestNode_Delay">
+					<delayTicks>$(randInt(600,1200))</delayTicks>
+					<node Class="QuestNode_Sequence">
+						<nodes>
+							<li Class="QuestNode_PawnsArrive">
+								<pawns>$joiner</pawns>
+								<joinPlayer>true</joinPlayer>
+								<walkInSpot>$walkInSpot</walkInSpot>
+								<isSingleReward>true</isSingleReward>
+								<rewardDetailsHidden>true</rewardDetailsHidden>
+							</li>
+							<li Class="QuestNode_SendSignals">
+								<outSignals>JoinerArrived</outSignals>
+							</li>
+						</nodes>
+					</node>
+				</li>
+
+				<li Class="QuestNode_IsSet">
+					<name>militia</name>
+					<node Class="QuestNode_Sequence">
+						<nodes>
+							<li Class="QuestNode_ChangeFactionGoodwill">
+								<inSignal>JoinerArrived</inSignal>
+								<faction>$militia</faction>
+								<change>15</change>
+								<reason>QuestGoodwillReward</reason>
+								<canSendMessage>true</canSendMessage>
+							</li>
+						</nodes>
+					</node>
+				</li>
+
+				<li Class="QuestNode_Set">
+					<name>raidDelayTicks</name>
+					<value>$(roundToTicksRough(randInt(1800, 2400)))</value>
+				</li>
+				<li Class="QuestNode_Delay">
+					<delayTicks>$raidDelayTicks</delayTicks>
+					<node Class="QuestNode_SubScript">
+						<def>Util_Raid</def>
+						<prefix>raid</prefix>
+						<parms>
+							<inSignal>$inSignal</inSignal>
+							<map>$map</map>
+							<points>$points</points>
+							<enemyFaction>$enemyFaction</enemyFaction>
+							<walkInSpot>$walkInSpot</walkInSpot>
+							<customLetterLabel>{BASELABEL} after [../joiner_nameDef]</customLetterLabel>
+							<customLetterText>{BASETEXT}
+							\nThe [enemyFaction_pawnsPlural] want their porcelain back.</customLetterText>
+						</parms>
+					</node>
+				</li>
+
+				<li Class="QuestNode_Delay">
+					<delayTicks>$($raidDelayTicks+600)</delayTicks>
+					<node Class="QuestNode_End" />
+				</li>
+			</nodes>
+		</root>
+	</QuestScriptDef>
+
+</Defs>

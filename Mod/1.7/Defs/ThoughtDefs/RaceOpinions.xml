@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ThoughtDef>
+		<defName>MGC_SeaKin</defName>
+		<thoughtClass>Thought_SituationalSocial</thoughtClass>
+		<workerClass>MGConversion.ThoughtWorker_RaceOpinion</workerClass>
+		<validWhileDespawned>true</validWhileDespawned>
+		<stages>
+			<li>
+				<label>fellow sea girl</label>
+				<baseOpinionOffset>15</baseOpinionOffset>
+			</li>
+		</stages>
+		<modExtensions>
+			<li Class="MGConversion.RaceOpinionExtension">
+				<races>
+					<li>MGC_Isopod</li>
+					<li>MGC_Oceana</li>
+				</races>
+				<likes>
+					<li>MGC_Oceana</li>
+					<li>MGC_Isopod</li>
+				</likes>
+			</li>
+		</modExtensions>
+	</ThoughtDef>
+	<ThoughtDef>
+		<defName>MGC_ScaryHobgoblin</defName>
+		<thoughtClass>Thought_SituationalSocial</thoughtClass>
+		<workerClass>MGConversion.ThoughtWorker_RaceOpinion</workerClass>
+		<stages>
+			<li>
+				<label>scary hobgoblin</label>
+				<baseOpinionOffset>-10</baseOpinionOffset>
+			</li>
+		</stages>
+		<modExtensions>
+			<li Class="MGConversion.RaceOpinionExtension">
+				<races>
+					<li>MGC_Goblin</li>
+				</races>
+				<likes>
+					<li>MGC_Hobgoblin</li>
+				</likes>
+			</li>
+		</modExtensions>
+	</ThoughtDef>
+
+</Defs>

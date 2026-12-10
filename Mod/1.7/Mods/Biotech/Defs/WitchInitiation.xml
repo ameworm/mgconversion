@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<HediffDef>
+		<defName>MGC_WitchInitiation</defName>
+		<label>witch initiation</label>
+		<description>She has the spark and the coven woke it up. She's been having strange dreams and hearing words in a language she never learned. In a few days she'll be a witch.\n\nThere's no undoing it.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(0.62, 0.45, 0.78)</defaultLabelColor>
+		<isBad>false</isBad>
+		<initialSeverity>0.01</initialSeverity>
+		<maxSeverity>1</maxSeverity>
+		<comps>
+			<li Class="HediffCompProperties_SeverityPerDay">
+				<severityPerDay>0.22</severityPerDay>
+			</li>
+			<li Class="HediffCompProperties_Disappears">
+				<disappearsAfterTicks>270000~330000</disappearsAfterTicks>
+				<showRemainingTime>false</showRemainingTime>
+				<letterLabelOnDisappear>Initiated</letterLabelOnDisappear>
+				<letterTextOnDisappear>The dreams stopped last night. She woke up and lit a candle without touching it.\n\nThere's a witch in your colony now. The coven will want to say hi.</letterTextOnDisappear>
+			</li>
+			<li Class="BigAndSmall.SwapRaceHediffCompProperties">
+				<swapTarget>MGC_Witch</swapTarget>
+				<xenotype>MGC_Witch</xenotype>
+			</li>
+		</comps>
+		<stages>
+			<li>
+				<label>strange dreams</label>
+				<restFallFactor>1.1</restFallFactor>
+			</li>
+			<li>
+				<minSeverity>0.35</minSeverity>
+				<label>old words</label>
+				<restFallFactor>1.2</restFallFactor>
+				<statOffsets>
+					<PsychicSensitivity>0.1</PsychicSensitivity>
+				</statOffsets>
+			</li>
+			<li>
+				<minSeverity>0.7</minSeverity>
+				<label>the spark</label>
+				<restFallFactor>1.2</restFallFactor>
+				<statOffsets>
+					<PsychicSensitivity>0.2</PsychicSensitivity>
+				</statOffsets>
+			</li>
+		</stages>
+	</HediffDef>
+
+	<ThoughtDef>
+		<defName>MGC_WitchDreams</defName>
+		<workerClass>ThoughtWorker_Hediff</workerClass>
+		<hediff>MGC_WitchInitiation</hediff>
+		<validWhileDespawned>true</validWhileDespawned>
+		<stages>
+			<li>
+				<label>strange dreams</label>
+				<description>I keep dreaming about candles and a door I've never seen. It's not scary. It feels like it's waiting for me.</description>
+				<baseMoodEffect>2</baseMoodEffect>
+			</li>
+			<li>
+				<label>old words</label>
+				<description>There are words in my head in a language I never learned. I know what they mean. I don't know how.</description>
+				<baseMoodEffect>-3</baseMoodEffect>
+			</li>
+			<li>
+				<label>the spark</label>
+				<description>Something's about to open up. I can feel it right behind my eyes.</description>
+				<baseMoodEffect>5</baseMoodEffect>
+			</li>
+		</stages>
+	</ThoughtDef>
+
+</Defs>

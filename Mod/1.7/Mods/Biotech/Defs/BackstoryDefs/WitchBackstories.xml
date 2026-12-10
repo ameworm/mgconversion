@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<BackstoryDef>
+		<defName>MGC_Witch_Hedge</defName>
+		<title>hedge witch</title>
+		<titleShort>hedge witch</titleShort>
+		<description>[PAWN_nameDef] was the village healer long before the coven found [PAWN_objective]. Half [PAWN_possessive] remedies were herbs and half were something else, and nobody ever asked which half worked. [PAWN_pronoun] also kept the wolves off the herb patches with an old rifle, and never needed more than one shot.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Medicine>4</Medicine>
+			<Plants>3</Plants>
+			<Shooting>2</Shooting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_Witch</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Witch_FortuneTeller</defName>
+		<title>fortune teller</title>
+		<titleShort>fortune teller</titleShort>
+		<description>[PAWN_nameDef] read fortunes at a traveling fair for years and made almost all of it up. Then one day [PAWN_pronoun] told a man he'd be dead by morning and couldn't work out why [PAWN_pronoun] said it. He was. The coven showed up a week later.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>5</Social>
+			<Intellectual>2</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_Witch</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Witch_LateBloomer</defName>
+		<title>late bloomer</title>
+		<titleShort>teacher</titleShort>
+		<description>[PAWN_nameDef] taught kids their letters for thirty quiet years. The spark didn't show up until [PAWN_pronoun] was well past fifty. [PAWN_pronoun] says it's the best thing that's ever happened to [PAWN_objective], and [PAWN_pronoun] still grades everyone's spelling.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>4</Intellectual>
+			<Social>3</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_Witch</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Witch_Researcher</defName>
+		<title>psychic researcher</title>
+		<titleShort>researcher</titleShort>
+		<description>[PAWN_nameDef] spent years in a lab trying to prove psychic stuff was all just brain chemistry. When the coven found [PAWN_objective], [PAWN_pronoun] asked for a full explanation first. [PAWN_pronoun] still hasn't gotten one, so [PAWN_pronoun] spends a lot of time at the range taking notes on exactly how often [PAWN_pronoun] hits.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>5</Intellectual>
+			<Shooting>2</Shooting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_Witch</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Witch_CatLady</defName>
+		<title>cat lady</title>
+		<titleShort>cat lady</titleShort>
+		<description>[PAWN_nameDef] lived alone at the edge of town with way too many cats. The cats knew about the spark before anyone else did. One of them, a fussy little thing called Cloe, walked [PAWN_objective] all the way to the coven and then left like it was nothing.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Animals>6</Animals>
+			<Plants>2</Plants>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_Witch</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Witch_Candlemaker</defName>
+		<title>candlemaker</title>
+		<titleShort>candlemaker</titleShort>
+		<description>[PAWN_nameDef] made candles for the coven's rituals before [PAWN_pronoun] had the spark [PAWN_objective]self. [PAWN_pronoun] figured being around it all the time would rub off. Turns out it kind of did.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Crafting>4</Crafting>
+			<Artistic>2</Artistic>
+			<Intellectual>1</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_Witch</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Witch_Eldest</defName>
+		<title>coven elder</title>
+		<titleShort>elder</titleShort>
+		<description>[PAWN_nameDef] has been a witch longer than most of the coven has been alive. [PAWN_pronoun] has initiated dozens of women, taught every one of them to aim, and remembers all their names. [PAWN_pronoun] can't remember where [PAWN_pronoun] left [PAWN_possessive] glasses, though.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>4</Intellectual>
+			<Social>3</Social>
+			<Shooting>3</Shooting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_Witch</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Witch_UncannyHunter</defName>
+		<title>uncanny hunter</title>
+		<titleShort>hunter</titleShort>
+		<description>[PAWN_nameDef] always hit what [PAWN_pronoun] aimed at. Every time, any distance, in the dark, in the rain. The other hunters called it luck until it got creepy. The coven called it the spark and explained the rest.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>6</Shooting>
+			<Animals>2</Animals>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_Witch</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Witch_TrickShooter</defName>
+		<title>trick shooter</title>
+		<titleShort>trick shooter</titleShort>
+		<description>[PAWN_nameDef] did a blindfolded shooting act in a traveling show. The crowd figured there was a trick to it. There wasn't. [PAWN_pronoun] just knew where the bottles were.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>5</Shooting>
+			<Social>2</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_Witch</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Witch_WandCarver</defName>
+		<title>wand carver</title>
+		<titleShort>wand carver</titleShort>
+		<description>Every witch in the coven calls her gun a wand, and [PAWN_nameDef] is the one who makes them. [PAWN_pronoun] carves the stocks, scratches old words into the barrels and won't hand one over until [PAWN_pronoun]'s test-fired it [PAWN_objective]self.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Crafting>4</Crafting>
+			<Shooting>3</Shooting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_Witch</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Witch_CandleSnuffer</defName>
+		<title>candle snuffer</title>
+		<titleShort>snuffer</titleShort>
+		<description>Witch training starts with candles. You line them up fifty paces away and shoot the flames out without touching the wax. [PAWN_nameDef] got so good at it the coven made [PAWN_objective] guard the road in, and nobody's gotten past [PAWN_objective] since.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>6</Shooting>
+			<Intellectual>1</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_Witch</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+</Defs>

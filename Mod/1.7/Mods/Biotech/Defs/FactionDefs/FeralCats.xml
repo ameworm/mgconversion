@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<FactionDef ParentName="TribeBase">
+		<defName>MGC_FeralCats</defName>
+		<label>feral cat tribe</label>
+		<description>A wild catgirl tribe that never bothered with clothes and thinks you're weird for wearing them. They hunt, nap in the sun and fight anyone who gets too close to their territory.\n\nThey stick to warm places. Nobody's sure if they used to be civilized and forgot, or just never cared.</description>
+		<pawnSingular>catgirl</pawnSingular>
+		<pawnsPlural>catgirls</pawnsPlural>
+		<leaderTitle>top cat</leaderTitle>
+		<factionNameMaker>MGC_NamerFactionFeralCats</factionNameMaker>
+		<colorSpectrum>
+			<li>(0.95, 0.60, 0.25)</li>
+			<li>(0.85, 0.75, 0.55)</li>
+		</colorSpectrum>
+		<maxConfigurableAtWorldCreation>9999</maxConfigurableAtWorldCreation>
+		<configurationListOrderPriority>810</configurationListOrderPriority>
+		<requiredMemes>
+			<li MayRequire="Ludeon.RimWorld.Ideology">Nudism</li>
+		</requiredMemes>
+		<xenotypeSet Inherit="False">
+			<xenotypeChances>
+				<MGC_Catgirl>1</MGC_Catgirl>
+			</xenotypeChances>
+		</xenotypeSet>
+		<allowedArrivalTemperatureRange>10~45</allowedArrivalTemperatureRange>
+		<minSettlementTemperatureChanceCurve>
+			<points>
+				<li>(0, 0.02)</li>
+				<li>(10, 0.2)</li>
+				<li>(18, 1)</li>
+				<li>(30, 1)</li>
+			</points>
+		</minSettlementTemperatureChanceCurve>
+		<dialogFactionGreetingHostile>MGC_FeralCatFactionGreetingHostile</dialogFactionGreetingHostile>
+		<dialogFactionGreetingHostileAppreciative>MGC_FeralCatFactionGreetingHostileAppreciative</dialogFactionGreetingHostileAppreciative>
+		<dialogFactionGreetingWary>MGC_FeralCatFactionGreetingWary</dialogFactionGreetingWary>
+		<dialogFactionGreetingWarm>MGC_FeralCatFactionGreetingWarm</dialogFactionGreetingWarm>
+		<dialogMilitaryAidSent>MGC_FeralCatMilitaryAidSent</dialogMilitaryAidSent>
+	</FactionDef>
+
+	<RulePackDef>
+		<defName>MGC_NamerFactionFeralCats</defName>
+		<include>
+			<li>TribalWordUtility</li>
+		</include>
+		<rulePack>
+			<rulesStrings>
+				<li>r_name->The [cat] [pride]</li>
+				<li>r_name->[cat] [pride]</li>
+				<li>r_name->The [pride] of [WordTribal]</li>
+				<li>r_name->[WordTribal] [pride]</li>
+				<li>cat->Sunpaw</li>
+				<li>cat->Longclaw</li>
+				<li>cat->Tallgrass</li>
+				<li>cat->Whisker</li>
+				<li>cat->Warmstone</li>
+				<li>cat->Torn Ear</li>
+				<li>cat->Ninelives</li>
+				<li>cat->Sandfur</li>
+				<li>cat->Nightstalk</li>
+				<li>cat->Fishbone</li>
+				<li>cat->Dozing</li>
+				<li>pride->Pride</li>
+				<li>pride->Prowl</li>
+				<li>pride->Clowder</li>
+				<li>pride->Litter</li>
+				<li>pride->Claws</li>
+				<li>pride->Tribe</li>
+			</rulesStrings>
+		</rulePack>
+	</RulePackDef>
+</Defs>

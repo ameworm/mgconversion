@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<FactionDef ParentName="OutlanderFactionBase">
+		<defName>MGC_HarpyPost</defName>
+		<label>harpy post</label>
+		<description>Harpy couriers. If something needs to get somewhere, a harpy takes it: letters, parcels, the Keening's notes, lunar court orders, whatever the free porcelain are smuggling this week. They don't take sides and they swear they never read the mail.\n\nNobody believes that last part. Harpies know everyone's business, and if you're nice to them they might even tell you some of it.\n\nThey've got good gear, since a courier that gets robbed doesn't stay in business long.</description>
+		<pawnSingular>courier</pawnSingular>
+		<pawnsPlural>couriers</pawnsPlural>
+		<leaderTitle>postmistress</leaderTitle>
+		<techLevel>Spacer</techLevel>
+		<factionNameMaker>MGC_NamerFactionHarpyPost</factionNameMaker>
+		<colorSpectrum>
+			<li>(0.85, 0.65, 0.25)</li>
+			<li>(0.35, 0.50, 0.75)</li>
+		</colorSpectrum>
+		<maxConfigurableAtWorldCreation>9999</maxConfigurableAtWorldCreation>
+		<configurationListOrderPriority>807</configurationListOrderPriority>
+		<xenotypeSet Inherit="False">
+			<xenotypeChances>
+				<MGC_Harpy>999</MGC_Harpy>
+			</xenotypeChances>
+		</xenotypeSet>
+		<fixedLeaderKinds>
+			<li>MGC_HarpyPostmistress</li>
+		</fixedLeaderKinds>
+		<dialogFactionGreetingHostile>MGC_HarpyFactionGreetingHostile</dialogFactionGreetingHostile>
+		<dialogFactionGreetingHostileAppreciative>MGC_HarpyFactionGreetingHostileAppreciative</dialogFactionGreetingHostileAppreciative>
+		<dialogFactionGreetingWary>MGC_HarpyFactionGreetingWary</dialogFactionGreetingWary>
+		<dialogFactionGreetingWarm>MGC_HarpyFactionGreetingWarm</dialogFactionGreetingWarm>
+		<dialogMilitaryAidSent>MGC_HarpyMilitaryAidSent</dialogMilitaryAidSent>
+		<caravanTraderKinds Inherit="False">
+			<li>Caravan_Outlander_Exotic</li>
+			<li>Caravan_Outlander_CombatSupplier</li>
+			<li>Caravan_Outlander_BulkGoods</li>
+		</caravanTraderKinds>
+		<pawnGroupMakers Inherit="False">
+			<li>
+				<kindDef>Combat</kindDef>
+				<options>
+					<MGC_HarpyEscort>10</MGC_HarpyEscort>
+					<MGC_HarpyCourier>4</MGC_HarpyCourier>
+					<MGC_HarpyPostmistress>1</MGC_HarpyPostmistress>
+				</options>
+			</li>
+			<li>
+				<kindDef>Peaceful</kindDef>
+				<options>
+					<MGC_HarpyCourier>15</MGC_HarpyCourier>
+					<MGC_HarpyEscort>5</MGC_HarpyEscort>
+				</options>
+			</li>
+			<li>
+				<kindDef>Trader</kindDef>
+				<traders>
+					<MGC_HarpyCourier>1</MGC_HarpyCourier>
+				</traders>
+				<carriers>
+					<Muffalo>6</Muffalo>
+					<Dromedary>3</Dromedary>
+					<Alpaca>3</Alpaca>
+				</carriers>
+				<guards>
+					<MGC_HarpyEscort>10</MGC_HarpyEscort>
+				</guards>
+			</li>
+			<li>
+				<kindDef>Settlement</kindDef>
+				<options>
+					<MGC_HarpyEscort>10</MGC_HarpyEscort>
+					<MGC_HarpyCourier>10</MGC_HarpyCourier>
+					<MGC_HarpyPostmistress>1</MGC_HarpyPostmistress>
+				</options>
+			</li>
+		</pawnGroupMakers>
+	</FactionDef>
+
+	<PawnKindDef ParentName="MercenaryBase">
+		<defName>MGC_HarpyCourier</defName>
+		<label>courier</label>
+		<combatPower>45</combatPower>
+		<isFighter>false</isFighter>
+		<apparelMoney>600~1200</apparelMoney>
+		<apparelTags>
+			<li>IndustrialBasic</li>
+			<li>IndustrialAdvanced</li>
+		</apparelTags>
+		<weaponMoney>200~400</weaponMoney>
+		<weaponTags>
+			<li>Revolver</li>
+		</weaponTags>
+		<initialWillRange>1~2</initialWillRange>
+		<initialResistanceRange>8~14</initialResistanceRange>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="MercenaryMidTierBase">
+		<defName>MGC_HarpyEscort</defName>
+		<label>courier escort</label>
+		<combatPower>110</combatPower>
+		<apparelMoney>2000~3200</apparelMoney>
+		<apparelTags>
+			<li>IndustrialAdvanced</li>
+			<li>SpacerMilitary</li>
+		</apparelTags>
+		<weaponMoney>900~1500</weaponMoney>
+		<weaponTags>
+			<li>SpacerGun</li>
+			<li>IndustrialGunAdvanced</li>
+		</weaponTags>
+		<initialResistanceRange>14~22</initialResistanceRange>
+		<skills>
+			<li>
+				<skill>Shooting</skill>
+				<range>8~14</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="MercenaryMidTierBase">
+		<defName>MGC_HarpyPostmistress</defName>
+		<label>postmistress</label>
+		<combatPower>150</combatPower>
+		<factionLeader>true</factionLeader>
+		<apparelMoney>3000~4500</apparelMoney>
+		<apparelTags>
+			<li>IndustrialAdvanced</li>
+			<li>SpacerMilitary</li>
+		</apparelTags>
+		<weaponMoney>1200~2000</weaponMoney>
+		<weaponTags>
+			<li>SpacerGun</li>
+		</weaponTags>
+		<initialResistanceRange>20~30</initialResistanceRange>
+		<skills>
+			<li>
+				<skill>Shooting</skill>
+				<range>10~15</range>
+			</li>
+			<li>
+				<skill>Social</skill>
+				<range>10~16</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<RulePackDef>
+		<defName>MGC_NamerFactionHarpyPost</defName>
+		<rulePack>
+			<rulesStrings>
+				<li>r_name->The [adj] Post</li>
+				<li>r_name->The [adj] Wing Couriers</li>
+				<li>r_name->[place] Post and Parcel</li>
+				<li>adj->Harpy</li>
+				<li>adj->Windward</li>
+				<li>adj->Swift</li>
+				<li>adj->Featherfall</li>
+				<li>adj->Long Flight</li>
+				<li>adj->Skyway</li>
+				<li>place->Highroost</li>
+				<li>place->Galewatch</li>
+				<li>place->Cliffnest</li>
+				<li>place->Stormperch</li>
+			</rulesStrings>
+		</rulePack>
+	</RulePackDef>
+</Defs>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<GeneDef>
+		<defName>MGC_Milky</defName>
+		<label>milky</label>
+		<description>Carriers make milk all the time, no baby needed. Every couple of days there's a fresh batch of milk next to her. Kids don't make any, and neither does anyone who's starving.\n\nMaking milk makes her a bit hungrier.</description>
+		<iconPath>UI/Icons/Genes/Gene_Tough</iconPath>
+		<displayCategory>Miscellaneous</displayCategory>
+		<biostatCpx>1</biostatCpx>
+		<biostatMet>-1</biostatMet>
+		<modExtensions>
+			<li Class="BigAndSmall.PawnExtension">
+				<applyBodyHediff>
+					<li>
+						<hediff>MGC_Milky</hediff>
+					</li>
+				</applyBodyHediff>
+			</li>
+		</modExtensions>
+	</GeneDef>
+
+	<HediffDef>
+		<defName>MGC_Milky</defName>
+		<label>milky</label>
+		<description>She makes milk all the time. Every couple of days there's a fresh batch.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(0.95, 0.95, 0.9)</defaultLabelColor>
+		<isBad>false</isBad>
+		<everCurableByItem>false</everCurableByItem>
+		<stages>
+			<li>
+				<hungerRateFactorOffset>0.15</hungerRateFactorOffset>
+			</li>
+		</stages>
+		<comps>
+			<li Class="MGConversion.HediffCompProperties_Produce">
+				<thing>MGC_CowgirlMilk</thing>
+				<count>10</count>
+				<intervalDays>2</intervalDays>
+			</li>
+		</comps>
+	</HediffDef>
+</Defs>

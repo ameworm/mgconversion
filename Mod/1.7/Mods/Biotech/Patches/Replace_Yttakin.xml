@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/XenotypeDef[defName="Yttakin"]</xpath>
+		<value>
+			<li Class="BigAndSmall.XenotypeExtension">
+				<setRace>MGC_Yttakin</setRace>
+				<forceRace>true</forceRace>
+			</li>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/XenotypeDef[defName="Yttakin"]/label</xpath>
+		<value><label>wolfkin</label></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/XenotypeDef[defName="Yttakin"]/description</xpath>
+		<value><description>Wolfkin come from colonists made to live on freezing planets. The ears and tails are mostly for looks, but they really can psychically call animals to fight with them. They're not fast or accurate, but they're tough, loyal to their pack and keep going long after everyone else drops.\n\nPeople tend to think they're just simple, playful puppies. Wolfkin are happy to let them think that.</description></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/FactionDef[defName="PirateYttakin"]/label</xpath>
+		<value><label>wolfkin pirates</label></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/FactionDef[defName="PirateYttakin"]/description</xpath>
+		<value><description>A tight pack of wolfkin pirates. They don't deal with outsiders, and they'll sic their animals on anyone who disrespects them, or anyone with stuff worth taking.\n\nThey came from the frozen planet Yttak, but they're all over the place now.</description></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/FactionDef[defName="PirateYttakin"]/pawnSingular</xpath>
+		<value><pawnSingular>wolfkin</pawnSingular></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/FactionDef[defName="PirateYttakin"]/pawnsPlural</xpath>
+		<value><pawnsPlural>wolfkin</pawnsPlural></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/XenotypeDef[defName="Yttakin"]/descriptionShort</xpath>
+		<value><descriptionShort>Tough wolf girls made for cold worlds. They can call animals to fight with them. Not fast or accurate, but really hard to put down.</descriptionShort></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/XenotypeDef[defName="Yttakin"]/genes</xpath>
+		<value>
+			<genes>
+				<li>AnimalWarcall</li>
+				<li>Robust</li>
+				<li>AptitudeRemarkable_Animals</li>
+				<li>MeleeDamage_Strong</li>
+				<li>Sleepy</li>
+				<li>PsychicAbility_Dull</li>
+				<li>NakedSpeed</li>
+				<li>WoundHealing_Slow</li>
+				<li>Aggression_Aggressive</li>
+				<li>AptitudeTerrible_Mining</li>
+				<li>MGC_RaceGene_Yttakin</li>
+			</genes>
+		</value>
+	</Operation>
+</Patch>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<HediffDef ParentName="BS_DefaultRaceTracker">
+		<defName>MGC_Doll_Race</defName>
+		<label>porcelain</label>
+		<description>Engineered doll girl with porcelain skin, made to serve or to fight.</description>
+		<defaultLabelColor>(0.95, 0.85, 0.85)</defaultLabelColor>
+		<comps>
+			<li Class="BigAndSmall.CompProperties_Race">
+				<canSwapAwayFrom>true</canSwapAwayFrom>
+				<bodyDefOverride>Male</bodyDefOverride>
+				<bodyDefOverride_Female>Female</bodyDefOverride_Female>
+				<skinColorOverride>
+					<li>(250, 240, 235)</li>
+					<li>(245, 228, 215)</li>
+					<li>(250, 225, 225)</li>
+					<li>(225, 225, 232)</li>
+					<li>(225, 225, 232)</li> <!-- dummy, b&s never picks the last one -->
+				</skinColorOverride>
+				<hairColorOverride>
+					<li>(240, 220, 150)</li>
+					<li>(35, 30, 35)</li>
+					<li>(120, 70, 45)</li>
+					<li>(215, 215, 225)</li>
+					<li>(235, 160, 190)</li>
+					<li>(150, 185, 230)</li>
+					<li>(150, 185, 230)</li> <!-- dummy, b&s never picks the last one -->
+				</hairColorOverride>
+			</li>
+		</comps>
+	</HediffDef>
+
+	<ThingDef ParentName="Human" BS_Alt="ThingDef_AlienRace">
+		<defName>MGC_Doll</defName>
+		<label>porcelain</label>
+		<description>Engineered doll girl with porcelain skin, made to serve or to fight.</description>
+		<modExtensions>
+			<li Class="BigAndSmall.RaceExtension">
+				<raceHediff>MGC_Doll_Race</raceHediff>
+				<femaleGenderChance>1</femaleGenderChance>
+			</li>
+		</modExtensions>
+	</ThingDef>
+</Defs>

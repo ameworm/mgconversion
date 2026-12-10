@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/FactionDef[defName="Mechanoid"]/pawnGroupMakers/li[1]/options</xpath>
+		<value>
+			<MGC_HollowDoll>6</MGC_HollowDoll>
+		</value>
+	</Operation>
+</Patch>

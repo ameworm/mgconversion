@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<FactionDef ParentName="OutlanderFactionBase">
+		<defName>MGC_SilkSyndicate</defName>
+		<label>silk syndicate</label>
+		<description>Arachne weavers who turned spinning silk into an empire. They make the best cloth on the planet, hyperweave and devilstrand included, and they dress everyone who matters. The lunar court's robes are theirs. So is half of what the harpies carry.\n\nThey're rich, polite and very good at contracts. Their shops are staffed by porcelain servants they buy from the slavers, which is why the free porcelain militia would love to burn every one of those shops down.\n\nNever sign anything an arachne hands you without reading it. All of it.</description>
+		<pawnSingular>weaver</pawnSingular>
+		<pawnsPlural>weavers</pawnsPlural>
+		<leaderTitle>grand weaver</leaderTitle>
+		<techLevel>Spacer</techLevel>
+		<factionNameMaker>MGC_NamerFactionSilk</factionNameMaker>
+		<colorSpectrum>
+			<li>(0.55, 0.20, 0.55)</li>
+			<li>(0.90, 0.85, 0.92)</li>
+		</colorSpectrum>
+		<maxConfigurableAtWorldCreation>9999</maxConfigurableAtWorldCreation>
+		<configurationListOrderPriority>808</configurationListOrderPriority>
+		<xenotypeSet Inherit="False">
+			<xenotypeChances>
+				<Genie>999</Genie>
+			</xenotypeChances>
+		</xenotypeSet>
+		<fixedLeaderKinds>
+			<li>MGC_SilkGrandWeaver</li>
+		</fixedLeaderKinds>
+		<disallowedPrecepts>
+			<li MayRequire="Ludeon.RimWorld.Ideology">Slavery_Abhorrent</li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">Slavery_Horrible</li>
+		</disallowedPrecepts>
+		<dialogFactionGreetingHostile>MGC_SilkFactionGreetingHostile</dialogFactionGreetingHostile>
+		<dialogFactionGreetingHostileAppreciative>MGC_SilkFactionGreetingHostileAppreciative</dialogFactionGreetingHostileAppreciative>
+		<dialogFactionGreetingWary>MGC_SilkFactionGreetingWary</dialogFactionGreetingWary>
+		<dialogFactionGreetingWarm>MGC_SilkFactionGreetingWarm</dialogFactionGreetingWarm>
+		<dialogMilitaryAidSent>MGC_SilkMilitaryAidSent</dialogMilitaryAidSent>
+		<caravanTraderKinds Inherit="False">
+			<li>MGC_Caravan_SilkTrader</li>
+			<li>MGC_Caravan_SilkTrader</li>
+			<li>Caravan_Outlander_Exotic</li>
+		</caravanTraderKinds>
+		<pawnGroupMakers Inherit="False">
+			<li>
+				<kindDef>Combat</kindDef>
+				<options>
+					<MGC_SilkEnforcer>10</MGC_SilkEnforcer>
+					<MGC_SilkWeaver>3</MGC_SilkWeaver>
+					<MGC_SilkGrandWeaver>1</MGC_SilkGrandWeaver>
+				</options>
+			</li>
+			<li>
+				<kindDef>Peaceful</kindDef>
+				<options>
+					<MGC_SilkWeaver>15</MGC_SilkWeaver>
+					<MGC_SilkEnforcer>5</MGC_SilkEnforcer>
+				</options>
+			</li>
+			<li>
+				<kindDef>Trader</kindDef>
+				<traders>
+					<MGC_SilkWeaver>1</MGC_SilkWeaver>
+				</traders>
+				<carriers>
+					<Muffalo>6</Muffalo>
+					<Dromedary>3</Dromedary>
+					<Alpaca>3</Alpaca>
+				</carriers>
+				<guards>
+					<MGC_SilkEnforcer>10</MGC_SilkEnforcer>
+				</guards>
+			</li>
+			<li>
+				<kindDef>Settlement</kindDef>
+				<options>
+					<MGC_SilkEnforcer>10</MGC_SilkEnforcer>
+					<MGC_SilkWeaver>10</MGC_SilkWeaver>
+					<MGC_SilkGrandWeaver>1</MGC_SilkGrandWeaver>
+				</options>
+			</li>
+		</pawnGroupMakers>
+	</FactionDef>
+
+	<PawnKindDef ParentName="MercenaryBase">
+		<defName>MGC_SilkWeaver</defName>
+		<label>weaver</label>
+		<combatPower>45</combatPower>
+		<isFighter>false</isFighter>
+		<itemQuality>Good</itemQuality>
+		<apparelMoney>1200~2200</apparelMoney>
+		<apparelTags>
+			<li>IndustrialBasic</li>
+			<li>IndustrialAdvanced</li>
+		</apparelTags>
+		<apparelAllowHeadgearChance>0.3</apparelAllowHeadgearChance>
+		<weaponMoney>200~400</weaponMoney>
+		<weaponTags>
+			<li>Revolver</li>
+		</weaponTags>
+		<initialWillRange>2~3</initialWillRange>
+		<initialResistanceRange>10~16</initialResistanceRange>
+		<skills>
+			<li>
+				<skill>Crafting</skill>
+				<range>8~15</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="MercenaryMidTierBase">
+		<defName>MGC_SilkEnforcer</defName>
+		<label>syndicate enforcer</label>
+		<combatPower>110</combatPower>
+		<itemQuality>Good</itemQuality>
+		<apparelMoney>2000~3200</apparelMoney>
+		<apparelTags>
+			<li>IndustrialAdvanced</li>
+			<li>SpacerMilitary</li>
+		</apparelTags>
+		<weaponMoney>900~1500</weaponMoney>
+		<weaponTags>
+			<li>SpacerGun</li>
+			<li>IndustrialGunAdvanced</li>
+		</weaponTags>
+		<initialResistanceRange>14~22</initialResistanceRange>
+		<skills>
+			<li>
+				<skill>Shooting</skill>
+				<range>8~14</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="MercenaryMidTierBase">
+		<defName>MGC_SilkGrandWeaver</defName>
+		<label>grand weaver</label>
+		<combatPower>150</combatPower>
+		<factionLeader>true</factionLeader>
+		<itemQuality>Excellent</itemQuality>
+		<apparelMoney>3500~5000</apparelMoney>
+		<apparelTags>
+			<li>IndustrialAdvanced</li>
+			<li>SpacerMilitary</li>
+		</apparelTags>
+		<weaponMoney>1200~2000</weaponMoney>
+		<weaponTags>
+			<li>SpacerGun</li>
+		</weaponTags>
+		<initialResistanceRange>20~30</initialResistanceRange>
+		<skills>
+			<li>
+				<skill>Crafting</skill>
+				<range>12~18</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<RulePackDef>
+		<defName>MGC_NamerFactionSilk</defName>
+		<rulePack>
+			<rulesStrings>
+				<li>r_name->The Silk Syndicate</li>
+				<li>r_name->The [adj] Syndicate</li>
+				<li>r_name->[house] Weaving House</li>
+				<li>r_name->The [adj] Loom</li>
+				<li>adj->Silk</li>
+				<li>adj->Gossamer</li>
+				<li>adj->Eightfold</li>
+				<li>adj->Velvet</li>
+				<li>adj->Golden Thread</li>
+				<li>house->Spindle</li>
+				<li>house->Weftwood</li>
+				<li>house->Lacemere</li>
+				<li>house->Silkhollow</li>
+			</rulesStrings>
+		</rulePack>
+	</RulePackDef>
+
+	<TraderKindDef>
+		<defName>MGC_Caravan_SilkTrader</defName>
+		<label>silk trader</label>
+		<stockGenerators>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>Silver</thingDef>
+				<countRange>800~1400</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>Hyperweave</thingDef>
+				<countRange>20~60</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>DevilstrandCloth</thingDef>
+				<countRange>40~100</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>Synthread</thingDef>
+				<countRange>60~150</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>Cloth</thingDef>
+				<countRange>100~250</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>MGC_SpiderSilk</thingDef>
+				<countRange>80~200</countRange>
+			</li>
+			<li Class="StockGenerator_MarketValue">
+				<tradeTag>Clothing</tradeTag>
+				<countRange>5~9</countRange>
+			</li>
+			<li Class="StockGenerator_MarketValue">
+				<tradeTag>BasicClothing</tradeTag>
+				<countRange>3~5</countRange>
+			</li>
+			<li Class="StockGenerator_MarketValue">
+				<tradeTag>Art</tradeTag>
+				<countRange>1~3</countRange>
+			</li>
+			<li Class="StockGenerator_Slaves">
+				<countRange>0~1</countRange>
+				<slaveKindDef>MGC_DollSlave</slaveKindDef>
+			</li>
+			<li Class="StockGenerator_BuyExpensiveSimple" />
+			<li Class="StockGenerator_BuyTradeTag"><tag>Art</tag></li>
+		</stockGenerators>
+	</TraderKindDef>
+</Defs>

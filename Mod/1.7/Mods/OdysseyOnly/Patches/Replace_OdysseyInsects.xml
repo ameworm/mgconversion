@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/PawnKindDef[defName="HiveQueen"]/race</xpath>
+		<value><race>MGC_HiveQueen</race></value>
+	</Operation>
+
+	<Operation Class="PatchOperationRemove">
+		<xpath>Defs/PawnKindDef[defName="HiveQueen"]/lifeStages</xpath>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/PawnKindDef[defName="HiveQueen"]</xpath>
+		<value>
+			<startingHediffs>
+				<li>
+					<def>MGC_HiveReserves</def>
+					<chance>1</chance>
+				</li>
+			</startingHediffs>
+			<preventIdeo>true</preventIdeo>
+			<apparelMoney>0~0</apparelMoney>
+			<weaponMoney>0~0</weaponMoney>
+			<chemicalAddictionChance>0</chemicalAddictionChance>
+			<combatEnhancingDrugsChance>0</combatEnhancingDrugsChance>
+			<invNutrition>0</invNutrition>
+			<initialResistanceRange>40~60</initialResistanceRange>
+			<initialWillRange>6~10</initialWillRange>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/PawnKindDef[defName="Locust"]/race</xpath>
+		<value><race>MGC_Locust</race></value>
+	</Operation>
+
+	<!-- the flying frames are bug sprites, a girl cant use them -->
+	<Operation Class="PatchOperationRemove">
+		<success>Always</success>
+		<xpath>Defs/PawnKindDef[defName="Locust"]/*[self::lifeStages or starts-with(name(), "flyingAnimation")]</xpath>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/PawnKindDef[defName="Locust"]</xpath>
+		<value>
+			<startingHediffs>
+				<li>
+					<def>MGC_HiveReserves</def>
+					<chance>1</chance>
+				</li>
+			</startingHediffs>
+			<preventIdeo>true</preventIdeo>
+			<apparelMoney>0~0</apparelMoney>
+			<weaponMoney>0~0</weaponMoney>
+			<chemicalAddictionChance>0</chemicalAddictionChance>
+			<combatEnhancingDrugsChance>0</combatEnhancingDrugsChance>
+			<invNutrition>0</invNutrition>
+			<initialResistanceRange>10~20</initialResistanceRange>
+			<initialWillRange>2~5</initialWillRange>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="Larva"]/comps</xpath>
+		<value>
+			<li Class="MGConversion.CompProperties_GrowIntoPawn">
+				<days>8~12</days>
+				<kinds>
+					<!-- listed more than once = more likely -->
+					<li>Megascarab</li>
+					<li>Megascarab</li>
+					<li>Megascarab</li>
+					<li>Spelopede</li>
+					<li>Spelopede</li>
+					<li>Locust</li>
+					<li>Locust</li>
+					<li>Megaspider</li>
+				</kinds>
+			</li>
+		</value>
+	</Operation>
+</Patch>

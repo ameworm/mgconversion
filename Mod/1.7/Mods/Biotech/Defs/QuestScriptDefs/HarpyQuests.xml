@@ -1,0 +1,784 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<ThingDef ParentName="ResourceBase">
+		<defName>MGC_HarpyParcel</defName>
+		<label>sealed parcel</label>
+		<description>A parcel wrapped up tight and stamped with the harpy post's seal. The harpies will know if you open it. Probably.</description>
+		<graphicData>
+			<texPath>Things/Item/Parcel</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<stackLimit>1</stackLimit>
+		<statBases>
+			<MarketValue>30</MarketValue>
+			<Mass>2</Mass>
+		</statBases>
+		<thingCategories>
+			<li>ItemsMisc</li>
+		</thingCategories>
+		<comps>
+			<li Class="CompProperties_Usable">
+				<useJob>UseItem</useJob>
+				<useLabel>Open parcel</useLabel>
+				<useDuration>180</useDuration>
+			</li>
+			<li Class="MGConversion.CompProperties_UseEffectOpenBox">
+				<contents>MGC_ParcelLoot</contents>
+			</li>
+			<li Class="CompProperties_UseEffectDestroySelf" />
+		</comps>
+	</ThingDef>
+
+	<ThingSetMakerDef>
+		<defName>MGC_HarpyParcelSet</defName>
+		<root Class="ThingSetMaker_StackCount">
+			<fixedParams>
+				<filter>
+					<thingDefs>
+						<li>MGC_HarpyParcel</li>
+					</thingDefs>
+				</filter>
+				<countRange>1~1</countRange>
+			</fixedParams>
+		</root>
+	</ThingSetMakerDef>
+
+	<ThingSetMakerDef>
+		<defName>MGC_ParcelLoot</defName>
+		<root Class="ThingSetMaker_RandomOption">
+			<options>
+				<li>
+					<weight>3</weight>
+					<thingSetMaker Class="ThingSetMaker_StackCount">
+						<fixedParams>
+							<filter><thingDefs><li>Silver</li></thingDefs></filter>
+							<countRange>40~120</countRange>
+						</fixedParams>
+					</thingSetMaker>
+				</li>
+				<li>
+					<weight>2</weight>
+					<thingSetMaker Class="ThingSetMaker_StackCount">
+						<fixedParams>
+							<filter><thingDefs><li>MealSurvivalPack</li></thingDefs></filter>
+							<countRange>2~4</countRange>
+						</fixedParams>
+					</thingSetMaker>
+				</li>
+				<li>
+					<weight>2</weight>
+					<thingSetMaker Class="ThingSetMaker_StackCount">
+						<fixedParams>
+							<filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter>
+							<countRange>2~4</countRange>
+						</fixedParams>
+					</thingSetMaker>
+				</li>
+				<li>
+					<weight>2</weight>
+					<thingSetMaker Class="ThingSetMaker_StackCount">
+						<fixedParams>
+							<filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter>
+							<countRange>2~5</countRange>
+						</fixedParams>
+					</thingSetMaker>
+				</li>
+				<li>
+					<weight>1</weight>
+					<thingSetMaker Class="ThingSetMaker_StackCount">
+						<fixedParams>
+							<filter><thingDefs><li>Gold</li></thingDefs></filter>
+							<countRange>5~15</countRange>
+						</fixedParams>
+					</thingSetMaker>
+				</li>
+				<li>
+					<weight>1</weight>
+					<thingSetMaker Class="ThingSetMaker_StackCount">
+						<fixedParams>
+							<filter><thingDefs><li>Jade</li></thingDefs></filter>
+							<countRange>10~20</countRange>
+						</fixedParams>
+					</thingSetMaker>
+				</li>
+				<li>
+					<weight>2</weight>
+					<thingSetMaker Class="ThingSetMaker_StackCount">
+						<fixedParams>
+							<filter><thingDefs><li>Beer</li></thingDefs></filter>
+							<countRange>4~8</countRange>
+						</fixedParams>
+					</thingSetMaker>
+				</li>
+				<li>
+					<weight>2</weight>
+					<thingSetMaker Class="ThingSetMaker_StackCount">
+						<fixedParams>
+							<filter><thingDefs><li>Chocolate</li></thingDefs></filter>
+							<countRange>5~10</countRange>
+						</fixedParams>
+					</thingSetMaker>
+				</li>
+				<li>
+					<weight>1</weight>
+					<thingSetMaker Class="ThingSetMaker_StackCount">
+						<fixedParams>
+							<filter><thingDefs><li>SmokeleafJoint</li></thingDefs></filter>
+							<countRange>3~6</countRange>
+						</fixedParams>
+					</thingSetMaker>
+				</li>
+				<li>
+					<weight>2</weight>
+					<thingSetMaker Class="ThingSetMaker_MarketValue">
+						<fixedParams>
+							<filter>
+								<categories>
+									<li>WeaponsRanged</li>
+									<li>WeaponsMelee</li>
+									<li>Apparel</li>
+								</categories>
+							</filter>
+							<countRange>1~1</countRange>
+							<totalMarketValueRange>100~500</totalMarketValueRange>
+						</fixedParams>
+					</thingSetMaker>
+				</li>
+			</options>
+		</root>
+	</ThingSetMakerDef>
+
+	<ThingSetMakerDef>
+		<defName>MGC_ParcelHotLoot</defName>
+		<root Class="ThingSetMaker_RandomOption">
+			<options>
+				<li>
+					<weight>3</weight>
+					<thingSetMaker Class="ThingSetMaker_StackCount">
+						<fixedParams>
+							<filter><thingDefs><li>Yayo</li></thingDefs></filter>
+							<countRange>5~10</countRange>
+						</fixedParams>
+					</thingSetMaker>
+				</li>
+				<li>
+					<weight>2</weight>
+					<thingSetMaker Class="ThingSetMaker_StackCount">
+						<fixedParams>
+							<filter><thingDefs><li>GoJuice</li></thingDefs></filter>
+							<countRange>3~6</countRange>
+						</fixedParams>
+					</thingSetMaker>
+				</li>
+				<li>
+					<weight>2</weight>
+					<thingSetMaker Class="ThingSetMaker_StackCount">
+						<fixedParams>
+							<filter><thingDefs><li>Flake</li></thingDefs></filter>
+							<countRange>10~20</countRange>
+						</fixedParams>
+					</thingSetMaker>
+				</li>
+				<li>
+					<weight>2</weight>
+					<thingSetMaker Class="ThingSetMaker_StackCount">
+						<fixedParams>
+							<filter><thingDefs><li>Gold</li></thingDefs></filter>
+							<countRange>20~40</countRange>
+						</fixedParams>
+					</thingSetMaker>
+				</li>
+				<li>
+					<weight>2</weight>
+					<thingSetMaker Class="ThingSetMaker_StackCount">
+						<fixedParams>
+							<filter><thingDefs><li>Weapon_GrenadeFrag</li></thingDefs></filter>
+							<countRange>1~1</countRange>
+						</fixedParams>
+					</thingSetMaker>
+				</li>
+				<li>
+					<weight>1</weight>
+					<thingSetMaker Class="ThingSetMaker_StackCount">
+						<fixedParams>
+							<filter><thingDefs><li>Luciferium</li></thingDefs></filter>
+							<countRange>2~4</countRange>
+						</fixedParams>
+					</thingSetMaker>
+				</li>
+				<li>
+					<weight>2</weight>
+					<thingSetMaker Class="ThingSetMaker_MarketValue">
+						<fixedParams>
+							<filter>
+								<categories>
+									<li>WeaponsRanged</li>
+									<li>WeaponsMelee</li>
+									<li>Apparel</li>
+								</categories>
+							</filter>
+							<countRange>1~1</countRange>
+							<totalMarketValueRange>300~1200</totalMarketValueRange>
+						</fixedParams>
+					</thingSetMaker>
+				</li>
+			</options>
+		</root>
+	</ThingSetMakerDef>
+
+	<QuestScriptDef>
+		<defName>MGC_HarpyDelivery</defName>
+		<rootSelectionWeight>0.6</rootSelectionWeight>
+		<rootMinProgressScore>4</rootMinProgressScore>
+		<defaultChallengeRating>1</defaultChallengeRating>
+		<expireDaysRange>3~6</expireDaysRange>
+		<questNameRules>
+			<rulesStrings>
+				<li>questName->Parcel for [settlement_label]</li>
+				<li>questName->Special Delivery</li>
+				<li>questName->[asker_nameDef]'s Overflow Mail</li>
+				<li>questName->Signed, Sealed, Delivered</li>
+			</rulesStrings>
+		</questNameRules>
+		<questDescriptionRules>
+			<rulesStrings>
+				<li>questDescription->[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name], has more mail than harpies right now. [asker_pronoun] wants to hire you to carry a sealed parcel to [settlement_label].\n\nIf you accept, the parcel drops in by pod. Take it to [settlement_label] with a caravan and hand it over before [timeout_duration] runs out.[travelTime]\n\nDon't open it. The harpies will know.</li>
+				<li>travelTime(canCaravan==True,priority=1)-> The trip takes about [estimatedTravelTime_duration].</li>
+				<li>travelTime-></li>
+			</rulesStrings>
+		</questDescriptionRules>
+		<root Class="QuestNode_Sequence">
+			<nodes>
+				<li Class="QuestNode_GetMap" />
+
+				<li Class="MGConversion.QuestNode_GetFactionOfDef">
+					<factionDefs>
+						<li>MGC_HarpyPost</li>
+					</factionDefs>
+					<mustNotBeHostile>true</mustNotBeHostile>
+					<required>true</required>
+					<storeAs>post</storeAs>
+					<storeLeaderAs>asker</storeLeaderAs>
+				</li>
+				<li Class="QuestNode_GetNearbySettlement">
+					<allowActiveTradeRequest>false</allowActiveTradeRequest>
+					<maxTileDistance>32</maxTileDistance>
+					<storeAs>settlement</storeAs>
+					<storeFactionLeaderAs>recipient</storeFactionLeaderAs>
+					<storeCanCaravanAs>canCaravan</storeCanCaravanAs>
+				</li>
+				<li Class="QuestNode_TradeRequest_RandomOfferDuration">
+					<settlement>$settlement</settlement>
+					<storeAs>timeout</storeAs>
+					<storeEstimatedTravelTimeAs>estimatedTravelTime</storeEstimatedTravelTimeAs>
+				</li>
+
+				<li Class="QuestNode_GenerateThingSet">
+					<storeAs>parcel</storeAs>
+					<thingSetMaker>MGC_HarpyParcelSet</thingSetMaker>
+				</li>
+				<li Class="QuestNode_DropPods">
+					<contents>$parcel</contents>
+					<useTradeDropSpot>true</useTradeDropSpot>
+					<customLetterLabel>Parcel arrived</customLetterLabel>
+					<customLetterText>A pod drops off the sealed parcel from [asker_faction_name]. It needs to get to [settlement_label] before [timeout_duration] runs out.</customLetterText>
+				</li>
+				<li Class="QuestNode_TradeRequest_Initiate">
+					<settlement>$settlement</settlement>
+					<requestedThingDef>MGC_HarpyParcel</requestedThingDef>
+					<requestedThingCount>1</requestedThingCount>
+					<duration>$timeout</duration>
+				</li>
+
+				<li Class="QuestNode_Set">
+					<name>rewardValue</name>
+					<value>$(randInt(500, 900))</value>
+				</li>
+				<li Class="QuestNode_GiveRewards">
+					<inSignal>settlement.TradeRequestFulfilled</inSignal>
+					<parms>
+						<allowGoodwill>true</allowGoodwill>
+						<allowRoyalFavor>false</allowRoyalFavor>
+						<giveToCaravan>true</giveToCaravan>
+					</parms>
+					<useDifficultyFactor>false</useDifficultyFactor>
+				</li>
+
+				<li Class="QuestNode_Letter">
+					<inSignal>settlement.Destroyed</inSignal>
+					<label>Quest failed: [resolvedQuestName]</label>
+					<text>[settlement_label] is gone. Nobody left to sign for the parcel.</text>
+				</li>
+				<li Class="QuestNode_End">
+					<inSignal>settlement.Destroyed</inSignal>
+					<outcome>Fail</outcome>
+				</li>
+				<li Class="QuestNode_Delay">
+					<delayTicks>$timeout</delayTicks>
+					<isQuestTimeout>true</isQuestTimeout>
+					<outSignalComplete>DeliveryTimeout</outSignalComplete>
+				</li>
+				<li Class="QuestNode_ChangeFactionGoodwill">
+					<inSignal>DeliveryTimeout</inSignal>
+					<faction>$post</faction>
+					<change>-10</change>
+				</li>
+				<li Class="QuestNode_End">
+					<inSignal>DeliveryTimeout</inSignal>
+					<outcome>Fail</outcome>
+				</li>
+				<li Class="QuestNode_End">
+					<inSignal>settlement.TradeRequestFulfilled</inSignal>
+					<outcome>Success</outcome>
+					<sendStandardLetter>true</sendStandardLetter>
+				</li>
+			</nodes>
+		</root>
+	</QuestScriptDef>
+
+	<ThingDef ParentName="ResourceBase">
+		<defName>MGC_HarpyParcelHot</defName>
+		<label>sealed parcel</label>
+		<description>A parcel wrapped up tight and stamped with the harpy post's seal. It's warm. Why is it warm?</description>
+		<graphicData>
+			<texPath>Things/Item/Parcel</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<stackLimit>1</stackLimit>
+		<statBases>
+			<MarketValue>30</MarketValue>
+			<Mass>2</Mass>
+		</statBases>
+		<thingCategories>
+			<li>ItemsMisc</li>
+		</thingCategories>
+		<comps>
+			<li Class="CompProperties_Usable">
+				<useJob>UseItem</useJob>
+				<useLabel>Open parcel</useLabel>
+				<useDuration>180</useDuration>
+			</li>
+			<li Class="MGConversion.CompProperties_UseEffectOpenBox">
+				<contents>MGC_ParcelHotLoot</contents>
+			</li>
+			<li Class="CompProperties_UseEffectDestroySelf" />
+		</comps>
+	</ThingDef>
+
+	<ThingSetMakerDef>
+		<defName>MGC_HarpyParcelHotSet</defName>
+		<root Class="ThingSetMaker_StackCount">
+			<fixedParams>
+				<filter>
+					<thingDefs>
+						<li>MGC_HarpyParcelHot</li>
+					</thingDefs>
+				</filter>
+				<countRange>1~1</countRange>
+			</fixedParams>
+		</root>
+	</ThingSetMakerDef>
+
+	<ThingSetMakerDef>
+		<defName>MGC_HarpyPay</defName>
+		<root Class="ThingSetMaker_StackCount">
+			<fixedParams>
+				<filter>
+					<thingDefs>
+						<li>Silver</li>
+					</thingDefs>
+				</filter>
+				<countRange>800~1200</countRange>
+			</fixedParams>
+		</root>
+	</ThingSetMakerDef>
+
+	<QuestScriptDef>
+		<defName>MGC_HarpyDeliveryHot</defName>
+		<rootSelectionWeight>0.06</rootSelectionWeight>
+		<rootMinPoints>200</rootMinPoints>
+		<rootMinProgressScore>4</rootMinProgressScore>
+		<defaultChallengeRating>2</defaultChallengeRating>
+		<expireDaysRange>3~6</expireDaysRange>
+		<questNameRules>
+			<rulesStrings>
+				<li>questName->Parcel for [settlement_label]</li>
+				<li>questName->Special Delivery</li>
+				<li>questName->Signed, Sealed, Delivered</li>
+			</rulesStrings>
+		</questNameRules>
+		<questDescriptionRules>
+			<rulesStrings>
+				<li>questDescription->[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name], wants to hire you to carry a sealed parcel to [settlement_label]. The pay is a lot better than usual, and [asker_nameDef] got a bit vague when asked why.\n\nIf you accept, the parcel drops in by pod. Take it to [settlement_label] with a caravan and hand it over before [timeout_duration] runs out.[travelTime]\n\nDon't open it. The harpies will know.</li>
+				<li>travelTime(canCaravan==True,priority=1)-> The trip takes about [estimatedTravelTime_duration].</li>
+				<li>travelTime-></li>
+			</rulesStrings>
+		</questDescriptionRules>
+		<root Class="QuestNode_Sequence">
+			<nodes>
+				<li Class="QuestNode_SubScript">
+					<def>Util_RandomizePointsChallengeRating</def>
+				</li>
+				<li Class="QuestNode_GetMap" />
+
+				<li Class="MGConversion.QuestNode_GetFactionOfDef">
+					<factionDefs>
+						<li>MGC_HarpyPost</li>
+					</factionDefs>
+					<mustNotBeHostile>true</mustNotBeHostile>
+					<required>true</required>
+					<storeAs>post</storeAs>
+					<storeLeaderAs>asker</storeLeaderAs>
+				</li>
+				<li Class="QuestNode_GetFaction">
+					<allowEnemy>true</allowEnemy>
+					<mustBePermanentEnemy>true</mustBePermanentEnemy>
+					<storeAs>enemyFaction</storeAs>
+				</li>
+				<li Class="QuestNode_GetNearbySettlement">
+					<allowActiveTradeRequest>false</allowActiveTradeRequest>
+					<maxTileDistance>32</maxTileDistance>
+					<storeAs>settlement</storeAs>
+					<storeFactionLeaderAs>recipient</storeFactionLeaderAs>
+					<storeCanCaravanAs>canCaravan</storeCanCaravanAs>
+				</li>
+				<li Class="QuestNode_TradeRequest_RandomOfferDuration">
+					<settlement>$settlement</settlement>
+					<storeAs>timeout</storeAs>
+					<storeEstimatedTravelTimeAs>estimatedTravelTime</storeEstimatedTravelTimeAs>
+				</li>
+
+				<li Class="QuestNode_GenerateThingSet">
+					<storeAs>parcel</storeAs>
+					<thingSetMaker>MGC_HarpyParcelHotSet</thingSetMaker>
+				</li>
+				<li Class="QuestNode_DropPods">
+					<contents>$parcel</contents>
+					<useTradeDropSpot>true</useTradeDropSpot>
+					<customLetterLabel>Parcel arrived</customLetterLabel>
+					<customLetterText>A pod drops off the sealed parcel from [asker_faction_name]. It needs to get to [settlement_label] before [timeout_duration] runs out.\n\nIt's weirdly warm.</customLetterText>
+				</li>
+				<li Class="QuestNode_TradeRequest_Initiate">
+					<settlement>$settlement</settlement>
+					<requestedThingDef>MGC_HarpyParcelHot</requestedThingDef>
+					<requestedThingCount>1</requestedThingCount>
+					<duration>$timeout</duration>
+				</li>
+
+				<li Class="QuestNode_Delay">
+					<delayTicks>$(roundToTicksRough(randInt(60000, 120000)))</delayTicks>
+					<inSignalDisable>settlement.TradeRequestFulfilled</inSignalDisable>
+					<node Class="QuestNode_SubScript">
+						<def>Util_Raid</def>
+						<prefix>raid</prefix>
+						<parms>
+							<inSignal>$inSignal</inSignal>
+							<map>$map</map>
+							<points>$points</points>
+							<enemyFaction>$enemyFaction</enemyFaction>
+							<customLetterLabel>{BASELABEL}: they want the parcel</customLetterLabel>
+							<customLetterText>{BASETEXT}\n\nTurns out somebody else wanted that parcel. Badly.</customLetterText>
+						</parms>
+					</node>
+				</li>
+
+				<li Class="QuestNode_Set">
+					<name>rewardValue</name>
+					<value>$(randInt(1300, 1900))</value>
+				</li>
+				<li Class="QuestNode_GiveRewards">
+					<inSignal>settlement.TradeRequestFulfilled</inSignal>
+					<parms>
+						<allowGoodwill>true</allowGoodwill>
+						<allowRoyalFavor>false</allowRoyalFavor>
+						<giveToCaravan>true</giveToCaravan>
+					</parms>
+					<useDifficultyFactor>false</useDifficultyFactor>
+				</li>
+
+				<li Class="QuestNode_End">
+					<inSignal>settlement.Destroyed</inSignal>
+					<outcome>Fail</outcome>
+				</li>
+				<li Class="QuestNode_Delay">
+					<delayTicks>$timeout</delayTicks>
+					<isQuestTimeout>true</isQuestTimeout>
+					<outSignalComplete>DeliveryTimeout</outSignalComplete>
+				</li>
+				<li Class="QuestNode_ChangeFactionGoodwill">
+					<inSignal>DeliveryTimeout</inSignal>
+					<faction>$post</faction>
+					<change>-15</change>
+				</li>
+				<li Class="QuestNode_End">
+					<inSignal>DeliveryTimeout</inSignal>
+					<outcome>Fail</outcome>
+				</li>
+				<li Class="QuestNode_End">
+					<inSignal>settlement.TradeRequestFulfilled</inSignal>
+					<outcome>Success</outcome>
+					<sendStandardLetter>true</sendStandardLetter>
+				</li>
+			</nodes>
+		</root>
+	</QuestScriptDef>
+
+	<QuestScriptDef>
+		<defName>MGC_HarpyLivingParcel</defName>
+		<rootSelectionWeight>0.06</rootSelectionWeight>
+		<rootMinPoints>200</rootMinPoints>
+		<expireDaysRange>3~6</expireDaysRange>
+		<questNameRules>
+			<rulesStrings>
+				<li>questName->Hold This For Us</li>
+				<li>questName->A Parcel That Talks</li>
+				<li>questName->Fragile, Handle With Care</li>
+			</rulesStrings>
+		</questNameRules>
+		<questDescriptionRules>
+			<rulesStrings>
+				<li>questDescription->[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name], needs somewhere quiet to keep a parcel for [stayTicks_duration] until someone comes to pick it up. The pay is good.\n\n[asker_nameDef] was weirdly vague about what's in it, and asked you to "make sure it's got somewhere to sleep."</li>
+			</rulesStrings>
+		</questDescriptionRules>
+		<root Class="QuestNode_Sequence">
+			<nodes>
+				<li Class="QuestNode_SubScript">
+					<def>Util_RandomizePointsChallengeRating</def>
+				</li>
+				<li Class="QuestNode_GetMap" />
+
+				<li Class="MGConversion.QuestNode_GetFactionOfDef">
+					<factionDefs>
+						<li>MGC_HarpyPost</li>
+					</factionDefs>
+					<mustNotBeHostile>true</mustNotBeHostile>
+					<required>true</required>
+					<storeAs>post</storeAs>
+					<storeLeaderAs>asker</storeLeaderAs>
+				</li>
+				<li Class="MGConversion.QuestNode_GetFactionOfDef">
+					<factionDefs>
+						<li>MGC_DollMilitia</li>
+					</factionDefs>
+					<mustNotBeHostile>true</mustNotBeHostile>
+					<required>true</required>
+					<storeAs>militia</storeAs>
+				</li>
+				<li Class="MGConversion.QuestNode_GetFactionOfDef">
+					<factionDefs>
+						<li>Pirate</li>
+						<li>PirateWaster</li>
+						<li>PirateYttakin</li>
+					</factionDefs>
+					<mustBeHostile>true</mustBeHostile>
+					<storeAs>enemyFaction</storeAs>
+				</li>
+				<li Class="QuestNode_GetFaction">
+					<allowEnemy>true</allowEnemy>
+					<mustBePermanentEnemy>true</mustBePermanentEnemy>
+					<storeAs>enemyFaction</storeAs>
+				</li>
+
+				<li Class="QuestNode_Set">
+					<name>stayTicks</name>
+					<value>$(roundToTicksRough(randInt(240000, 300000)))</value>
+				</li>
+				<li Class="QuestNode_GenerateThingSet">
+					<storeAs>pay</storeAs>
+					<thingSetMaker>MGC_HarpyPay</thingSetMaker>
+				</li>
+
+				<li Class="QuestNode_GeneratePawn">
+					<storeAs>parcel</storeAs>
+					<kindDef>MGC_DollRunaway</kindDef>
+					<faction>$militia</faction>
+					<allowPregnant>false</allowPregnant>
+				</li>
+				<li Class="QuestNode_PawnsArrive">
+					<pawns>$parcel</pawns>
+					<joinPlayer>false</joinPlayer>
+					<arrivalMode>EdgeDrop</arrivalMode>
+					<customLetterLabel>The parcel arrived</customLetterLabel>
+					<customLetterText>The harpy post's parcel comes down in a pod. When it opens, a porcelain girl named [parcel_nameDef] climbs out and asks if this is the safe place.\n\nSelect a colonist and right-click on [parcel_objective] to hear [parcel_objective] out.</customLetterText>
+				</li>
+				<li Class="QuestNode_VisitColony">
+					<pawns>$parcel</pawns>
+					<faction>$militia</faction>
+					<durationTicks>60000</durationTicks>
+				</li>
+				<li Class="QuestNode_ExtraFaction">
+					<faction>$militia</faction>
+					<pawns>$parcel</pawns>
+					<factionType>HomeFaction</factionType>
+					<inSignalsRemovePawn>
+						<li>Keep</li>
+						<li>TurnIn</li>
+					</inSignalsRemovePawn>
+				</li>
+
+				<li Class="MGConversion.QuestNode_HearOut">
+					<pawn>$parcel</pawn>
+					<outSignal>Heard</outSignal>
+					<text>[parcel_nameDef] keeps glancing at the horizon the whole time.\n\n"The post smuggles us out, one at a time, and the militia picks us up somewhere quiet. Somewhere like here. My old owner's slavers are probably already looking for me.\n\nI just need to hide for a few days. Please."</text>
+					<options>
+						<li>
+							<label>We'll keep you hidden until the pickup.</label>
+							<outSignal>Hide</outSignal>
+						</li>
+						<li>
+							<label>Forget the pickup. You can stay here for good.</label>
+							<outSignal>Keep</outSignal>
+						</li>
+						<li>
+							<label>You're worth more to the slavers than to us.</label>
+							<outSignal>TurnIn</outSignal>
+						</li>
+					</options>
+				</li>
+
+				<li Class="QuestNode_Delay">
+					<delayTicks>65000</delayTicks>
+					<inSignalDisable>Heard</inSignalDisable>
+					<node Class="QuestNode_Sequence">
+						<nodes>
+							<li Class="QuestNode_ChangeFactionGoodwill">
+								<faction>$post</faction>
+								<change>-10</change>
+							</li>
+							<li Class="QuestNode_End">
+								<outcome>Fail</outcome>
+							</li>
+						</nodes>
+					</node>
+				</li>
+
+				<li Class="QuestNode_JoinPlayer">
+					<inSignal>Hide</inSignal>
+					<pawns>$parcel</pawns>
+					<joinPlayer>true</joinPlayer>
+				</li>
+				<li Class="QuestNode_Letter">
+					<inSignal>Hide</inSignal>
+					<label>Hiding the parcel</label>
+					<text>[parcel_nameDef] will stay hidden at [map_definite] for [stayTicks_duration] until the militia picks [parcel_objective] up. [parcel_pronoun]'ll help out in the meantime.\n\nKeep [parcel_objective] alive, and keep an eye out for slavers.</text>
+				</li>
+				<li Class="QuestNode_Delay">
+					<inSignalEnable>Hide</inSignalEnable>
+					<delayTicks>$(roundToTicksRough(randInt(90000, 150000)))</delayTicks>
+					<node Class="QuestNode_SubScript">
+						<def>Util_Raid</def>
+						<prefix>raid</prefix>
+						<parms>
+							<inSignal>$inSignal</inSignal>
+							<map>$map</map>
+							<points>$points</points>
+							<enemyFaction>$enemyFaction</enemyFaction>
+							<customLetterLabel>{BASELABEL}: slavers</customLetterLabel>
+							<customLetterText>{BASETEXT}\n\nThe slavers tracked [../parcel_nameDef] here.</customLetterText>
+						</parms>
+					</node>
+				</li>
+				<li Class="QuestNode_Delay">
+					<inSignalEnable>Hide</inSignalEnable>
+					<delayTicks>$stayTicks</delayTicks>
+					<node Class="QuestNode_Sequence">
+						<nodes>
+							<li Class="QuestNode_Leave">
+								<pawns>$parcel</pawns>
+								<sendStandardLetter>false</sendStandardLetter>
+							</li>
+							<li Class="QuestNode_DropPods">
+								<contents>$pay</contents>
+								<useTradeDropSpot>true</useTradeDropSpot>
+								<customLetterLabel>Parcel picked up</customLetterLabel>
+								<customLetterText>The militia came for [parcel_nameDef] right on schedule. [parcel_pronoun] waved the whole way out.\n\nThe post's payment drops in shortly after.</customLetterText>
+							</li>
+							<li Class="QuestNode_ChangeFactionGoodwill">
+								<faction>$post</faction>
+								<change>15</change>
+								<reason>QuestGoodwillReward</reason>
+							</li>
+							<li Class="QuestNode_ChangeFactionGoodwill">
+								<faction>$militia</faction>
+								<change>20</change>
+								<reason>QuestGoodwillReward</reason>
+							</li>
+							<li Class="QuestNode_End">
+								<outcome>Success</outcome>
+							</li>
+						</nodes>
+					</node>
+				</li>
+
+				<li Class="QuestNode_JoinPlayer">
+					<inSignal>Keep</inSignal>
+					<pawns>$parcel</pawns>
+					<joinPlayer>true</joinPlayer>
+				</li>
+				<li Class="QuestNode_ChangeFactionGoodwill">
+					<inSignal>Keep</inSignal>
+					<faction>$post</faction>
+					<change>-15</change>
+				</li>
+				<li Class="QuestNode_ChangeFactionGoodwill">
+					<inSignal>Keep</inSignal>
+					<faction>$militia</faction>
+					<change>10</change>
+					<reason>QuestGoodwillReward</reason>
+				</li>
+				<li Class="QuestNode_Letter">
+					<inSignal>Keep</inSignal>
+					<label>Parcel kept</label>
+					<text>[parcel_nameDef] stares at you for a second, then bursts into tears and says yes.\n\nThe post isn't happy about losing a parcel. The militia doesn't mind at all.</text>
+				</li>
+				<li Class="QuestNode_End">
+					<inSignal>Keep</inSignal>
+					<outcome>Success</outcome>
+				</li>
+
+				<li Class="QuestNode_JoinPlayer">
+					<inSignal>TurnIn</inSignal>
+					<pawns>$parcel</pawns>
+					<joinPlayer>false</joinPlayer>
+					<makePrisoners>true</makePrisoners>
+				</li>
+				<li Class="QuestNode_ChangeFactionGoodwill">
+					<inSignal>TurnIn</inSignal>
+					<faction>$post</faction>
+					<change>-30</change>
+				</li>
+				<li Class="QuestNode_ChangeFactionGoodwill">
+					<inSignal>TurnIn</inSignal>
+					<faction>$militia</faction>
+					<change>-60</change>
+				</li>
+				<li Class="QuestNode_Letter">
+					<inSignal>TurnIn</inSignal>
+					<label>Parcel seized</label>
+					<text>[parcel_nameDef] is your prisoner now. Slaver caravans will pay well for [parcel_objective].\n\nThe post will hear about this. So will the militia.</text>
+				</li>
+				<li Class="QuestNode_End">
+					<inSignal>TurnIn</inSignal>
+					<outcome>Success</outcome>
+				</li>
+
+				<li Class="QuestNode_ChangeFactionGoodwill">
+					<inSignal>parcel.Destroyed</inSignal>
+					<faction>$post</faction>
+					<change>-20</change>
+				</li>
+				<li Class="QuestNode_ChangeFactionGoodwill">
+					<inSignal>parcel.Destroyed</inSignal>
+					<faction>$militia</faction>
+					<change>-20</change>
+				</li>
+				<li Class="QuestNode_End">
+					<inSignal>parcel.Destroyed</inSignal>
+					<outcome>Fail</outcome>
+					<sendStandardLetter>true</sendStandardLetter>
+				</li>
+			</nodes>
+		</root>
+	</QuestScriptDef>
+
+</Defs>

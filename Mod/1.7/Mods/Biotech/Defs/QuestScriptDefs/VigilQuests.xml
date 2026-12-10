@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<QuestScriptDef>
+		<defName>MGC_VampireHunter</defName>
+		<rootSelectionWeight>0.6</rootSelectionWeight>
+		<rootMinPoints>0</rootMinPoints>
+		<autoAccept>true</autoAccept>
+		<questNameRules>
+			<rulesStrings>
+				<li>questName->The Vampire Hunter</li>
+				<li>questName->[hunter_nameDef] Wants [vampire_nameDef]</li>
+				<li>questName->The Red Vigil Comes Knocking</li>
+				<li>questName->What [vampire_nameDef] Is</li>
+			</rulesStrings>
+		</questNameRules>
+		<questDescriptionRules>
+			<rulesStrings>
+				<li>questDescription->A vigil hunter from [vigil_name] named [hunter_nameDef] is coming to [map_definite]. [hunter_pronoun] says [hunter_pronoun] knows what [vampire_nameDef] is, and wants a word.\n\nSend a colonist to hear [hunter_objective] out by selecting them and right-clicking on [hunter_objective]. If nobody does, [hunter_pronoun] will leave after [visitTicks_duration]. Probably not for good.</li>
+			</rulesStrings>
+		</questDescriptionRules>
+		<root Class="QuestNode_Sequence">
+			<nodes>
+				<li Class="QuestNode_GetMap" />
+
+				<li Class="MGConversion.QuestNode_GetFactionOfDef">
+					<factionDefs>
+						<li>MGC_RedVigil</li>
+					</factionDefs>
+					<mustNotBeHostile>true</mustNotBeHostile>
+					<required>true</required>
+					<storeAs>vigil</storeAs>
+				</li>
+				<li Class="MGConversion.QuestNode_GetColonistWithGene">
+					<genes>
+						<li>Bloodfeeder</li>
+					</genes>
+					<storeAs>vampire</storeAs>
+				</li>
+
+				<li Class="QuestNode_Set">
+					<name>visitTicks</name>
+					<value>60000</value>
+				</li>
+				<li Class="QuestNode_Set">
+					<name>watchTicks</name>
+					<value>$(roundToTicksRough(randInt(150000, 210000)))</value>
+				</li>
+				<li Class="QuestNode_GenerateThingSet">
+					<storeAs>bounty</storeAs>
+					<thingSetMaker>MGC_VigilBounty</thingSetMaker>
+				</li>
+
+				<li Class="QuestNode_GeneratePawn">
+					<storeAs>hunter</storeAs>
+					<kindDef>MGC_VigilHunter</kindDef>
+					<faction>$vigil</faction>
+					<allowPregnant>false</allowPregnant>
+				</li>
+				<li Class="QuestNode_PawnsArrive">
+					<pawns>$hunter</pawns>
+					<joinPlayer>false</joinPlayer>
+					<customLetterLabel>Vampire hunter coming</customLetterLabel>
+					<customLetterText>A vigil hunter named [hunter_nameDef] is coming to [map_definite]. [hunter_pronoun] wants to talk about [vampire_nameDef].</customLetterText>
+				</li>
+				<li Class="QuestNode_VisitColony">
+					<pawns>$hunter</pawns>
+					<faction>$vigil</faction>
+					<durationTicks>$visitTicks</durationTicks>
+				</li>
+				<li Class="QuestNode_ExtraFaction">
+					<faction>$vigil</faction>
+					<pawns>$hunter</pawns>
+					<factionType>HomeFaction</factionType>
+					<inSignalsRemovePawn>
+						<li>hunter.RanWild</li>
+					</inSignalsRemovePawn>
+				</li>
+				<li Class="QuestNode_LeaveOnCleanup">
+					<pawns>$hunter</pawns>
+					<sendStandardLetter>false</sendStandardLetter>
+				</li>
+
+				<li Class="MGConversion.QuestNode_HearOut">
+					<pawn>$hunter</pawn>
+					<outSignal>Heard</outSignal>
+					<text>[hunter_nameDef] doesn't bother with small talk.\n\n"[vampire_nameDef] is a vampire. You know it, I know it. My mother was one, so believe me when I say they don't stop. Sooner or later [vampire_nameDef] gets hungry and someone here gets bitten, or worse.\n\nHand [vampire_objective] over and the Vigil pays you for the trouble. Or tell me why I shouldn't just take [vampire_objective] anyway."</text>
+					<options>
+						<li>
+							<label>Take [vampire_objective].</label>
+							<outSignal>HandOver</outSignal>
+						</li>
+						<li>
+							<label>[vampire_nameDef] is one of us. Get off our land.</label>
+							<outSignal>Refuse</outSignal>
+						</li>
+						<li>
+							<label>[vampire_nameDef] hasn't hurt anyone. Stay and watch [vampire_objective] yourself.</label>
+							<outSignal>Watch</outSignal>
+						</li>
+					</options>
+				</li>
+
+				<li Class="QuestNode_Delay">
+					<delayTicks>$($visitTicks+5000)</delayTicks>
+					<inSignalDisable>Heard</inSignalDisable>
+					<node Class="QuestNode_End">
+						<outcome>Unknown</outcome>
+					</node>
+				</li>
+				<li Class="QuestNode_End">
+					<inSignal>vampire.Destroyed</inSignal>
+					<outcome>Unknown</outcome>
+				</li>
+
+				<li Class="MGConversion.QuestNode_Banish">
+					<inSignal>HandOver</inSignal>
+					<pawn>$vampire</pawn>
+				</li>
+				<li Class="QuestNode_Leave">
+					<inSignal>HandOver</inSignal>
+					<pawns>$hunter</pawns>
+					<sendStandardLetter>false</sendStandardLetter>
+				</li>
+				<li Class="QuestNode_DropPods">
+					<inSignal>HandOver</inSignal>
+					<contents>$bounty</contents>
+					<useTradeDropSpot>true</useTradeDropSpot>
+					<customLetterLabel>Bounty paid</customLetterLabel>
+					<customLetterText>[vampire_nameDef] leaves with [hunter_nameDef]. Nobody's quite sure where they're going, and [hunter_nameDef] isn't saying.\n\nThe Vigil's payment drops in shortly after.</customLetterText>
+				</li>
+				<li Class="QuestNode_ChangeFactionGoodwill">
+					<inSignal>HandOver</inSignal>
+					<faction>$vigil</faction>
+					<change>20</change>
+					<reason>QuestGoodwillReward</reason>
+				</li>
+				<li Class="QuestNode_End">
+					<inSignal>HandOver</inSignal>
+					<outcome>Success</outcome>
+				</li>
+
+				<li Class="QuestNode_Leave">
+					<inSignal>Refuse</inSignal>
+					<pawns>$hunter</pawns>
+					<sendStandardLetter>false</sendStandardLetter>
+				</li>
+				<li Class="QuestNode_Letter">
+					<inSignal>Refuse</inSignal>
+					<label>Hunter refused</label>
+					<text>[hunter_nameDef] just says "fine" and leaves. [hunter_pronoun] didn't sound like that was the end of it.</text>
+				</li>
+				<li Class="QuestNode_Delay">
+					<inSignalEnable>Refuse</inSignalEnable>
+					<delayTicks>60000</delayTicks>
+					<node Class="QuestNode_Sequence">
+						<nodes>
+							<li Class="QuestNode_ChangeFactionGoodwill">
+								<faction>$vigil</faction>
+								<change>-100</change>
+								<ensureHostile>true</ensureHostile>
+							</li>
+							<li Class="QuestNode_Letter">
+								<label>The Vigil turns on you</label>
+								<text>[vigil_name] has decided anyone who hides a vampire is as bad as the vampire. They're your enemies now, and they'll be back for [vampire_nameDef].</text>
+							</li>
+							<li Class="QuestNode_End">
+								<outcome>Fail</outcome>
+							</li>
+						</nodes>
+					</node>
+				</li>
+
+				<li Class="QuestNode_JoinPlayer">
+					<inSignal>Watch</inSignal>
+					<pawns>$hunter</pawns>
+					<joinPlayer>true</joinPlayer>
+				</li>
+				<li Class="QuestNode_Letter">
+					<inSignal>Watch</inSignal>
+					<label>Hunter staying</label>
+					<text>[hunter_nameDef] will stay for [watchTicks_duration] and keep an eye on [vampire_nameDef] [hunter_objective]self. [hunter_pronoun] pitches in around [map_definite] while [hunter_pronoun]'s at it.\n\nKeep [hunter_objective] alive, and try not to let [vampire_nameDef] bite anyone.</text>
+				</li>
+				<li Class="QuestNode_Delay">
+					<inSignalEnable>Watch</inSignalEnable>
+					<delayTicks>$watchTicks</delayTicks>
+					<node Class="QuestNode_Sequence">
+						<nodes>
+							<li Class="QuestNode_Leave">
+								<pawns>$hunter</pawns>
+								<sendStandardLetter>false</sendStandardLetter>
+							</li>
+							<li Class="QuestNode_ChangeFactionGoodwill">
+								<faction>$vigil</faction>
+								<change>15</change>
+								<reason>QuestGoodwillReward</reason>
+							</li>
+							<li Class="QuestNode_Letter">
+								<label>Hunter leaving</label>
+								<text>[hunter_nameDef] watched [vampire_nameDef] for days and didn't catch [vampire_objective] doing anything worse than staying up late. [hunter_pronoun] leaves, grudgingly impressed.\n\n[vigil_name] will leave [vampire_nameDef] alone, for now.</text>
+							</li>
+							<li Class="QuestNode_End">
+								<outcome>Success</outcome>
+							</li>
+						</nodes>
+					</node>
+				</li>
+				<li Class="QuestNode_ChangeFactionGoodwill">
+					<inSignal>hunter.Destroyed</inSignal>
+					<faction>$vigil</faction>
+					<change>-30</change>
+				</li>
+				<li Class="QuestNode_End">
+					<inSignal>hunter.Destroyed</inSignal>
+					<outcome>Fail</outcome>
+					<sendStandardLetter>true</sendStandardLetter>
+				</li>
+			</nodes>
+		</root>
+	</QuestScriptDef>
+
+</Defs>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<HediffDef ParentName="BS_DefaultRaceTracker">
+		<defName>MGC_SnowHare_Race</defName>
+		<label>snow hare</label>
+		<description>Bunny girl with long ears and a thick winter coat. Fast, jumpy and built for snow.</description>
+		<defaultLabelColor>(0.92, 0.94, 0.98)</defaultLabelColor>
+		<comps>
+			<li Class="BigAndSmall.CompProperties_Race">
+				<canSwapAwayFrom>true</canSwapAwayFrom>
+				<bodyDefOverride>Male</bodyDefOverride>
+				<bodyDefOverride_Female>Female</bodyDefOverride_Female>
+				<hairColorOverride>
+					<li>(250, 250, 250)</li>
+					<li>(225, 228, 232)</li>
+					<li>(185, 160, 130)</li>
+					<li>(140, 128, 118)</li>
+					<li>(140, 128, 118)</li>  <!-- dummy, b&s never picks the last one -->
+				</hairColorOverride>
+			</li>
+		</comps>
+		<renderNodeProperties>
+			<li>
+				<debugLabel>Snow hare ears</debugLabel>
+				<nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
+				<workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
+				<texPath>Things/Pawn/BodyParts/MoonRabbit/Ears</texPath>
+				<parentTagDef>Head</parentTagDef>
+				<skipFlag>Hair</skipFlag>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<colorType>Hair</colorType>
+				<drawData>
+					<defaultData><layer>70</layer></defaultData>
+				</drawData>
+			</li>
+
+			<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
+				<debugLabel>Snow hare tail</debugLabel>
+				<nodeClass>BigAndSmall.PawnRenderNode_Ultimate</nodeClass>
+				<parentTagDef>Body</parentTagDef>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<shader>Cutout</shader>
+				<conditionalGraphics>
+					<texturePaths><li>Things/Pawn/BodyParts/MoonRabbit/Tail</li></texturePaths>
+					<colorA><hairColor>true</hairColor><useRottedColor>true</useRottedColor></colorA>
+					<alts>
+						<li>
+							<triggerBodyPart>
+								<li><bodyPartDef>Tail</bodyPartDef><partMissing>true</partMissing></li>
+							</triggerBodyPart>
+							<texturePaths><default>BS_Blank</default></texturePaths>
+						</li>
+					</alts>
+				</conditionalGraphics>
+				<drawData>
+					<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+					<defaultData><layer>-2</layer></defaultData>
+					<dataNorth><layer>90</layer></dataNorth>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+	</HediffDef>
+	<ThingDef ParentName="Human" BS_Alt="ThingDef_AlienRace">
+		<defName>MGC_SnowHare</defName>
+		<label>snow hare</label>
+		<description>Bunny girl with long ears and a thick winter coat. Fast, jumpy and built for snow.</description>
+		<race>
+			<body>BS_HumanoidWithTail_Body</body>
+		</race>
+		<modExtensions>
+			<li Class="BigAndSmall.RaceExtension">
+				<raceHediff>MGC_SnowHare_Race</raceHediff>
+				<femaleGenderChance>1</femaleGenderChance>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+</Defs>

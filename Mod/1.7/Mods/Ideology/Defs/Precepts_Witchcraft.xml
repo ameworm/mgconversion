@@ -1,0 +1,470 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<IssueDef>
+		<defName>MGC_Witchcraft</defName>
+		<label>witchcraft</label>
+		<iconPath>UI/Issues/BlindPsysense</iconPath>
+	</IssueDef>
+
+	<PreceptDef>
+		<defName>MGC_Witchcraft_Abhorrent</defName>
+		<issue>MGC_Witchcraft</issue>
+		<label>abhorrent</label>
+		<description>Witchcraft is evil. Witches are evil. Burn them.</description>
+		<impact>High</impact>
+		<displayOrderInIssue>30</displayOrderInIssue>
+		<displayOrderInImpact>100</displayOrderInImpact>
+		<comps>
+			<li Class="PreceptComp_SituationalThought">
+				<thought>MGC_Witch_Abhorrent_Social</thought>
+			</li>
+			<li Class="PreceptComp_SituationalThought">
+				<thought>MGC_WitchAround_Abhorrent</thought>
+			</li>
+			<li Class="PreceptComp_SituationalThought">
+				<thought>MGC_AmWitch_Abhorrent</thought>
+			</li>
+			<li Class="PreceptComp_SelfTookMemoryThought">
+				<eventDef>MGC_CastWitchcraft</eventDef>
+				<thought>MGC_CastWitchcraft_Abhorrent</thought>
+			</li>
+			<li Class="PreceptComp_KnowsMemoryThought">
+				<eventDef>MGC_CastWitchcraft</eventDef>
+				<thought>MGC_CastWitchcraft_Know_Abhorrent</thought>
+			</li>
+		</comps>
+	</PreceptDef>
+
+	<PreceptDef>
+		<defName>MGC_Witchcraft_Disapproved</defName>
+		<issue>MGC_Witchcraft</issue>
+		<label>disapproved</label>
+		<description>Witchcraft is creepy and wrong. Nobody should be messing with that stuff.</description>
+		<impact>Medium</impact>
+		<displayOrderInIssue>20</displayOrderInIssue>
+		<displayOrderInImpact>100</displayOrderInImpact>
+		<comps>
+			<li Class="PreceptComp_SituationalThought">
+				<thought>MGC_Witch_Disapproved_Social</thought>
+			</li>
+			<li Class="PreceptComp_SituationalThought">
+				<thought>MGC_WitchAround_Disapproved</thought>
+			</li>
+			<li Class="PreceptComp_SituationalThought">
+				<thought>MGC_AmWitch_Disapproved</thought>
+			</li>
+			<li Class="PreceptComp_SelfTookMemoryThought">
+				<eventDef>MGC_CastWitchcraft</eventDef>
+				<thought>MGC_CastWitchcraft_Disapproved</thought>
+			</li>
+			<li Class="PreceptComp_KnowsMemoryThought">
+				<eventDef>MGC_CastWitchcraft</eventDef>
+				<thought>MGC_CastWitchcraft_Know_Disapproved</thought>
+			</li>
+		</comps>
+	</PreceptDef>
+
+	<PreceptDef>
+		<defName>MGC_Witchcraft_Respected</defName>
+		<issue>MGC_Witchcraft</issue>
+		<label>respected</label>
+		<description>Witches know things the rest of us don't. It's good to have one around.</description>
+		<impact>Medium</impact>
+		<displayOrderInIssue>10</displayOrderInIssue>
+		<displayOrderInImpact>100</displayOrderInImpact>
+		<comps>
+			<li Class="PreceptComp_SituationalThought">
+				<thought>MGC_Witch_Respected_Social</thought>
+			</li>
+			<li Class="PreceptComp_SituationalThought">
+				<thought>MGC_WitchAround_Respected</thought>
+			</li>
+			<li Class="PreceptComp_SituationalThought">
+				<thought>MGC_AmWitch_Respected</thought>
+			</li>
+			<li Class="PreceptComp_SelfTookMemoryThought">
+				<eventDef>MGC_CastWitchcraft</eventDef>
+				<thought>MGC_CastWitchcraft_Respected</thought>
+			</li>
+			<li Class="PreceptComp_KnowsMemoryThought">
+				<eventDef>MGC_CastWitchcraft</eventDef>
+				<thought>MGC_CastWitchcraft_Know_Respected</thought>
+			</li>
+		</comps>
+	</PreceptDef>
+
+	<PreceptDef>
+		<defName>MGC_Witchcraft_Revered</defName>
+		<issue>MGC_Witchcraft</issue>
+		<label>revered</label>
+		<description>Witches are holy. The spark is the greatest gift there is, and every spell is a little miracle. A home without a witch is a home without a heart.</description>
+		<impact>High</impact>
+		<displayOrderInIssue>0</displayOrderInIssue>
+		<displayOrderInImpact>100</displayOrderInImpact>
+		<comps>
+			<li Class="PreceptComp_SituationalThought">
+				<thought>MGC_Witch_Revered_Social</thought>
+			</li>
+			<li Class="PreceptComp_SituationalThought">
+				<thought>MGC_WitchAround_Revered</thought>
+			</li>
+			<li Class="PreceptComp_SituationalThought">
+				<thought>MGC_NoWitch_Revered</thought>
+			</li>
+			<li Class="PreceptComp_SituationalThought">
+				<thought>MGC_AmWitch_Revered</thought>
+			</li>
+			<li Class="PreceptComp_SelfTookMemoryThought">
+				<eventDef>MGC_CastWitchcraft</eventDef>
+				<thought>MGC_CastWitchcraft_Revered</thought>
+			</li>
+			<li Class="PreceptComp_KnowsMemoryThought">
+				<eventDef>MGC_CastWitchcraft</eventDef>
+				<thought>MGC_CastWitchcraft_Know_Revered</thought>
+			</li>
+		</comps>
+	</PreceptDef>
+
+	<ThoughtDef>
+		<defName>MGC_Witch_Abhorrent_Social</defName>
+		<thoughtClass>Thought_SituationalSocial</thoughtClass>
+		<workerClass>MGConversion.ThoughtWorker_Precept_RaceSocial</workerClass>
+		<validWhileDespawned>true</validWhileDespawned>
+		<stages>
+			<li>
+				<label>witch</label>
+				<baseOpinionOffset>-20</baseOpinionOffset>
+			</li>
+		</stages>
+		<modExtensions>
+			<li Class="MGConversion.RaceOpinionExtension">
+				<likes><li>MGC_Witch</li></likes>
+			</li>
+		</modExtensions>
+	</ThoughtDef>
+
+	<ThoughtDef>
+		<defName>MGC_Witch_Disapproved_Social</defName>
+		<thoughtClass>Thought_SituationalSocial</thoughtClass>
+		<workerClass>MGConversion.ThoughtWorker_Precept_RaceSocial</workerClass>
+		<validWhileDespawned>true</validWhileDespawned>
+		<stages>
+			<li>
+				<label>witch</label>
+				<baseOpinionOffset>-10</baseOpinionOffset>
+			</li>
+		</stages>
+		<modExtensions>
+			<li Class="MGConversion.RaceOpinionExtension">
+				<likes><li>MGC_Witch</li></likes>
+			</li>
+		</modExtensions>
+	</ThoughtDef>
+
+	<ThoughtDef>
+		<defName>MGC_Witch_Respected_Social</defName>
+		<thoughtClass>Thought_SituationalSocial</thoughtClass>
+		<workerClass>MGConversion.ThoughtWorker_Precept_RaceSocial</workerClass>
+		<validWhileDespawned>true</validWhileDespawned>
+		<stages>
+			<li>
+				<label>witch</label>
+				<baseOpinionOffset>10</baseOpinionOffset>
+			</li>
+		</stages>
+		<modExtensions>
+			<li Class="MGConversion.RaceOpinionExtension">
+				<likes><li>MGC_Witch</li></likes>
+			</li>
+		</modExtensions>
+	</ThoughtDef>
+
+	<ThoughtDef>
+		<defName>MGC_Witch_Revered_Social</defName>
+		<thoughtClass>Thought_SituationalSocial</thoughtClass>
+		<workerClass>MGConversion.ThoughtWorker_Precept_RaceSocial</workerClass>
+		<validWhileDespawned>true</validWhileDespawned>
+		<stages>
+			<li>
+				<label>blessed witch</label>
+				<baseOpinionOffset>20</baseOpinionOffset>
+			</li>
+		</stages>
+		<modExtensions>
+			<li Class="MGConversion.RaceOpinionExtension">
+				<likes><li>MGC_Witch</li></likes>
+			</li>
+		</modExtensions>
+	</ThoughtDef>
+
+	<ThoughtDef>
+		<defName>MGC_WitchAround_Abhorrent</defName>
+		<workerClass>MGConversion.ThoughtWorker_Precept_RaceAround</workerClass>
+		<doNotApplyToQuestLodgers>true</doNotApplyToQuestLodgers>
+		<stages>
+			<li>
+				<label>witch among us</label>
+				<description>There's a witch living here. With us. Under the same roof. It makes my skin crawl.</description>
+				<baseMoodEffect>-5</baseMoodEffect>
+			</li>
+		</stages>
+		<modExtensions>
+			<li Class="MGConversion.RaceOpinionExtension">
+				<likes><li>MGC_Witch</li></likes>
+			</li>
+		</modExtensions>
+	</ThoughtDef>
+
+	<ThoughtDef>
+		<defName>MGC_WitchAround_Disapproved</defName>
+		<workerClass>MGConversion.ThoughtWorker_Precept_RaceAround</workerClass>
+		<doNotApplyToQuestLodgers>true</doNotApplyToQuestLodgers>
+		<stages>
+			<li>
+				<label>witch among us</label>
+				<description>We've got a witch around. I wish we didn't.</description>
+				<baseMoodEffect>-2</baseMoodEffect>
+			</li>
+		</stages>
+		<modExtensions>
+			<li Class="MGConversion.RaceOpinionExtension">
+				<likes><li>MGC_Witch</li></likes>
+			</li>
+		</modExtensions>
+	</ThoughtDef>
+
+	<ThoughtDef>
+		<defName>MGC_WitchAround_Respected</defName>
+		<workerClass>MGConversion.ThoughtWorker_Precept_RaceAround</workerClass>
+		<doNotApplyToQuestLodgers>true</doNotApplyToQuestLodgers>
+		<stages>
+			<li>
+				<label>witch among us</label>
+				<description>We've got a witch looking out for us. Feels good.</description>
+				<baseMoodEffect>2</baseMoodEffect>
+			</li>
+		</stages>
+		<modExtensions>
+			<li Class="MGConversion.RaceOpinionExtension">
+				<likes><li>MGC_Witch</li></likes>
+			</li>
+		</modExtensions>
+	</ThoughtDef>
+
+	<ThoughtDef>
+		<defName>MGC_WitchAround_Revered</defName>
+		<workerClass>MGConversion.ThoughtWorker_Precept_RaceAround</workerClass>
+		<doNotApplyToQuestLodgers>true</doNotApplyToQuestLodgers>
+		<stages>
+			<li>
+				<label>blessed by a witch</label>
+				<description>A real witch lives here. We're so lucky.</description>
+				<baseMoodEffect>5</baseMoodEffect>
+			</li>
+		</stages>
+		<modExtensions>
+			<li Class="MGConversion.RaceOpinionExtension">
+				<likes><li>MGC_Witch</li></likes>
+			</li>
+		</modExtensions>
+	</ThoughtDef>
+
+	<ThoughtDef>
+		<defName>MGC_NoWitch_Revered</defName>
+		<workerClass>MGConversion.ThoughtWorker_Precept_RaceAround</workerClass>
+		<doNotApplyToQuestLodgers>true</doNotApplyToQuestLodgers>
+		<stages>
+			<li>
+				<label>no witch</label>
+				<description>There's no witch here to look after us. It feels wrong.</description>
+				<baseMoodEffect>-3</baseMoodEffect>
+			</li>
+		</stages>
+		<modExtensions>
+			<li Class="MGConversion.RaceOpinionExtension">
+				<likes><li>MGC_Witch</li></likes>
+				<none>true</none>
+			</li>
+		</modExtensions>
+	</ThoughtDef>
+
+	<ThoughtDef>
+		<defName>MGC_AmWitch_Abhorrent</defName>
+		<workerClass>MGConversion.ThoughtWorker_Precept_RaceAround</workerClass>
+		<stages>
+			<li>
+				<label>cursed with the spark</label>
+				<description>I'm a witch. Everything I believe says I'm evil. I hate this.</description>
+				<baseMoodEffect>-10</baseMoodEffect>
+			</li>
+		</stages>
+		<modExtensions>
+			<li Class="MGConversion.RaceOpinionExtension">
+				<likes><li>MGC_Witch</li></likes>
+				<self>true</self>
+			</li>
+		</modExtensions>
+	</ThoughtDef>
+
+	<ThoughtDef>
+		<defName>MGC_AmWitch_Disapproved</defName>
+		<workerClass>MGConversion.ThoughtWorker_Precept_RaceAround</workerClass>
+		<stages>
+			<li>
+				<label>ashamed of the spark</label>
+				<description>I'm a witch. I really wish I wasn't.</description>
+				<baseMoodEffect>-4</baseMoodEffect>
+			</li>
+		</stages>
+		<modExtensions>
+			<li Class="MGConversion.RaceOpinionExtension">
+				<likes><li>MGC_Witch</li></likes>
+				<self>true</self>
+			</li>
+		</modExtensions>
+	</ThoughtDef>
+
+	<ThoughtDef>
+		<defName>MGC_AmWitch_Respected</defName>
+		<workerClass>MGConversion.ThoughtWorker_Precept_RaceAround</workerClass>
+		<stages>
+			<li>
+				<label>proud of the spark</label>
+				<description>I'm a witch, and people respect that.</description>
+				<baseMoodEffect>3</baseMoodEffect>
+			</li>
+		</stages>
+		<modExtensions>
+			<li Class="MGConversion.RaceOpinionExtension">
+				<likes><li>MGC_Witch</li></likes>
+				<self>true</self>
+			</li>
+		</modExtensions>
+	</ThoughtDef>
+
+	<ThoughtDef>
+		<defName>MGC_AmWitch_Revered</defName>
+		<workerClass>MGConversion.ThoughtWorker_Precept_RaceAround</workerClass>
+		<stages>
+			<li>
+				<label>blessed with the spark</label>
+				<description>I'm a witch. I was chosen. It's the best thing that ever happened to me.</description>
+				<baseMoodEffect>6</baseMoodEffect>
+			</li>
+		</stages>
+		<modExtensions>
+			<li Class="MGConversion.RaceOpinionExtension">
+				<likes><li>MGC_Witch</li></likes>
+				<self>true</self>
+			</li>
+		</modExtensions>
+	</ThoughtDef>
+
+	<ThoughtDef>
+		<defName>MGC_CastWitchcraft_Abhorrent</defName>
+		<durationDays>1</durationDays>
+		<stackLimit>1</stackLimit>
+		<stages>
+			<li>
+				<label>used witchcraft</label>
+				<description>I cast a spell. I feel dirty.</description>
+				<baseMoodEffect>-6</baseMoodEffect>
+			</li>
+		</stages>
+	</ThoughtDef>
+
+	<ThoughtDef>
+		<defName>MGC_CastWitchcraft_Know_Abhorrent</defName>
+		<thoughtClass>Thought_MemorySocial</thoughtClass>
+		<durationDays>10</durationDays>
+		<stackLimit>100</stackLimit>
+		<stackLimitForSameOtherPawn>3</stackLimitForSameOtherPawn>
+		<stages>
+			<li>
+				<label>used witchcraft</label>
+				<baseOpinionOffset>-8</baseOpinionOffset>
+			</li>
+		</stages>
+	</ThoughtDef>
+
+	<ThoughtDef>
+		<defName>MGC_CastWitchcraft_Disapproved</defName>
+		<durationDays>1</durationDays>
+		<stackLimit>1</stackLimit>
+		<stages>
+			<li>
+				<label>used witchcraft</label>
+				<description>I cast a spell. I shouldn't have.</description>
+				<baseMoodEffect>-2</baseMoodEffect>
+			</li>
+		</stages>
+	</ThoughtDef>
+
+	<ThoughtDef>
+		<defName>MGC_CastWitchcraft_Know_Disapproved</defName>
+		<thoughtClass>Thought_MemorySocial</thoughtClass>
+		<durationDays>10</durationDays>
+		<stackLimit>100</stackLimit>
+		<stackLimitForSameOtherPawn>3</stackLimitForSameOtherPawn>
+		<stages>
+			<li>
+				<label>used witchcraft</label>
+				<baseOpinionOffset>-3</baseOpinionOffset>
+			</li>
+		</stages>
+	</ThoughtDef>
+
+	<ThoughtDef>
+		<defName>MGC_CastWitchcraft_Respected</defName>
+		<durationDays>1</durationDays>
+		<stackLimit>1</stackLimit>
+		<stages>
+			<li>
+				<label>cast a spell</label>
+				<description>I got to use my witchcraft today.</description>
+				<baseMoodEffect>2</baseMoodEffect>
+			</li>
+		</stages>
+	</ThoughtDef>
+
+	<ThoughtDef>
+		<defName>MGC_CastWitchcraft_Know_Respected</defName>
+		<thoughtClass>Thought_MemorySocial</thoughtClass>
+		<durationDays>10</durationDays>
+		<stackLimit>100</stackLimit>
+		<stackLimitForSameOtherPawn>3</stackLimitForSameOtherPawn>
+		<stages>
+			<li>
+				<label>cast a spell</label>
+				<baseOpinionOffset>3</baseOpinionOffset>
+			</li>
+		</stages>
+	</ThoughtDef>
+
+	<ThoughtDef>
+		<defName>MGC_CastWitchcraft_Revered</defName>
+		<durationDays>1</durationDays>
+		<stackLimit>1</stackLimit>
+		<stages>
+			<li>
+				<label>worked a miracle</label>
+				<description>I cast a spell today. Every one is a little miracle.</description>
+				<baseMoodEffect>4</baseMoodEffect>
+			</li>
+		</stages>
+	</ThoughtDef>
+
+	<ThoughtDef>
+		<defName>MGC_CastWitchcraft_Know_Revered</defName>
+		<thoughtClass>Thought_MemorySocial</thoughtClass>
+		<durationDays>10</durationDays>
+		<stackLimit>100</stackLimit>
+		<stackLimitForSameOtherPawn>3</stackLimitForSameOtherPawn>
+		<stages>
+			<li>
+				<label>worked a miracle</label>
+				<baseOpinionOffset>5</baseOpinionOffset>
+			</li>
+		</stages>
+	</ThoughtDef>
+</Defs>

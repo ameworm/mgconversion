@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<FactionDef ParentName="OutlanderFactionBase">
+		<defName>MGC_RedVigil</defName>
+		<label>red vigil</label>
+		<description>Vampire hunters. About half of them are dhampirs, the kids vampires leave behind, and the rest are humans who lost someone to a vampire and decided to do something about it.\n\nThey go wherever there's a vampire and they don't really take no for an answer. They get along fine with the Keening, since they're both in the business of keeping people alive. They just don't agree on how.\n\nIf you've got a vampire living with you, expect a visit.</description>
+		<pawnSingular>vigil hunter</pawnSingular>
+		<pawnsPlural>vigil hunters</pawnsPlural>
+		<leaderTitle>high hunter</leaderTitle>
+		<factionNameMaker>MGC_NamerFactionVigil</factionNameMaker>
+		<colorSpectrum>
+			<li>(0.55, 0.08, 0.10)</li>
+			<li>(0.80, 0.25, 0.22)</li>
+		</colorSpectrum>
+		<settlementGenerationWeight>0.6</settlementGenerationWeight>
+		<maxConfigurableAtWorldCreation>9999</maxConfigurableAtWorldCreation>
+		<configurationListOrderPriority>805</configurationListOrderPriority>
+		<xenotypeSet Inherit="False">
+			<xenotypeChances>
+				<MGC_Dhampir>0.5</MGC_Dhampir>
+			</xenotypeChances>
+		</xenotypeSet>
+		<dialogFactionGreetingHostile>MGC_VigilFactionGreetingHostile</dialogFactionGreetingHostile>
+		<dialogFactionGreetingHostileAppreciative>MGC_VigilFactionGreetingHostileAppreciative</dialogFactionGreetingHostileAppreciative>
+		<dialogFactionGreetingWary>MGC_VigilFactionGreetingWary</dialogFactionGreetingWary>
+		<dialogFactionGreetingWarm>MGC_VigilFactionGreetingWarm</dialogFactionGreetingWarm>
+		<dialogMilitaryAidSent>MGC_VigilMilitaryAidSent</dialogMilitaryAidSent>
+		<caravanTraderKinds Inherit="False">
+			<li>Caravan_Outlander_CombatSupplier</li>
+			<li>Caravan_Outlander_BulkGoods</li>
+		</caravanTraderKinds>
+	</FactionDef>
+
+	<RulePackDef>
+		<defName>MGC_NamerFactionVigil</defName>
+		<rulePack>
+			<rulesStrings>
+				<li>r_name->The Red Vigil</li>
+				<li>r_name->The Red Vigil of [place]</li>
+				<li>r_name->The [adj] Vigil</li>
+				<li>adj->Red</li>
+				<li>adj->Long</li>
+				<li>adj->Last</li>
+				<li>adj->Sleepless</li>
+				<li>adj->Iron</li>
+				<li>place->the Stake</li>
+				<li>place->Dawnwatch</li>
+				<li>place->the Pale Road</li>
+				<li>place->Hollow Hill</li>
+				<li>place->Ashgate</li>
+			</rulesStrings>
+		</rulePack>
+	</RulePackDef>
+
+	<PawnKindDef>
+		<defName>MGC_VigilHunter</defName>
+		<label>vigil hunter</label>
+		<labelPlural>vigil hunters</labelPlural>
+		<race>Human</race>
+		<defaultFactionDef>OutlanderCivil</defaultFactionDef>
+		<combatPower>70</combatPower>
+		<minGenerationAge>20</minGenerationAge>
+		<maxGenerationAge>55</maxGenerationAge>
+		<isFighter>true</isFighter>
+		<chemicalAddictionChance>0.05</chemicalAddictionChance>
+		<useFactionXenotypes>false</useFactionXenotypes>
+		<xenotypeSet>
+			<xenotypeChances>
+				<MGC_Dhampir>999</MGC_Dhampir>
+			</xenotypeChances>
+		</xenotypeSet>
+		<requiredWorkTags>
+			<li>Violent</li>
+		</requiredWorkTags>
+		<invNutrition>5.0</invNutrition>
+		<gearHealthRange>1~1</gearHealthRange>
+		<itemQuality>Good</itemQuality>
+		<weaponMoney>500~700</weaponMoney>
+		<weaponTags>
+			<li>Revolver</li>
+		</weaponTags>
+		<apparelTags>
+			<li>IndustrialBasic</li>
+			<li>IndustrialAdvanced</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>Apparel_CollarShirt</li>
+			<li>Apparel_Pants</li>
+			<li>Apparel_Duster</li>
+			<li>Apparel_FlakVest</li>
+		</apparelRequired>
+		<apparelColor>(0.45, 0.08, 0.10)</apparelColor>
+		<ignoreIdeoApparelColors>true</ignoreIdeoApparelColors>
+		<skills>
+			<li>
+				<skill>Melee</skill>
+				<range>8~14</range>
+			</li>
+			<li>
+				<skill>Shooting</skill>
+				<range>6~12</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<ThingSetMakerDef>
+		<defName>MGC_VigilBounty</defName>
+		<root Class="ThingSetMaker_StackCount">
+			<fixedParams>
+				<filter>
+					<thingDefs>
+						<li>Silver</li>
+					</thingDefs>
+				</filter>
+				<countRange>600~1000</countRange>
+			</fixedParams>
+		</root>
+	</ThingSetMakerDef>
+</Defs>

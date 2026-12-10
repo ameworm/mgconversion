@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<GeneDef>
+		<defName>MGC_RaceGene_Oceana</defName>
+		<label>oceana heritage</label>
+		<description>Makes her look like a oceana. Kids with mixed parents end up looking like whichever parent they got this from.</description>
+		<iconPath>UI/Icons/Xenotypes/Highmate</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<canGenerateInGeneSet>false</canGenerateInGeneSet>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_RaceGene</li>
+		</exclusionTags>
+		<modExtensions>
+			<li Class="BigAndSmall.PawnExtension">
+				<thingDefSwap>MGC_Oceana</thingDefSwap>
+			</li>
+		</modExtensions>
+	</GeneDef>
+
+	<GeneDef>
+		<defName>MGC_RaceGene_Yttakin</defName>
+		<label>wolfkin heritage</label>
+		<description>Makes her look like a wolfkin. Kids with mixed parents end up looking like whichever parent they got this from.</description>
+		<iconPath>UI/Icons/Xenotypes/Yttakin</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<canGenerateInGeneSet>false</canGenerateInGeneSet>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_RaceGene</li>
+		</exclusionTags>
+		<modExtensions>
+			<li Class="BigAndSmall.PawnExtension">
+				<thingDefSwap>MGC_Yttakin</thingDefSwap>
+			</li>
+		</modExtensions>
+	</GeneDef>
+
+	<GeneDef>
+		<defName>MGC_RaceGene_Goblin</defName>
+		<label>goblin heritage</label>
+		<description>Makes her look like a goblin. Kids with mixed parents end up looking like whichever parent they got this from.</description>
+		<iconPath>UI/Icons/Xenotypes/Pigskin</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<canGenerateInGeneSet>false</canGenerateInGeneSet>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_RaceGene</li>
+		</exclusionTags>
+		<modExtensions>
+			<li Class="BigAndSmall.PawnExtension">
+				<thingDefSwap>MGC_Goblin</thingDefSwap>
+			</li>
+		</modExtensions>
+	</GeneDef>
+
+	<GeneDef>
+		<defName>MGC_RaceGene_Sporeling</defName>
+		<label>sporeling heritage</label>
+		<description>Makes her look like a sporeling. Kids with mixed parents end up looking like whichever parent they got this from.</description>
+		<iconPath>UI/Icons/Xenotypes/Dirtmole</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<canGenerateInGeneSet>false</canGenerateInGeneSet>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_RaceGene</li>
+		</exclusionTags>
+		<modExtensions>
+			<li Class="BigAndSmall.PawnExtension">
+				<thingDefSwap>MGC_Sporeling</thingDefSwap>
+			</li>
+		</modExtensions>
+	</GeneDef>
+
+	<GeneDef>
+		<defName>MGC_RaceGene_Arachne</defName>
+		<label>arachne heritage</label>
+		<description>Makes her look like a arachne. Kids with mixed parents end up looking like whichever parent they got this from.</description>
+		<iconPath>UI/Icons/Xenotypes/Genie</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<canGenerateInGeneSet>false</canGenerateInGeneSet>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_RaceGene</li>
+		</exclusionTags>
+		<modExtensions>
+			<li Class="BigAndSmall.PawnExtension">
+				<thingDefSwap>MGC_Arachne</thingDefSwap>
+			</li>
+		</modExtensions>
+	</GeneDef>
+
+	<GeneDef>
+		<defName>MGC_RaceGene_Oni</defName>
+		<label>oni heritage</label>
+		<description>Makes her look like a oni. Kids with mixed parents end up looking like whichever parent they got this from.</description>
+		<iconPath>UI/Icons/Xenotypes/Hussar</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<canGenerateInGeneSet>false</canGenerateInGeneSet>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_RaceGene</li>
+		</exclusionTags>
+		<modExtensions>
+			<li Class="BigAndSmall.PawnExtension">
+				<thingDefSwap>MGC_Oni</thingDefSwap>
+			</li>
+		</modExtensions>
+	</GeneDef>
+
+	<GeneDef>
+		<defName>MGC_RaceGene_Gargoyle</defName>
+		<label>gargoyle heritage</label>
+		<description>Makes her look like a gargoyle. Kids with mixed parents end up looking like whichever parent they got this from.</description>
+		<iconPath>UI/Icons/Xenotypes/Neanderthal</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<canGenerateInGeneSet>false</canGenerateInGeneSet>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_RaceGene</li>
+		</exclusionTags>
+		<modExtensions>
+			<li Class="BigAndSmall.PawnExtension">
+				<thingDefSwap>MGC_Gargoyle</thingDefSwap>
+			</li>
+		</modExtensions>
+	</GeneDef>
+
+	<GeneDef>
+		<defName>MGC_RaceGene_Salamander</defName>
+		<label>salamander heritage</label>
+		<description>Makes her look like a salamander. Kids with mixed parents end up looking like whichever parent they got this from.</description>
+		<iconPath>UI/Icons/Xenotypes/Impid</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<canGenerateInGeneSet>false</canGenerateInGeneSet>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_RaceGene</li>
+		</exclusionTags>
+		<modExtensions>
+			<li Class="BigAndSmall.PawnExtension">
+				<thingDefSwap>MGC_Salamander</thingDefSwap>
+			</li>
+		</modExtensions>
+	</GeneDef>
+
+	<GeneDef>
+		<defName>MGC_RaceGene_Fennec</defName>
+		<label>fennec heritage</label>
+		<description>Makes her look like a fennec. Kids with mixed parents end up looking like whichever parent they got this from.</description>
+		<iconPath>UI/Icons/Xenotypes/Impid</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<canGenerateInGeneSet>false</canGenerateInGeneSet>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_RaceGene</li>
+		</exclusionTags>
+		<modExtensions>
+			<li Class="BigAndSmall.PawnExtension">
+				<thingDefSwap>MGC_Fennec</thingDefSwap>
+			</li>
+		</modExtensions>
+	</GeneDef>
+
+	<GeneDef>
+		<defName>MGC_RaceGene_Slime</defName>
+		<label>slime heritage</label>
+		<description>Makes her look like a slime. Kids with mixed parents end up looking like whichever parent they got this from.</description>
+		<iconPath>UI/Icons/Xenotypes/Waster</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<canGenerateInGeneSet>false</canGenerateInGeneSet>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_RaceGene</li>
+		</exclusionTags>
+		<modExtensions>
+			<li Class="BigAndSmall.PawnExtension">
+				<thingDefSwap>MGC_Slime</thingDefSwap>
+			</li>
+		</modExtensions>
+	</GeneDef>
+
+	<GeneDef>
+		<defName>MGC_RaceGene_Cowgirl</defName>
+		<label>cow girl heritage</label>
+		<description>Makes her look like a cow girl. Kids with mixed parents end up looking like whichever parent they got this from.</description>
+		<iconPath>UI/Icons/Xenotypes/Pigskin</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<canGenerateInGeneSet>false</canGenerateInGeneSet>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_RaceGene</li>
+		</exclusionTags>
+		<modExtensions>
+			<li Class="BigAndSmall.PawnExtension">
+				<thingDefSwap>MGC_Cowgirl</thingDefSwap>
+			</li>
+		</modExtensions>
+	</GeneDef>
+
+	<GeneDef>
+		<defName>MGC_RaceGene_Isopod</defName>
+		<label>isopod heritage</label>
+		<description>Makes her look like a isopod. Kids with mixed parents end up looking like whichever parent they got this from.</description>
+		<iconPath>UI/Icons/Xenotypes/Dirtmole</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<canGenerateInGeneSet>false</canGenerateInGeneSet>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_RaceGene</li>
+		</exclusionTags>
+		<modExtensions>
+			<li Class="BigAndSmall.PawnExtension">
+				<thingDefSwap>MGC_Isopod</thingDefSwap>
+			</li>
+		</modExtensions>
+	</GeneDef>
+
+	<GeneDef>
+		<defName>MGC_RaceGene_ArcticFox</defName>
+		<label>arctic fox heritage</label>
+		<description>Makes her look like a arctic fox. Kids with mixed parents end up looking like whichever parent they got this from.</description>
+		<iconPath>UI/Icons/Xenotypes/Impid</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<canGenerateInGeneSet>false</canGenerateInGeneSet>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_RaceGene</li>
+		</exclusionTags>
+		<modExtensions>
+			<li Class="BigAndSmall.PawnExtension">
+				<thingDefSwap>MGC_ArcticFox</thingDefSwap>
+			</li>
+		</modExtensions>
+	</GeneDef>
+
+	<GeneDef>
+		<defName>MGC_RaceGene_SnowHare</defName>
+		<label>snow hare heritage</label>
+		<description>Makes her look like a snow hare. Kids with mixed parents end up looking like whichever parent they got this from.</description>
+		<iconPath>UI/Icons/Xenotypes/Highmate</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<canGenerateInGeneSet>false</canGenerateInGeneSet>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_RaceGene</li>
+		</exclusionTags>
+		<modExtensions>
+			<li Class="BigAndSmall.PawnExtension">
+				<thingDefSwap>MGC_SnowHare</thingDefSwap>
+			</li>
+		</modExtensions>
+	</GeneDef>
+
+	<GeneDef>
+		<defName>MGC_RaceGene_Dhampir</defName>
+		<label>dhampir heritage</label>
+		<description>Makes her look like a dhampir. Kids with mixed parents end up looking like whichever parent they got this from.</description>
+		<iconPath>UI/Icons/Xenotypes/Sanguophage</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<canGenerateInGeneSet>false</canGenerateInGeneSet>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_RaceGene</li>
+		</exclusionTags>
+		<modExtensions>
+			<li Class="BigAndSmall.PawnExtension">
+				<thingDefSwap>MGC_Dhampir</thingDefSwap>
+			</li>
+		</modExtensions>
+	</GeneDef>
+
+	<GeneDef>
+		<defName>MGC_RaceGene_Harpy</defName>
+		<label>harpy heritage</label>
+		<description>Makes her look like a harpy. Kids with mixed parents end up looking like whichever parent they got this from.</description>
+		<iconPath>UI/Icons/Xenotypes/Highmate</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<canGenerateInGeneSet>false</canGenerateInGeneSet>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_RaceGene</li>
+		</exclusionTags>
+		<modExtensions>
+			<li Class="BigAndSmall.PawnExtension">
+				<thingDefSwap>MGC_Harpy</thingDefSwap>
+			</li>
+		</modExtensions>
+	</GeneDef>
+	<GeneDef>
+		<defName>MGC_RaceGene_Catgirl</defName>
+		<label>catgirl heritage</label>
+		<description>Makes her look like a catgirl. Kids with mixed parents end up looking like whichever parent they got this from.</description>
+		<iconPath>UI/Icons/Xenotypes/Yttakin</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<canGenerateInGeneSet>false</canGenerateInGeneSet>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_RaceGene</li>
+		</exclusionTags>
+		<modExtensions>
+			<li Class="BigAndSmall.PawnExtension">
+				<thingDefSwap>MGC_Catgirl</thingDefSwap>
+			</li>
+		</modExtensions>
+	</GeneDef>
+
+</Defs>

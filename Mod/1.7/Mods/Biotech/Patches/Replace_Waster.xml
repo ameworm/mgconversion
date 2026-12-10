@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/XenotypeDef[defName="Waster"]</xpath>
+		<value>
+			<li Class="BigAndSmall.XenotypeExtension">
+				<setRace>MGC_Slime</setRace>
+				<forceRace>true</forceRace>
+			</li>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/XenotypeDef[defName="Waster"]/label</xpath>
+		<value><label>slime</label></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/XenotypeDef[defName="Waster"]/description</xpath>
+		<value><description>Slimes are gooey girls made of bright jelly, made to live in toxic sludge. Pollution and toxins don't hurt them (they actually like it) and they almost never get sick. They can take as much psychite and wake-up as they want with no downsides, but they need psychite to function, usually flake or yayo.\n\nThey're aggressive and impulsive, bad at art and cooking, and animals hate them.</description></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/XenotypeDef[defName="Waster"]/descriptionShort</xpath>
+		<value><descriptionShort>Gooey girls immune to pollution, almost never sick, and can do psychite and wake-up freely. Aggressive, and they need psychite (usually flake or yayo).</descriptionShort></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/XenotypeDef[defName="Waster"]/genes</xpath>
+		<value>
+			<genes>
+				<li>AddictionImmune_WakeUp</li>
+				<li>ToxicEnvironmentResistance_Total</li>
+				<li>Aggression_Aggressive</li>
+				<li>AptitudePoor_Artistic</li>
+				<li>AptitudeTerrible_Animals</li>
+				<li>AptitudePoor_Cooking</li>
+				<li>ChemicalDependency_Psychite</li>
+				<li>Immunity_SuperStrong</li>
+				<li>PollutionRush</li>
+				<li>MGC_RaceGene_Slime</li>
+			</genes>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/FactionDef[defName="PirateWaster"]/label</xpath>
+		<value><label>slime pirates</label></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/FactionDef[defName="PirateWaster"]/description</xpath>
+		<value><description>A bunch of violent slime pirate gangs. They don't build or farm, they just take stuff from other people.\n\nTheir tech depends on who they robbed last. Mostly guns, some knives.</description></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/FactionDef[defName="PirateWaster"]/pawnSingular</xpath>
+		<value><pawnSingular>slime</pawnSingular></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/FactionDef[defName="PirateWaster"]/pawnsPlural</xpath>
+		<value><pawnsPlural>slimes</pawnsPlural></value>
+	</Operation>
+</Patch>

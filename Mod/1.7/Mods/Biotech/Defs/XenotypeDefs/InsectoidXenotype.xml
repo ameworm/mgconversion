@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<XenotypeDef>
+		<defName>MGC_Insectoid</defName>
+		<label>insectoid</label>
+		<description>Bug girls from the insect hives. The bug stuff is in their bodies, not their genes.</description>
+		<descriptionShort>A bug girl from a hive.</descriptionShort>
+		<iconPath>UI/Icons/Xenotypes/Dirtmole</iconPath>
+		<inheritable>true</inheritable>
+		<factionlessGenerationWeight>0</factionlessGenerationWeight>
+		<genes />
+	</XenotypeDef>
+</Defs>

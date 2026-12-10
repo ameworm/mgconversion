@@ -1,0 +1,368 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<HediffDef>
+		<defName>MGC_HiveReserves</defName>
+		<label>hive reserves</label>
+		<description>She hatched with enough energy to guard the hive without eating or sleeping, and the hive keeps her calm. It runs out eventually.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(0.7, 0.9, 0.6)</defaultLabelColor>
+		<isBad>false</isBad>
+		<everCurableByItem>false</everCurableByItem>
+		<stages>
+			<li>
+				<disablesNeeds>
+					<li>Food</li>
+					<li>Rest</li>
+				</disablesNeeds>
+				<blocksMentalBreaks>true</blocksMentalBreaks>
+			</li>
+		</stages>
+		<comps>
+			<li Class="HediffCompProperties_Disappears">
+				<disappearsAfterTicks>1500000~2100000</disappearsAfterTicks>
+				<showRemainingTime>true</showRemainingTime>
+			</li>
+		</comps>
+	</HediffDef>
+
+	<HediffDef ParentName="BS_DefaultRaceTracker">
+		<defName>MGC_Megascarab_Race</defName>
+		<label>megascarab</label>
+		<description>Small bug girl with stubby antennae and a round ant abdomen. Weak alone, bad news in a swarm.</description>
+		<defaultLabelColor>(0.55, 0.65, 0.45)</defaultLabelColor>
+		<stages Inherit="False">
+			<li>
+				<statOffsets>
+					<ArmorRating_Sharp>0.25</ArmorRating_Sharp>
+					<ArmorRating_Blunt>0.15</ArmorRating_Blunt>
+					<ToxicResistance>0.5</ToxicResistance>
+					<SM_BodySizeOffset>-0.25</SM_BodySizeOffset>
+				</statOffsets>
+			</li>
+		</stages>
+		<comps>
+			<li Class="BigAndSmall.CompProperties_Race">
+				<canSwapAwayFrom>true</canSwapAwayFrom>
+				<bodyDefOverride>Male</bodyDefOverride>
+				<bodyDefOverride_Female>Female</bodyDefOverride_Female>
+				<hairColorOverride>
+					<li>(114, 107, 84)</li>
+					<li>(70, 120, 80)</li>
+					<li>(55, 70, 110)</li>
+					<li>(150, 110, 60)</li>
+					<li>(150, 110, 60)</li> <!-- dummy, b&s never picks the last one -->
+				</hairColorOverride>
+			</li>
+		</comps>
+		<modExtensions>
+			<li Class="BigAndSmall.PawnExtension">
+				<nullsThoughts>
+					<li>AteRawFood</li>
+				</nullsThoughts>
+			</li>
+		</modExtensions>
+		<renderNodeProperties>
+			<li>
+				<debugLabel>megascarab antennae</debugLabel>
+				<nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
+				<workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
+				<texPath>Things/Pawn/BodyParts/Megascarab/Antennae</texPath>
+				<parentTagDef>Head</parentTagDef>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<colorType>Hair</colorType>
+				<drawData>
+					<defaultData><layer>70</layer></defaultData>
+				</drawData>
+			</li>
+			<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
+				<debugLabel>megascarab abdomen</debugLabel>
+				<nodeClass>BigAndSmall.PawnRenderNode_Ultimate</nodeClass>
+				<parentTagDef>Body</parentTagDef>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<shader>Cutout</shader>
+				<conditionalGraphics>
+					<texturePaths><li>Things/Pawn/BodyParts/Megascarab/Abdomen</li></texturePaths>
+					<colorA><hairColor>true</hairColor><useRottedColor>true</useRottedColor></colorA>
+				</conditionalGraphics>
+				<drawData>
+					<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+					<defaultData><layer>-2</layer></defaultData>
+					<dataNorth><layer>90</layer></dataNorth>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+	</HediffDef>
+
+	<ThingDef ParentName="Human" BS_Alt="ThingDef_AlienRace">
+		<defName>MGC_Megascarab</defName>
+		<label>megascarab</label>
+		<description>Small bug girl with stubby antennae and a round ant abdomen. Weak alone, bad news in a swarm.</description>
+		<race>
+			<fleshType>Insectoid</fleshType>
+			<bloodDef>Filth_BloodInsect</bloodDef>
+			<useMeatFrom>Megaspider</useMeatFrom>
+		</race>
+		<tools Inherit="False">
+			<li>
+				<label>left claw</label>
+				<labelNoLocation>claw</labelNoLocation>
+				<capacities><li>Scratch</li></capacities>
+				<power>8</power>
+				<cooldownTime>1.8</cooldownTime>
+				<linkedBodyPartsGroup>LeftHand</linkedBodyPartsGroup>
+			</li>
+			<li>
+				<label>right claw</label>
+				<labelNoLocation>claw</labelNoLocation>
+				<capacities><li>Scratch</li></capacities>
+				<power>8</power>
+				<cooldownTime>1.8</cooldownTime>
+				<linkedBodyPartsGroup>RightHand</linkedBodyPartsGroup>
+			</li>
+			<li>
+				<label>mandibles</label>
+				<capacities><li>Bite</li></capacities>
+				<power>10</power>
+				<cooldownTime>2.2</cooldownTime>
+				<linkedBodyPartsGroup>Teeth</linkedBodyPartsGroup>
+				<chanceFactor>0.5</chanceFactor>
+			</li>
+		</tools>
+		<modExtensions>
+			<li Class="BigAndSmall.RaceExtension">
+				<raceHediff>MGC_Megascarab_Race</raceHediff>
+				<femaleGenderChance>1</femaleGenderChance>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<HediffDef ParentName="BS_DefaultRaceTracker">
+		<defName>MGC_Spelopede_Race</defName>
+		<label>spelopede</label>
+		<description>Fast, angry centipede girl with whip antennae and a long leggy tail.</description>
+		<defaultLabelColor>(0.85, 0.5, 0.3)</defaultLabelColor>
+		<stages Inherit="False">
+			<li>
+				<statOffsets>
+					<ArmorRating_Sharp>0.15</ArmorRating_Sharp>
+					<ArmorRating_Blunt>0.10</ArmorRating_Blunt>
+					<ToxicResistance>0.5</ToxicResistance>
+					<MoveSpeed>0.6</MoveSpeed>
+				</statOffsets>
+			</li>
+		</stages>
+		<comps>
+			<li Class="BigAndSmall.CompProperties_Race">
+				<canSwapAwayFrom>true</canSwapAwayFrom>
+				<bodyDefOverride>Male</bodyDefOverride>
+				<bodyDefOverride_Female>Female</bodyDefOverride_Female>
+				<hairColorOverride>
+					<li>(150, 70, 40)</li>
+					<li>(190, 120, 50)</li>
+					<li>(100, 45, 35)</li>
+					<li>(100, 45, 35)</li> <!-- dummy, b&s never picks the last one -->
+				</hairColorOverride>
+			</li>
+		</comps>
+		<modExtensions>
+			<li Class="BigAndSmall.PawnExtension">
+				<nullsThoughts>
+					<li>AteRawFood</li>
+				</nullsThoughts>
+			</li>
+		</modExtensions>
+		<renderNodeProperties>
+			<li>
+				<debugLabel>spelopede antennae</debugLabel>
+				<nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
+				<workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
+				<texPath>Things/Pawn/BodyParts/Spelopede/Antennae</texPath>
+				<parentTagDef>Head</parentTagDef>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<colorType>Hair</colorType>
+				<drawData>
+					<defaultData><layer>70</layer></defaultData>
+				</drawData>
+			</li>
+			<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
+				<debugLabel>spelopede tail</debugLabel>
+				<nodeClass>BigAndSmall.PawnRenderNode_Ultimate</nodeClass>
+				<parentTagDef>Body</parentTagDef>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<shader>Cutout</shader>
+				<conditionalGraphics>
+					<texturePaths><li>Things/Pawn/BodyParts/Spelopede/Tail</li></texturePaths>
+					<colorA><hairColor>true</hairColor><useRottedColor>true</useRottedColor></colorA>
+					<alts>
+						<li>
+							<triggerBodyPart>
+								<li><bodyPartDef>Tail</bodyPartDef><partMissing>true</partMissing></li>
+							</triggerBodyPart>
+							<texturePaths><default>BS_Blank</default></texturePaths>
+						</li>
+					</alts>
+				</conditionalGraphics>
+				<drawData>
+					<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+					<defaultData><layer>-2</layer></defaultData>
+					<dataNorth><layer>90</layer></dataNorth>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+	</HediffDef>
+
+	<ThingDef ParentName="Human" BS_Alt="ThingDef_AlienRace">
+		<defName>MGC_Spelopede</defName>
+		<label>spelopede</label>
+		<description>Fast, angry centipede girl with whip antennae and a long leggy tail.</description>
+		<race>
+			<body>BS_HumanoidWithTail_Body</body>
+			<fleshType>Insectoid</fleshType>
+			<bloodDef>Filth_BloodInsect</bloodDef>
+			<useMeatFrom>Megaspider</useMeatFrom>
+		</race>
+		<tools Inherit="False">
+			<li>
+				<label>left claw</label>
+				<labelNoLocation>claw</labelNoLocation>
+				<capacities><li>Scratch</li></capacities>
+				<power>11</power>
+				<cooldownTime>1.8</cooldownTime>
+				<linkedBodyPartsGroup>LeftHand</linkedBodyPartsGroup>
+			</li>
+			<li>
+				<label>right claw</label>
+				<labelNoLocation>claw</labelNoLocation>
+				<capacities><li>Scratch</li></capacities>
+				<power>11</power>
+				<cooldownTime>1.8</cooldownTime>
+				<linkedBodyPartsGroup>RightHand</linkedBodyPartsGroup>
+			</li>
+			<li>
+				<label>mandibles</label>
+				<capacities><li>Bite</li></capacities>
+				<power>12</power>
+				<cooldownTime>2.2</cooldownTime>
+				<linkedBodyPartsGroup>Teeth</linkedBodyPartsGroup>
+				<chanceFactor>0.5</chanceFactor>
+			</li>
+		</tools>
+		<modExtensions>
+			<li Class="BigAndSmall.RaceExtension">
+				<raceHediff>MGC_Spelopede_Race</raceHediff>
+				<femaleGenderChance>1</femaleGenderChance>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<HediffDef ParentName="BS_DefaultRaceTracker">
+		<defName>MGC_Megaspider_Race</defName>
+		<label>megaspider</label>
+		<description>Big armored hive guard with huge antennae and a ridged shell.</description>
+		<defaultLabelColor>(0.5, 0.45, 0.55)</defaultLabelColor>
+		<stages Inherit="False">
+			<li>
+				<statOffsets>
+					<ArmorRating_Sharp>0.35</ArmorRating_Sharp>
+					<ArmorRating_Blunt>0.20</ArmorRating_Blunt>
+					<ToxicResistance>0.5</ToxicResistance>
+					<SM_BodySizeOffset>0.25</SM_BodySizeOffset>
+					<MoveSpeed>-0.3</MoveSpeed>
+				</statOffsets>
+			</li>
+		</stages>
+		<comps>
+			<li Class="BigAndSmall.CompProperties_Race">
+				<canSwapAwayFrom>true</canSwapAwayFrom>
+				<bodyDefOverride>Male</bodyDefOverride>
+				<bodyDefOverride_Female>Female</bodyDefOverride_Female>
+				<hairColorOverride>
+					<li>(45, 42, 48)</li>
+					<li>(75, 58, 46)</li>
+					<li>(65, 48, 80)</li>
+					<li>(65, 48, 80)</li> <!-- dummy, b&s never picks the last one -->
+				</hairColorOverride>
+			</li>
+		</comps>
+		<modExtensions>
+			<li Class="BigAndSmall.PawnExtension">
+				<nullsThoughts>
+					<li>AteRawFood</li>
+				</nullsThoughts>
+			</li>
+		</modExtensions>
+		<renderNodeProperties>
+			<li>
+				<debugLabel>megaspider antennae</debugLabel>
+				<nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
+				<workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
+				<texPath>Things/Pawn/BodyParts/Megaspider/Antennae</texPath>
+				<parentTagDef>Head</parentTagDef>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<colorType>Hair</colorType>
+				<drawData>
+					<defaultData><layer>70</layer></defaultData>
+				</drawData>
+			</li>
+			<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
+				<debugLabel>megaspider carapace</debugLabel>
+				<nodeClass>BigAndSmall.PawnRenderNode_Ultimate</nodeClass>
+				<parentTagDef>Body</parentTagDef>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<shader>Cutout</shader>
+				<conditionalGraphics>
+					<texturePaths><li>Things/Pawn/BodyParts/Megaspider/Carapace</li></texturePaths>
+					<colorA><hairColor>true</hairColor><useRottedColor>true</useRottedColor></colorA>
+				</conditionalGraphics>
+				<drawData>
+					<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+					<defaultData><layer>-2</layer></defaultData>
+					<dataNorth><layer>90</layer></dataNorth>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+	</HediffDef>
+
+	<ThingDef ParentName="Human" BS_Alt="ThingDef_AlienRace">
+		<defName>MGC_Megaspider</defName>
+		<label>megaspider</label>
+		<description>Big armored hive guard with huge antennae and a ridged shell.</description>
+		<race>
+			<fleshType>Insectoid</fleshType>
+			<bloodDef>Filth_BloodInsect</bloodDef>
+			<useMeatFrom>Megaspider</useMeatFrom>
+		</race>
+		<tools Inherit="False">
+			<li>
+				<label>left claw</label>
+				<labelNoLocation>claw</labelNoLocation>
+				<capacities><li>Scratch</li></capacities>
+				<power>14</power>
+				<cooldownTime>1.8</cooldownTime>
+				<linkedBodyPartsGroup>LeftHand</linkedBodyPartsGroup>
+			</li>
+			<li>
+				<label>right claw</label>
+				<labelNoLocation>claw</labelNoLocation>
+				<capacities><li>Scratch</li></capacities>
+				<power>14</power>
+				<cooldownTime>1.8</cooldownTime>
+				<linkedBodyPartsGroup>RightHand</linkedBodyPartsGroup>
+			</li>
+			<li>
+				<label>mandibles</label>
+				<capacities><li>Bite</li></capacities>
+				<power>18</power>
+				<cooldownTime>2.2</cooldownTime>
+				<linkedBodyPartsGroup>Teeth</linkedBodyPartsGroup>
+				<chanceFactor>0.5</chanceFactor>
+			</li>
+		</tools>
+		<modExtensions>
+			<li Class="BigAndSmall.RaceExtension">
+				<raceHediff>MGC_Megaspider_Race</raceHediff>
+				<femaleGenderChance>1</femaleGenderChance>
+			</li>
+		</modExtensions>
+	</ThingDef>
+</Defs>

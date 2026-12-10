@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<XenotypeDef>
+		<defName>MGC_Harpy</defName>
+		<label>harpy</label>
+		<description>Harpies are bird girls with big feathered wings and hollow bones. They're crazy fast, barely sleep, and can talk to anyone about anything, which is how they ended up carrying everyone's mail.\n\nThe hollow bones mean they break easy and don't hit very hard, and they hate being underground so much they're useless at mining.</description>
+		<descriptionShort>Fast winged bird girls. Barely sleep and great talkers, but fragile, weak in melee and useless at mining.</descriptionShort>
+		<iconPath>UI/Icons/Xenotypes/Highmate</iconPath>
+		<inheritable>true</inheritable>
+		<factionlessGenerationWeight>2</factionlessGenerationWeight>
+		<genes>
+			<li>MoveSpeed_VeryQuick</li>
+			<li>LowSleep</li>
+			<li>AptitudeStrong_Social</li>
+			<li>Delicate</li>
+			<li>MeleeDamage_Weak</li>
+			<li>AptitudePoor_Mining</li>
+		</genes>
+		<modExtensions>
+			<li Class="BigAndSmall.XenotypeExtension">
+				<setRace>MGC_Harpy</setRace>
+				<forceRace>true</forceRace>
+			</li>
+		</modExtensions>
+	</XenotypeDef>
+</Defs>

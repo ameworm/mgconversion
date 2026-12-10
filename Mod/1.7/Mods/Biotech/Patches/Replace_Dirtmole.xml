@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/XenotypeDef[defName="Dirtmole"]</xpath>
+		<value>
+			<li Class="BigAndSmall.XenotypeExtension">
+				<setRace>MGC_Sporeling</setRace>
+				<forceRace>true</forceRace>
+			</li>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/XenotypeDef[defName="Dirtmole"]/label</xpath>
+		<value><label>sporeling</label></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/XenotypeDef[defName="Dirtmole"]/description</xpath>
+		<value><description>Sporelings are pale, quiet mushroom girls who love cramped, dark places. They're amazing at digging and mining, and their spongy bodies heal fast. Out in the open though, light bothers them, they're slow and they can't see very far.\n\nThey were made for tunnel colonies. Now there are billions of them growing in mines, old ships and the dark undersides of city worlds.</description></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/XenotypeDef[defName="Dirtmole"]/descriptionShort</xpath>
+		<value><descriptionShort>Pale mushroom girls who love dark, cramped places. Great diggers and heal fast, but light-sensitive, slow and can't see far.</descriptionShort></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/XenotypeDef[defName="Dirtmole"]/genes</xpath>
+		<value>
+			<genes>
+				<li>AptitudeRemarkable_Mining</li>
+				<li>DarkVision</li>
+				<li>MeleeDamage_Strong</li>
+				<li>WoundHealing_Fast</li>
+				<li>Nearsighted</li>
+				<li>UVSensitivity_Intense</li>
+				<li>MoveSpeed_Slow</li>
+				<li>CaveDweller</li>
+				<li>MGC_RaceGene_Sporeling</li>
+			</genes>
+		</value>
+	</Operation>
+</Patch>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<GeneDef>
+		<defName>MGC_RaceGene_MoonRabbit</defName>
+		<label>moon rabbit heritage</label>
+		<description>Makes her look like a moon rabbit. Kids with mixed parents end up looking like whichever parent they got this from.</description>
+		<iconPath>UI/Icons/Xenotypes/Starjack</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<canGenerateInGeneSet>false</canGenerateInGeneSet>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_RaceGene</li>
+		</exclusionTags>
+		<modExtensions>
+			<li Class="BigAndSmall.PawnExtension">
+				<thingDefSwap>MGC_MoonRabbit</thingDefSwap>
+			</li>
+		</modExtensions>
+	</GeneDef>
+</Defs>

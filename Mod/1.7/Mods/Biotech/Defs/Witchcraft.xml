@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<GeneDef>
+		<defName>MGC_Witchcraft</defName>
+		<label>witchcraft</label>
+		<labelShortAdj>witchy</labelShortAdj>
+		<description>Carriers know a handful of little spells. Nothing fancy, but they can throw a witchbolt, hex someone, ward a friend or help a wound close up.</description>
+		<iconPath>UI/Icons/Genes/Gene_ExtremePsychicAbility</iconPath>
+		<displayCategory>Psychic</displayCategory>
+		<abilities>
+			<li>MGC_Witchbolt</li>
+			<li>MGC_Hex</li>
+			<li>MGC_Ward</li>
+			<li>MGC_Mending</li>
+		</abilities>
+		<descriptionHyperlinks>
+			<AbilityDef>MGC_Witchbolt</AbilityDef>
+			<AbilityDef>MGC_Hex</AbilityDef>
+			<AbilityDef>MGC_Ward</AbilityDef>
+			<AbilityDef>MGC_Mending</AbilityDef>
+		</descriptionHyperlinks>
+		<biostatCpx>3</biostatCpx>
+		<biostatMet>-2</biostatMet>
+	</GeneDef>
+
+	<HistoryEventDef>
+		<defName>MGC_CastWitchcraft</defName>
+		<label>cast witchcraft</label>
+	</HistoryEventDef>
+
+	<AbilityCategoryDef>
+		<defName>MGC_Witchcraft</defName>
+		<displayOrder>900</displayOrder>
+	</AbilityCategoryDef>
+
+	<AbilityDef>
+		<defName>MGC_Witchbolt</defName>
+		<label>witchbolt</label>
+		<description>Flick a bolt of purple witchfire at someone. It burns.</description>
+		<iconPath>UI/Icons/Genes/Gene_EnhancedPsychicAbility</iconPath>
+		<category>MGC_Witchcraft</category>
+		<displayOrder>100</displayOrder>
+		<cooldownTicksRange>600</cooldownTicksRange>
+		<aiCanUse>true</aiCanUse>
+		<verbProperties>
+			<verbClass>Verb_CastAbility</verbClass>
+			<range>24.9</range>
+			<warmupTime>0.8</warmupTime>
+			<soundCast>Shot_ChargeBlaster</soundCast>
+		</verbProperties>
+		<comps>
+			<li Class="CompProperties_AbilityLaunchProjectile">
+				<projectileDef>MGC_WitchboltProjectile</projectileDef>
+			</li>
+			<li Class="MGConversion.CompProperties_AbilityRecordEvent">
+				<eventDef>MGC_CastWitchcraft</eventDef>
+			</li>
+		</comps>
+	</AbilityDef>
+
+	<ThingDef ParentName="BaseBullet">
+		<defName>MGC_WitchboltProjectile</defName>
+		<label>witchbolt</label>
+		<graphicData>
+			<texPath>Things/Projectile/Charge_Small</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>TransparentPostLight</shaderType>
+			<color>(0.75, 0.40, 1.00)</color>
+		</graphicData>
+		<projectile>
+			<damageDef>Burn</damageDef>
+			<damageAmountBase>18</damageAmountBase>
+			<armorPenetrationBase>0.4</armorPenetrationBase>
+			<stoppingPower>1</stoppingPower>
+			<speed>60</speed>
+		</projectile>
+	</ThingDef>
+
+	<AbilityDef>
+		<defName>MGC_Hex</defName>
+		<label>hex</label>
+		<description>Put a nasty little curse on someone. For a bit they get clumsy, slow and can't see straight.</description>
+		<iconPath>UI/Icons/Genes/Gene_PsychicallyDull</iconPath>
+		<category>MGC_Witchcraft</category>
+		<displayOrder>200</displayOrder>
+		<cooldownTicksRange>1800</cooldownTicksRange>
+		<aiCanUse>true</aiCanUse>
+		<verbProperties>
+			<verbClass>Verb_CastAbility</verbClass>
+			<range>19.9</range>
+			<warmupTime>1</warmupTime>
+			<targetParams>
+				<canTargetAnimals>true</canTargetAnimals>
+				<canTargetSelf>false</canTargetSelf>
+				<canTargetBuildings>false</canTargetBuildings>
+				<canTargetMechs>false</canTargetMechs>
+			</targetParams>
+		</verbProperties>
+		<comps>
+			<li Class="CompProperties_AbilityGiveHediff">
+				<hediffDef>MGC_Hexed</hediffDef>
+				<replaceExisting>true</replaceExisting>
+				<durationSecondsOverride>40~50</durationSecondsOverride>
+				<goodwillImpact>-15</goodwillImpact>
+			</li>
+			<li Class="CompProperties_AbilityFleckOnTarget">
+				<fleckDef>PsycastPsychicEffect</fleckDef>
+			</li>
+			<li Class="MGConversion.CompProperties_AbilityRecordEvent">
+				<eventDef>MGC_CastWitchcraft</eventDef>
+			</li>
+		</comps>
+	</AbilityDef>
+
+	<HediffDef>
+		<defName>MGC_Hexed</defName>
+		<label>hexed</label>
+		<description>Somebody put a curse on this one. Clumsy, slow and seeing double until it wears off.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(0.70, 0.45, 0.90)</defaultLabelColor>
+		<isBad>true</isBad>
+		<comps>
+			<li Class="HediffCompProperties_Disappears">
+				<disappearsAfterTicks>3000</disappearsAfterTicks>
+				<showRemainingTime>true</showRemainingTime>
+			</li>
+		</comps>
+		<stages>
+			<li>
+				<capMods>
+					<li>
+						<capacity>Manipulation</capacity>
+						<offset>-0.25</offset>
+					</li>
+					<li>
+						<capacity>Moving</capacity>
+						<offset>-0.25</offset>
+					</li>
+					<li>
+						<capacity>Sight</capacity>
+						<offset>-0.20</offset>
+					</li>
+				</capMods>
+			</li>
+		</stages>
+	</HediffDef>
+
+	<AbilityDef>
+		<defName>MGC_Ward</defName>
+		<label>ward</label>
+		<description>Draw a protective charm on someone. For a few hours, things that should hurt them hurt a lot less.</description>
+		<iconPath>UI/Icons/Genes/Gene_Tough</iconPath>
+		<category>MGC_Witchcraft</category>
+		<displayOrder>300</displayOrder>
+		<cooldownTicksRange>10000</cooldownTicksRange>
+		<hostile>false</hostile>
+		<casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+		<displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+		<disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+		<verbProperties>
+			<verbClass>Verb_CastAbility</verbClass>
+			<range>19.9</range>
+			<warmupTime>1</warmupTime>
+			<targetParams>
+				<canTargetAnimals>true</canTargetAnimals>
+				<canTargetSelf>true</canTargetSelf>
+				<canTargetBuildings>false</canTargetBuildings>
+				<canTargetMechs>false</canTargetMechs>
+			</targetParams>
+		</verbProperties>
+		<comps>
+			<li Class="CompProperties_AbilityGiveHediff">
+				<hediffDef>MGC_Warded</hediffDef>
+				<replaceExisting>true</replaceExisting>
+				<durationSecondsOverride>125~125</durationSecondsOverride>
+			</li>
+			<li Class="CompProperties_AbilityFleckOnTarget">
+				<fleckDef>PsycastPsychicEffect</fleckDef>
+			</li>
+			<li Class="MGConversion.CompProperties_AbilityRecordEvent">
+				<eventDef>MGC_CastWitchcraft</eventDef>
+			</li>
+		</comps>
+	</AbilityDef>
+
+	<HediffDef>
+		<defName>MGC_Warded</defName>
+		<label>warded</label>
+		<description>A witch's charm is keeping this one safe. Takes a lot less damage until it fades.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(0.55, 0.75, 1.00)</defaultLabelColor>
+		<isBad>false</isBad>
+		<comps>
+			<li Class="HediffCompProperties_Disappears">
+				<disappearsAfterTicks>7500</disappearsAfterTicks>
+				<showRemainingTime>true</showRemainingTime>
+			</li>
+		</comps>
+		<stages>
+			<li>
+				<statFactors>
+					<IncomingDamageFactor>0.6</IncomingDamageFactor>
+				</statFactors>
+			</li>
+		</stages>
+	</HediffDef>
+
+	<AbilityDef>
+		<defName>MGC_Mending</defName>
+		<label>mending</label>
+		<description>Whisper a little charm over someone's wounds. For the next day they heal way faster.</description>
+		<iconPath>UI/Icons/Genes/Gene_WoundHealingRateFast</iconPath>
+		<category>MGC_Witchcraft</category>
+		<displayOrder>400</displayOrder>
+		<cooldownTicksRange>60000</cooldownTicksRange>
+		<hostile>false</hostile>
+		<casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+		<displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+		<disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+		<verbProperties>
+			<verbClass>Verb_CastAbility</verbClass>
+			<range>9.9</range>
+			<warmupTime>2</warmupTime>
+			<targetParams>
+				<canTargetAnimals>true</canTargetAnimals>
+				<canTargetSelf>true</canTargetSelf>
+				<canTargetBuildings>false</canTargetBuildings>
+				<canTargetMechs>false</canTargetMechs>
+			</targetParams>
+		</verbProperties>
+		<comps>
+			<li Class="CompProperties_AbilityGiveHediff">
+				<hediffDef>MGC_Mending</hediffDef>
+				<replaceExisting>true</replaceExisting>
+				<durationSecondsOverride>1000~1000</durationSecondsOverride>
+			</li>
+			<li Class="CompProperties_AbilityFleckOnTarget">
+				<fleckDef>PsycastPsychicEffect</fleckDef>
+			</li>
+			<li Class="MGConversion.CompProperties_AbilityRecordEvent">
+				<eventDef>MGC_CastWitchcraft</eventDef>
+			</li>
+		</comps>
+	</AbilityDef>
+
+	<HediffDef>
+		<defName>MGC_Mending</defName>
+		<label>mending charm</label>
+		<description>A witch's charm is helping this one's wounds close up. Heals three times as fast until it fades.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(0.55, 0.90, 0.60)</defaultLabelColor>
+		<isBad>false</isBad>
+		<comps>
+			<li Class="HediffCompProperties_Disappears">
+				<disappearsAfterTicks>60000</disappearsAfterTicks>
+				<showRemainingTime>true</showRemainingTime>
+			</li>
+		</comps>
+		<stages>
+			<li>
+				<statFactors>
+					<InjuryHealingFactor>3</InjuryHealingFactor>
+				</statFactors>
+			</li>
+		</stages>
+	</HediffDef>
+</Defs>

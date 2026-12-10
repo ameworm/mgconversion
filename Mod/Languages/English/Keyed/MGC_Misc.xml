@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<MGC_HearOut>Hear out {0}</MGC_HearOut>
+	<MGC_AlreadyHasIt>{0} already has it</MGC_AlreadyHasIt>
+	<MGC_ParcelOpened>{0} opened the parcel. There was {1} inside.</MGC_ParcelOpened>
+	<MGC_GrowsUpIn>Grows up in {0}</MGC_GrowsUpIn>
+	<MGC_LarvaGrewLabel>Larva grew up</MGC_LarvaGrewLabel>
+	<MGC_CutFreeLabel>Cut free</MGC_CutFreeLabel>
+	<MGC_CutFreeText>The hive strings are out and {0} is herself again. She remembers everything the hive made her do.\n\nShe can be recruited now, and it won't take much.</MGC_CutFreeText>
+	<MGC_ProduceNext>More {0} in {1}</MGC_ProduceNext>
+	<MGC_BrainOf>{0}'s brain</MGC_BrainOf>
+	<MGC_BrainTraits>Traits</MGC_BrainTraits>
+	<MGC_BrainBestAt>Best at</MGC_BrainBestAt>
+	<MGC_BrainTooRotten>That body's too far gone.</MGC_BrainTooRotten>
+	<MGC_BrainNoHead>That body doesn't have a head.</MGC_BrainNoHead>
+	<MGC_BrainHasStack>That body's got a stack in it. Pull the stack first.</MGC_BrainHasStack>
+	<MGC_BrainNotDowned>They need to be out cold first. Anesthetize them.</MGC_BrainNotDowned>
+	<MGC_BrainFailed>{0} botched the transplant. {1}'s brain is ruined.</MGC_BrainFailed>
+	<MGC_BrainDone>{0} wakes up in a new body.</MGC_BrainDone>
+	<MGC_LarvaGrewText>{0} has grown up! The larva is gone and in its place is {1}, a brand new {2} girl.</MGC_LarvaGrewText>
+</LanguageData>

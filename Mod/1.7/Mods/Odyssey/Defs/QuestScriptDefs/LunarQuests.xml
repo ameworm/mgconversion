@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<PawnKindDef ParentName="TradersGuildBase">
+		<defName>MGC_LunarCourtier</defName>
+		<label>courtier</label>
+		<isFighter>false</isFighter>
+		<useFactionXenotypes>false</useFactionXenotypes>
+		<xenotypeSet Inherit="False">
+			<xenotypeChances>
+				<Starjack>999</Starjack>
+			</xenotypeChances>
+		</xenotypeSet>
+	</PawnKindDef>
+
+	<HediffDef>
+		<defName>MGC_GravitySick</defName>
+		<label>gravity sickness</label>
+		<description>Not used to proper gravity. Everything's heavy, walking is a struggle and the room keeps spinning. It goes away by itself after a few days on the ground.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(0.8, 0.8, 0.95)</defaultLabelColor>
+		<isBad>true</isBad>
+		<comps>
+			<li Class="HediffCompProperties_Disappears">
+				<disappearsAfterTicks>180000~240000</disappearsAfterTicks>
+				<showRemainingTime>true</showRemainingTime>
+			</li>
+		</comps>
+		<stages>
+			<li>
+				<capMods>
+					<li>
+						<capacity>Moving</capacity>
+						<offset>-0.5</offset>
+					</li>
+					<li>
+						<capacity>Manipulation</capacity>
+						<offset>-0.2</offset>
+					</li>
+					<li>
+						<capacity>Consciousness</capacity>
+						<offset>-0.1</offset>
+					</li>
+				</capMods>
+			</li>
+		</stages>
+	</HediffDef>
+
+	<ThingSetMakerDef>
+		<defName>MGC_LunarThanks</defName>
+		<root Class="ThingSetMaker_StackCount">
+			<fixedParams>
+				<filter>
+					<thingDefs>
+						<li>Silver</li>
+					</thingDefs>
+				</filter>
+				<countRange>1000~1600</countRange>
+			</fixedParams>
+		</root>
+	</ThingSetMakerDef>
+
+	<ThingSetMakerDef>
+		<defName>MGC_LunarRansom</defName>
+		<root Class="ThingSetMaker_StackCount">
+			<fixedParams>
+				<filter>
+					<thingDefs>
+						<li>Silver</li>
+					</thingDefs>
+				</filter>
+				<countRange>2200~3200</countRange>
+			</fixedParams>
+		</root>
+	</ThingSetMakerDef>
+
+	<QuestScriptDef>
+		<defName>MGC_GravitySick</defName>
+		<rootSelectionWeight>0.4</rootSelectionWeight>
+		<rootMinPoints>0</rootMinPoints>
+		<autoAccept>true</autoAccept>
+		<questNameRules>
+			<rulesStrings>
+				<li>questName->Gravity Sick</li>
+				<li>questName->[courtier_nameDef] Falls to Earth</li>
+				<li>questName->A Courtier in the Dirt</li>
+			</rulesStrings>
+		</questNameRules>
+		<questDescriptionRules>
+			<rulesStrings>
+				<li>questDescription->A courtier from [court_name] named [courtier_nameDef] is crash-landing near [map_definite]. [courtier_pronoun]'s not hurt, just gravity sick and very, very unhappy about it.\n\nSend a colonist to hear [courtier_objective] out by selecting them and right-clicking on [courtier_objective]. If nobody does, [courtier_pronoun]'ll drag [courtier_objective]self off somewhere after [visitTicks_duration].</li>
+			</rulesStrings>
+		</questDescriptionRules>
+		<root Class="QuestNode_Sequence">
+			<nodes>
+				<li Class="QuestNode_GetMap" />
+
+				<li Class="MGConversion.QuestNode_GetFactionOfDef">
+					<factionDefs>
+						<li>MGC_LunarCourt</li>
+					</factionDefs>
+					<mustNotBeHostile>true</mustNotBeHostile>
+					<required>true</required>
+					<storeAs>court</storeAs>
+				</li>
+
+				<li Class="QuestNode_Set">
+					<name>visitTicks</name>
+					<value>60000</value>
+				</li>
+				<li Class="QuestNode_Set">
+					<name>stayTicks</name>
+					<value>$(roundToTicksRough(randInt(240000, 300000)))</value>
+				</li>
+				<li Class="QuestNode_GenerateThingSet">
+					<storeAs>thanks</storeAs>
+					<thingSetMaker>MGC_LunarThanks</thingSetMaker>
+				</li>
+				<li Class="QuestNode_GenerateThingSet">
+					<storeAs>ransom</storeAs>
+					<thingSetMaker>MGC_LunarRansom</thingSetMaker>
+				</li>
+
+				<li Class="QuestNode_GeneratePawn">
+					<storeAs>courtier</storeAs>
+					<kindDef>MGC_LunarCourtier</kindDef>
+					<faction>$court</faction>
+					<allowPregnant>false</allowPregnant>
+				</li>
+				<li Class="QuestNode_AddHediff">
+					<pawns>$courtier</pawns>
+					<hediffDef>MGC_GravitySick</hediffDef>
+				</li>
+				<li Class="QuestNode_PawnsArrive">
+					<pawns>$courtier</pawns>
+					<joinPlayer>false</joinPlayer>
+					<arrivalMode>EdgeDrop</arrivalMode>
+					<customLetterLabel>Courtier crash-landing</customLetterLabel>
+					<customLetterText>An escape pod from [court_name] is coming down near [map_definite]. The courtier inside, [courtier_nameDef], is already complaining about the gravity.</customLetterText>
+				</li>
+				<li Class="QuestNode_VisitColony">
+					<pawns>$courtier</pawns>
+					<faction>$court</faction>
+					<durationTicks>$visitTicks</durationTicks>
+				</li>
+				<li Class="QuestNode_ExtraFaction">
+					<faction>$court</faction>
+					<pawns>$courtier</pawns>
+					<factionType>HomeFaction</factionType>
+					<inSignalsRemovePawn>
+						<li>courtier.RanWild</li>
+					</inSignalsRemovePawn>
+				</li>
+				<li Class="QuestNode_LeaveOnCleanup">
+					<pawns>$courtier</pawns>
+					<sendStandardLetter>false</sendStandardLetter>
+				</li>
+
+				<li Class="MGConversion.QuestNode_HearOut">
+					<pawn>$courtier</pawn>
+					<outSignal>Heard</outSignal>
+					<text>[courtier_nameDef] is sitting in the dirt with [courtier_possessive] ears flat, looking like the planet personally insulted [courtier_objective].\n\n"Gravity. Your horrible, stupid gravity. My pod's dead, I can barely stand, and there's dirt on everything.\n\nThe Court will come get me eventually. Until then I need somewhere to lie down that isn't the ground. Help me and you'll be paid. The Court always pays."</text>
+					<options>
+						<li>
+							<label>We'll look after you until you're back on your feet.</label>
+							<outSignal>Nurse</outSignal>
+						</li>
+						<li>
+							<label>The Court can have you back. For a price.</label>
+							<outSignal>Ransom</outSignal>
+						</li>
+						<li>
+							<label>Not our problem.</label>
+							<outSignal>Refuse</outSignal>
+						</li>
+					</options>
+				</li>
+
+				<li Class="QuestNode_Delay">
+					<delayTicks>$($visitTicks+5000)</delayTicks>
+					<inSignalDisable>Heard</inSignalDisable>
+					<node Class="QuestNode_End">
+						<outcome>Unknown</outcome>
+					</node>
+				</li>
+
+				<li Class="QuestNode_JoinPlayer">
+					<inSignal>Nurse</inSignal>
+					<pawns>$courtier</pawns>
+					<joinPlayer>true</joinPlayer>
+				</li>
+				<li Class="QuestNode_Letter">
+					<inSignal>Nurse</inSignal>
+					<label>Courtier staying</label>
+					<text>[courtier_nameDef] will stay at [map_definite] for [stayTicks_duration] while [courtier_pronoun] gets used to the gravity. [courtier_pronoun]'ll help out, sort of, once [courtier_pronoun] can walk.\n\nKeep [courtier_objective] alive and comfortable. [courtier_pronoun] will definitely tell the Court if [courtier_pronoun] wasn't.</text>
+				</li>
+				<li Class="QuestNode_Delay">
+					<inSignalEnable>Nurse</inSignalEnable>
+					<delayTicks>$stayTicks</delayTicks>
+					<node Class="QuestNode_Sequence">
+						<nodes>
+							<li Class="QuestNode_Leave">
+								<pawns>$courtier</pawns>
+								<sendStandardLetter>false</sendStandardLetter>
+							</li>
+							<li Class="QuestNode_DropPods">
+								<contents>$thanks</contents>
+								<useTradeDropSpot>true</useTradeDropSpot>
+								<customLetterLabel>The Court pays</customLetterLabel>
+								<customLetterText>[courtier_nameDef] heads off to meet a Court shuttle, finally walking properly and still complaining. A pod full of silver comes down shortly after.\n\nThe Court always pays.</customLetterText>
+							</li>
+							<li Class="QuestNode_ChangeFactionGoodwill">
+								<faction>$court</faction>
+								<change>25</change>
+								<reason>QuestGoodwillReward</reason>
+							</li>
+							<li Class="QuestNode_End">
+								<outcome>Success</outcome>
+							</li>
+						</nodes>
+					</node>
+				</li>
+				<li Class="QuestNode_ChangeFactionGoodwill">
+					<inSignal>courtier.Destroyed</inSignal>
+					<faction>$court</faction>
+					<change>-40</change>
+				</li>
+				<li Class="QuestNode_End">
+					<inSignal>courtier.Destroyed</inSignal>
+					<outcome>Fail</outcome>
+					<sendStandardLetter>true</sendStandardLetter>
+				</li>
+
+				<li Class="QuestNode_DropPods">
+					<inSignal>Ransom</inSignal>
+					<contents>$ransom</contents>
+					<useTradeDropSpot>true</useTradeDropSpot>
+					<customLetterLabel>Ransom paid</customLetterLabel>
+					<customLetterText>You made it very clear what happens to [courtier_nameDef] if the Court doesn't pay. They paid, fast.\n\n[courtier_nameDef] limps off to meet their shuttle without a word. The Court is not going to forget this.</customLetterText>
+				</li>
+				<li Class="QuestNode_Leave">
+					<inSignal>Ransom</inSignal>
+					<pawns>$courtier</pawns>
+					<sendStandardLetter>false</sendStandardLetter>
+				</li>
+				<li Class="QuestNode_Delay">
+					<inSignalEnable>Ransom</inSignalEnable>
+					<delayTicks>60000</delayTicks>
+					<node Class="QuestNode_Sequence">
+						<nodes>
+							<li Class="QuestNode_ChangeFactionGoodwill">
+								<faction>$court</faction>
+								<change>-100</change>
+								<ensureHostile>true</ensureHostile>
+							</li>
+							<li Class="QuestNode_Letter">
+								<label>The Court remembers</label>
+								<text>[court_name] has decided you're the sort of people who ransom courtiers. They're your enemies now.</text>
+							</li>
+							<li Class="QuestNode_End">
+								<outcome>Success</outcome>
+							</li>
+						</nodes>
+					</node>
+				</li>
+
+				<li Class="QuestNode_Leave">
+					<inSignal>Refuse</inSignal>
+					<pawns>$courtier</pawns>
+					<sendStandardLetter>false</sendStandardLetter>
+				</li>
+				<li Class="QuestNode_ChangeFactionGoodwill">
+					<inSignal>Refuse</inSignal>
+					<faction>$court</faction>
+					<change>-10</change>
+				</li>
+				<li Class="QuestNode_Letter">
+					<inSignal>Refuse</inSignal>
+					<label>Courtier turned away</label>
+					<text>[courtier_nameDef] stares at you like [courtier_pronoun] can't believe what [courtier_pronoun] just heard, then starts dragging [courtier_objective]self off through the dirt. Slowly. Loudly.</text>
+				</li>
+				<li Class="QuestNode_End">
+					<inSignal>Refuse</inSignal>
+					<outcome>Unknown</outcome>
+				</li>
+			</nodes>
+		</root>
+	</QuestScriptDef>
+
+</Defs>

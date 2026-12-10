@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/HediffDef[defName="MGC_Oceana_Race"]</xpath>
+		<value>
+			<li Class="BigAndSmall.PawnExtension">
+				<forcedEndogenes>
+					<li>Body_Standard</li>
+					<li>WebbedPhalanges</li>
+				</forcedEndogenes>
+			</li>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/HediffDef[defName="MGC_Yttakin_Race"]</xpath>
+		<value>
+			<li Class="BigAndSmall.PawnExtension">
+				<forcedEndogenes>
+					<li>Body_Standard</li>
+					<li>Body_FemaleOnly</li>
+					<li>Tail_Furry</li>
+				</forcedEndogenes>
+			</li>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/HediffDef[defName="MGC_Goblin_Race"]</xpath>
+		<value>
+			<li Class="BigAndSmall.PawnExtension">
+				<forcedEndogenes>
+					<li>Body_Standard</li>
+					<li>Body_FemaleOnly</li>
+				</forcedEndogenes>
+			</li>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/HediffDef[defName="MGC_Sporeling_Race"]</xpath>
+		<value>
+			<li Class="BigAndSmall.PawnExtension">
+				<forcedEndogenes>
+					<li>Body_Standard</li>
+					<li>Body_FemaleOnly</li>
+				</forcedEndogenes>
+			</li>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/HediffDef[defName="MGC_Arachne_Race"]/modExtensions/li[@Class="BigAndSmall.PawnExtension"]</xpath>
+		<value>
+			<forcedEndogenes>
+				<li>Body_Standard</li>
+				<li>Body_FemaleOnly</li>
+			</forcedEndogenes>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/HediffDef[defName="MGC_Oni_Race"]</xpath>
+		<value>
+			<li Class="BigAndSmall.PawnExtension">
+				<forcedEndogenes>
+					<li>Body_Standard</li>
+					<li>Body_FemaleOnly</li>
+				</forcedEndogenes>
+			</li>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/HediffDef[defName="MGC_Gargoyle_Race"]</xpath>
+		<value>
+			<li Class="BigAndSmall.PawnExtension">
+				<forcedEndogenes>
+					<li>Body_Standard</li>
+					<li>Body_FemaleOnly</li>
+				</forcedEndogenes>
+			</li>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/HediffDef[defName="MGC_Salamander_Race" or defName="MGC_Fennec_Race" or defName="MGC_ArcticFox_Race" or defName="MGC_SnowHare_Race" or defName="MGC_Catgirl_Race"]</xpath>
+		<value>
+			<li Class="BigAndSmall.PawnExtension">
+				<forcedEndogenes>
+					<li>Body_Standard</li>
+					<li>Body_FemaleOnly</li>
+				</forcedEndogenes>
+			</li>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/HediffDef[defName="MGC_Slime_Race"]/modExtensions/li[@Class="BigAndSmall.PawnExtension"]</xpath>
+		<value>
+			<forcedEndogenes>
+				<li>Body_Standard</li>
+				<li>Body_FemaleOnly</li>
+			</forcedEndogenes>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/HediffDef[defName="MGC_MoonRabbit_Race"]</xpath>
+		<value>
+			<li Class="BigAndSmall.PawnExtension">
+				<forcedEndogenes>
+					<li>Body_Standard</li>
+					<li>Body_FemaleOnly</li>
+				</forcedEndogenes>
+			</li>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/HediffDef[defName="MGC_Cowgirl_Race"]</xpath>
+		<value>
+			<li Class="BigAndSmall.PawnExtension">
+				<forcedEndogenes>
+					<li>Body_Standard</li>
+					<li>Body_FemaleOnly</li>
+				</forcedEndogenes>
+			</li>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/HediffDef[defName="MGC_Isopod_Race"]</xpath>
+		<value>
+			<li Class="BigAndSmall.PawnExtension">
+				<forcedEndogenes>
+					<li>Body_Standard</li>
+					<li>Body_FemaleOnly</li>
+				</forcedEndogenes>
+			</li>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/HediffDef[defName="MGC_Doll_Race" or defName="MGC_Banshee_Race" or defName="MGC_Dhampir_Race" or defName="MGC_Harpy_Race" or defName="MGC_Hobgoblin_Race" or defName="MGC_Witch_Race"]</xpath>
+		<value>
+			<li Class="BigAndSmall.PawnExtension">
+				<forcedEndogenes>
+					<li>Body_Standard</li>
+					<li>Body_FemaleOnly</li>
+				</forcedEndogenes>
+			</li>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/HediffDef[defName="MGC_Megascarab_Race" or defName="MGC_Spelopede_Race" or defName="MGC_Megaspider_Race" or defName="MGC_HiveQueen_Race" or defName="MGC_Locust_Race"]/modExtensions/li[@Class="BigAndSmall.PawnExtension"]</xpath>
+		<value>
+			<forcedEndogenes>
+				<li>Body_Standard</li>
+				<li>Body_FemaleOnly</li>
+				<li>DarkVision</li>
+			</forcedEndogenes>
+		</value>
+	</Operation>
+
+	<!-- b&s bodyDefOverride makes kids invisible so biotech uses Body_Standard instead -->
+	<Operation Class="PatchOperationRemove">
+		<xpath>Defs/HediffDef[starts-with(defName, "MGC_") and substring(defName, string-length(defName) - 4) = "_Race"]/comps/li[@Class="BigAndSmall.CompProperties_Race"]/*[self::bodyDefOverride or self::bodyDefOverride_Female]</xpath>
+	</Operation>
+</Patch>

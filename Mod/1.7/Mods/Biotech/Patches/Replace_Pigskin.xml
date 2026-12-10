@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/XenotypeDef[defName="Pigskin"]</xpath>
+		<value>
+			<li Class="BigAndSmall.XenotypeExtension">
+				<setRace>MGC_Goblin</setRace>
+				<forceRace>true</forceRace>
+			</li>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/XenotypeDef[defName="Pigskin"]/label</xpath>
+		<value><label>goblin</label></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/XenotypeDef[defName="Pigskin"]/description</xpath>
+		<value><description>Goblins are little green girls with long pointy ears and a nasty grin. They're hardy and can eat basically anything without getting sick, but their stubby claws are bad at fine work. They can't see far either, so they stick to close range weapons. They also really like explosives.\n\nThey were originally made to grow spare organs for people. It worked, but they turned out way smarter than anyone planned for.</description></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/FactionDef[defName="OutlanderRoughPig"]/label</xpath>
+		<value><label>rough goblin union</label></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/FactionDef[defName="OutlanderRoughPig"]/description</xpath>
+		<value><description>A loose union of goblin towns. They'll be friends with you, even if you're one of the tall folk, but they're also happy to throw a bomb at you or eat you if it suits them. Be nice and they'll help you out. Cross them and you'll hear a lot of cackling.\n\nThe big ones in charge are hobgoblins. Even the goblins are scared of them.</description></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/FactionDef[defName="OutlanderRoughPig"]/pawnSingular</xpath>
+		<value><pawnSingular>goblin</pawnSingular></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/FactionDef[defName="OutlanderRoughPig"]/pawnsPlural</xpath>
+		<value><pawnsPlural>goblins</pawnsPlural></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/XenotypeDef[defName="Pigskin"]/descriptionShort</xpath>
+		<value><descriptionShort>Little green girls with pointy ears. Hardy and eat anything, but bad at fine work and can't see far, so they like close range fights. Love explosives.</descriptionShort></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/XenotypeDef[defName="Pigskin"]/genes</xpath>
+		<value>
+			<genes>
+				<li>MGC_Hands_Goblin</li>
+				<li>Pain_Reduced</li>
+				<li>Immunity_Strong</li>
+				<li>StrongStomach</li>
+				<li>RobustDigestion</li>
+				<li>Nearsighted</li>
+				<li>AptitudePoor_Cooking</li>
+				<li>MGC_RaceGene_Goblin</li>
+			</genes>
+		</value>
+	</Operation>
+</Patch>

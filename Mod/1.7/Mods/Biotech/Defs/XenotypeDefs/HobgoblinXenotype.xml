@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<XenotypeDef>
+		<defName>MGC_Hobgoblin</defName>
+		<label>hobgoblin</label>
+		<description>Hobgoblins are what happens when a goblin doesn't stay little. They're full-sized, grey-green and built like a wall, and they run goblin society. Most goblin bosses are hobgoblins, and regular goblins are honestly a bit scared of them.\n\nThey're tough, shrug off pain and sickness, and they're good fighters with both guns and blades. They're also disciplined, which for a goblin is basically unheard of: they don't lose their temper. The downside is they're slow, and they have no taste for art or cooking.\n\nNow and then a goblin and an oni have a kid together, and it comes out a hobgoblin.</description>
+		<descriptionShort>Big disciplined goblins who run goblin society. Tough, good fighters and never lose their temper, but slow and bad at art and cooking.</descriptionShort>
+		<iconPath>UI/Icons/Xenotypes/Pigskin</iconPath>
+		<inheritable>true</inheritable>
+		<factionlessGenerationWeight>1</factionlessGenerationWeight>
+		<genes>
+			<li>Robust</li>
+			<li>Pain_Reduced</li>
+			<li>Immunity_Strong</li>
+			<li>StrongStomach</li>
+			<li>AptitudeStrong_Melee</li>
+			<li>AptitudeStrong_Shooting</li>
+			<li>Aggression_DeadCalm</li>
+			<li>MoveSpeed_Slow</li>
+			<li>AptitudePoor_Artistic</li>
+			<li>AptitudePoor_Cooking</li>
+			<li>MGC_RaceGene_Hobgoblin</li>
+		</genes>
+		<modExtensions>
+			<li Class="BigAndSmall.XenotypeExtension">
+				<setRace>MGC_Hobgoblin</setRace>
+				<forceRace>true</forceRace>
+			</li>
+			<li Class="MGConversion.HybridExtension">
+				<parents>
+					<li>Pigskin</li>
+					<li>Hussar</li>
+				</parents>
+				<chance>0.5</chance>
+			</li>
+		</modExtensions>
+	</XenotypeDef>
+
+	<GeneDef>
+		<defName>MGC_RaceGene_Hobgoblin</defName>
+		<label>hobgoblin heritage</label>
+		<description>Makes her look like a hobgoblin. Kids with mixed parents end up looking like whichever parent they got this from.</description>
+		<iconPath>UI/Icons/Xenotypes/Pigskin</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<canGenerateInGeneSet>false</canGenerateInGeneSet>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_RaceGene</li>
+		</exclusionTags>
+		<modExtensions>
+			<li Class="BigAndSmall.PawnExtension">
+				<thingDefSwap>MGC_Hobgoblin</thingDefSwap>
+			</li>
+		</modExtensions>
+	</GeneDef>
+
+	<PawnKindDef ParentName="CouncilmanBase">
+		<defName>MGC_HobgoblinWarlord</defName>
+		<label>hobgoblin warlord</label>
+		<combatPower>90</combatPower>
+		<useFactionXenotypes>false</useFactionXenotypes>
+		<xenotypeSet Inherit="False">
+			<xenotypeChances>
+				<MGC_Hobgoblin>999</MGC_Hobgoblin>
+			</xenotypeChances>
+		</xenotypeSet>
+	</PawnKindDef>
+</Defs>

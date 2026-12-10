@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<QuestScriptDef>
+		<defName>MGC_CovenVisit</defName>
+		<rootSelectionWeight>0.15</rootSelectionWeight>
+		<rootMinPoints>0</rootMinPoints>
+		<rootEarliestDay>20</rootEarliestDay>
+		<autoAccept>true</autoAccept>
+		<questNameRules>
+			<rulesStrings>
+				<li>questName->A Witch Comes Calling</li>
+				<li>questName->[witch_nameDef] Is Looking for the Spark</li>
+				<li>questName->The Coven Visits</li>
+			</rulesStrings>
+		</questNameRules>
+		<questDescriptionRules>
+			<rulesStrings>
+				<li>questDescription->A witch from [coven_name] named [witch_nameDef] is coming to [map_definite]. [witch_pronoun] says someone in your colony has the spark, and [witch_pronoun]'s offering to wake it up.\n\nIf you want someone initiated, send that colonist to hear [witch_objective] out by selecting them and right-clicking on [witch_objective]. Whoever goes is the one who gets the offer, and they can still say no. If they say yes, they'll have a few nights of strange dreams and wake up a witch. There's no undoing it.\n\nIf nobody talks to [witch_objective], [witch_pronoun] will leave after [visitTicks_duration].</li>
+			</rulesStrings>
+		</questDescriptionRules>
+		<root Class="QuestNode_Sequence">
+			<nodes>
+				<li Class="QuestNode_GetMap" />
+
+				<li Class="MGConversion.QuestNode_GetFactionOfDef">
+					<factionDefs>
+						<li>MGC_Coven</li>
+					</factionDefs>
+					<mustNotBeHostile>true</mustNotBeHostile>
+					<required>true</required>
+					<storeAs>coven</storeAs>
+				</li>
+
+				<li Class="QuestNode_Set">
+					<name>visitTicks</name>
+					<value>90000</value>
+				</li>
+
+				<li Class="QuestNode_GeneratePawn">
+					<storeAs>witch</storeAs>
+					<kindDef>MGC_CovenWitch</kindDef>
+					<faction>$coven</faction>
+					<allowPregnant>false</allowPregnant>
+				</li>
+				<li Class="QuestNode_PawnsArrive">
+					<pawns>$witch</pawns>
+					<joinPlayer>false</joinPlayer>
+					<customLetterLabel>Witch coming</customLetterLabel>
+					<customLetterText>A witch named [witch_nameDef] is coming to [map_definite]. [witch_pronoun] says someone here has the spark.\n\nSend whoever you want initiated to talk to [witch_objective].</customLetterText>
+				</li>
+				<li Class="QuestNode_VisitColony">
+					<pawns>$witch</pawns>
+					<faction>$coven</faction>
+					<durationTicks>$visitTicks</durationTicks>
+				</li>
+				<li Class="QuestNode_LeaveOnCleanup">
+					<pawns>$witch</pawns>
+					<sendStandardLetter>false</sendStandardLetter>
+				</li>
+
+				<li Class="MGConversion.QuestNode_HearOut">
+					<pawn>$witch</pawn>
+					<outSignal>Heard</outSignal>
+					<text>[witch_nameDef] takes your hand and looks at you for a long moment.\n\n"Yeah. You've got it. The spark. I can wake it up if you want. A few nights of strange dreams and you'll never be quite the same again. Nobody can make you, though. Your call."</text>
+					<options>
+						<li>
+							<label>Wake it up.</label>
+							<outSignal>Initiated</outSignal>
+							<hearerHediff>MGC_WitchInitiation</hearerHediff>
+							<notForRace>MGC_Witch</notForRace>
+						</li>
+						<li>
+							<label>Thanks, but no.</label>
+							<outSignal>Declined</outSignal>
+						</li>
+					</options>
+				</li>
+
+				<li Class="QuestNode_Letter">
+					<inSignal>Initiated</inSignal>
+					<label>Initiation started</label>
+					<text>[witch_nameDef] lights a candle, says something in a language nobody else here knows, and blows it out.\n\nThe strange dreams start that same night. In a few days there'll be a new witch.</text>
+				</li>
+				<li Class="QuestNode_ChangeFactionGoodwill">
+					<inSignal>Initiated</inSignal>
+					<faction>$coven</faction>
+					<change>10</change>
+					<reason>QuestGoodwillReward</reason>
+				</li>
+				<li Class="QuestNode_ChangeFactionGoodwill">
+					<inSignal>Declined</inSignal>
+					<faction>$coven</faction>
+					<change>3</change>
+					<reason>QuestGoodwillReward</reason>
+				</li>
+
+				<li Class="QuestNode_Leave">
+					<inSignal>Heard</inSignal>
+					<pawns>$witch</pawns>
+					<sendStandardLetter>false</sendStandardLetter>
+				</li>
+				<li Class="QuestNode_End">
+					<inSignal>Heard</inSignal>
+					<outcome>Success</outcome>
+				</li>
+				<li Class="QuestNode_End">
+					<inSignal>witch.LeftMap</inSignal>
+					<outcome>Unknown</outcome>
+				</li>
+			</nodes>
+		</root>
+	</QuestScriptDef>
+</Defs>

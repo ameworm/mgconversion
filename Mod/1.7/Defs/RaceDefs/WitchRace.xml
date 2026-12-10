@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<HediffDef ParentName="BS_DefaultRaceTracker">
+		<defName>MGC_Witch_Race</defName>
+		<label>witch</label>
+		<description>Woman with the spark. Looks like anyone else until she does something she shouldn't be able to.</description>
+		<defaultLabelColor>(0.62, 0.45, 0.78)</defaultLabelColor>
+		<comps>
+			<li Class="BigAndSmall.CompProperties_Race">
+				<canSwapAwayFrom>true</canSwapAwayFrom>
+				<bodyDefOverride>Male</bodyDefOverride>
+				<bodyDefOverride_Female>Female</bodyDefOverride_Female>
+				<hairColorOverride>
+					<li>(25, 22, 28)</li>
+					<li>(70, 35, 90)</li>
+					<li>(200, 200, 210)</li>
+					<li>(150, 55, 35)</li>
+					<li>(150, 55, 35)</li> <!-- dummy, b&s never picks the last one -->
+				</hairColorOverride>
+			</li>
+			<li Class="MGConversion.HediffCompProperties_WitchPsylink" />
+		</comps>
+	</HediffDef>
+
+	<ThingDef ParentName="Human" BS_Alt="ThingDef_AlienRace">
+		<defName>MGC_Witch</defName>
+		<label>witch</label>
+		<description>Woman with the spark. Looks like anyone else until she does something she shouldn't be able to.</description>
+		<modExtensions>
+			<li Class="BigAndSmall.RaceExtension">
+				<raceHediff>MGC_Witch_Race</raceHediff>
+				<femaleGenderChance>1</femaleGenderChance>
+			</li>
+		</modExtensions>
+	</ThingDef>
+</Defs>

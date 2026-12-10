@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<!-- needs vef for the actual water part -->
+	<GeneDef>
+		<defName>MGC_Swimmer</defName>
+		<label>swimmer</label>
+		<description>Carriers are born for the water. Shallow water and marsh don't slow them down at all, and getting soaked doesn't bother them one bit.</description>
+		<iconPath>UI/Icons/Genes/Gene_NakedSpeed</iconPath>
+		<displayCategory>Movement</displayCategory>
+		<biostatCpx>1</biostatCpx>
+		<biostatMet>-1</biostatMet>
+		<modExtensions>
+			<li Class="BigAndSmall.PawnExtension">
+				<applyBodyHediff>
+					<li>
+						<hediff>BS_Amphibious</hediff>
+					</li>
+				</applyBodyHediff>
+			</li>
+		</modExtensions>
+	</GeneDef>
+</Defs>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<XenotypeDef>
+		<defName>MGC_Witch</defName>
+		<label>witch</label>
+		<description>Nobody is born a witch. Some women just have the spark, and if the coven finds them they can wake it up. A few nights of strange dreams later she's a witch. After that the psychic stuff comes really easy to her, she picks things up fast and she's sharp as a tack.\n\nWitches don't really see a difference between a gun and a wand. Aiming is just focusing, and pulling the trigger is just letting it go. Ask one and she'll tell you every shot is a little spell, and honestly it's hard to argue with how rarely she misses.\n\nUp close it's a different story. She's frail and she's hopeless in a fistfight, so she'd really rather you kept people at a distance.\n\nIt doesn't pass down to kids. It's not that kind of thing.</description>
+		<descriptionShort>Women with the spark, woken up by the coven. Extremely psychic, fast learners and good with their heads. They treat shooting like casting and are great at it, but they're frail and useless in melee.</descriptionShort>
+		<iconPath>UI/Icons/Xenotypes/Highmate</iconPath>
+		<inheritable>false</inheritable>
+		<factionlessGenerationWeight>0</factionlessGenerationWeight>
+		<genes>
+			<li>PsychicAbility_Extreme</li>
+			<li>Learning_Fast</li>
+			<li>AptitudeStrong_Intellectual</li>
+			<li>Delicate</li>
+			<li>AptitudeStrong_Shooting</li>
+			<li>AptitudePoor_Melee</li>
+			<li>MGC_Witchcraft</li>
+		</genes>
+		<modExtensions>
+			<li Class="BigAndSmall.XenotypeExtension">
+				<setRace>MGC_Witch</setRace>
+				<forceRace>true</forceRace>
+			</li>
+		</modExtensions>
+	</XenotypeDef>
+</Defs>

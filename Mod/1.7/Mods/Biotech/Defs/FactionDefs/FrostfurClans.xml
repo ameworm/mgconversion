@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<FactionDef ParentName="TribeBase">
+		<defName>MGC_FrostfurClans</defName>
+		<label>frostfur clans</label>
+		<description>Arctic foxes and snow hares living together way up north where it's too cold for anyone else. The foxes hunt and herd, the hares farm and sew, and between them they make the best fur clothes on the planet.\n\nNobody gets how foxes and hares ended up as family, the hares least of all. They're friendly enough and love to trade, but they don't come south much.</description>
+		<pawnSingular>frostfur</pawnSingular>
+		<pawnsPlural>frostfurs</pawnsPlural>
+		<leaderTitle>elder</leaderTitle>
+		<factionNameMaker>MGC_NamerFactionFrostfur</factionNameMaker>
+		<colorSpectrum>
+			<li>(0.80, 0.88, 0.95)</li>
+			<li>(0.55, 0.65, 0.78)</li>
+		</colorSpectrum>
+		<maxConfigurableAtWorldCreation>9999</maxConfigurableAtWorldCreation>
+		<configurationListOrderPriority>803</configurationListOrderPriority>
+		<xenotypeSet Inherit="False">
+			<xenotypeChances>
+				<MGC_ArcticFox>0.5</MGC_ArcticFox>
+				<MGC_SnowHare>0.5</MGC_SnowHare>
+			</xenotypeChances>
+		</xenotypeSet>
+		<minSettlementTemperatureChanceCurve>
+			<points>
+				<li>(-30, 1)</li>
+				<li>(-10, 1)</li>
+				<li>(0, 0.4)</li>
+				<li>(10, 0.08)</li>
+				<li>(20, 0.03)</li>
+			</points>
+		</minSettlementTemperatureChanceCurve>
+		<dialogFactionGreetingHostile>MGC_FrostfurFactionGreetingHostile</dialogFactionGreetingHostile>
+		<dialogFactionGreetingHostileAppreciative>MGC_FrostfurFactionGreetingHostileAppreciative</dialogFactionGreetingHostileAppreciative>
+		<dialogFactionGreetingWary>MGC_FrostfurFactionGreetingWary</dialogFactionGreetingWary>
+		<dialogFactionGreetingWarm>MGC_FrostfurFactionGreetingWarm</dialogFactionGreetingWarm>
+		<dialogMilitaryAidSent>MGC_FrostfurMilitaryAidSent</dialogMilitaryAidSent>
+		<caravanTraderKinds Inherit="False">
+			<li>MGC_Caravan_FurTrader</li>
+			<li>MGC_Caravan_FurTrader</li>
+			<li>Caravan_Neolithic_BulkGoods</li>
+			<li>Caravan_Neolithic_ShamanMerchant</li>
+		</caravanTraderKinds>
+	</FactionDef>
+
+	<RulePackDef>
+		<defName>MGC_NamerFactionFrostfur</defName>
+		<include>
+			<li>TribalWordUtility</li>
+		</include>
+		<rulePack>
+			<rulesStrings>
+				<li>r_name->The [frost] [clan]</li>
+				<li>r_name->[frost] [clan]</li>
+				<li>r_name->The [clan] of [WordTribal]</li>
+				<li>r_name->[WordTribal] [clan]</li>
+				<li>frost->Frostfur</li>
+				<li>frost->Whitepaw</li>
+				<li>frost->Snowdrift</li>
+				<li>frost->Longwinter</li>
+				<li>frost->Hoarfrost</li>
+				<li>frost->Rime</li>
+				<li>frost->Northwind</li>
+				<li>frost->Deepdrift</li>
+				<li>frost->Paletail</li>
+				<li>frost->Coldbrook</li>
+				<li>frost->Silverpelt</li>
+				<li>frost->Starfall</li>
+				<li>clan->Clan</li>
+				<li>clan->Clans</li>
+				<li>clan->Lodge</li>
+				<li>clan->Kin</li>
+				<li>clan->Burrows</li>
+				<li>clan->Dens</li>
+				<li>clan->Fur Clans</li>
+			</rulesStrings>
+		</rulePack>
+	</RulePackDef>
+
+	<TraderKindDef>
+		<defName>MGC_Caravan_FurTrader</defName>
+		<label>fur trader</label>
+		<stockGenerators>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>Silver</thingDef>
+				<countRange>600~1000</countRange>
+			</li>
+			<li Class="StockGenerator_Category">
+				<categoryDef>Leathers</categoryDef>
+				<thingDefCountRange>3~4</thingDefCountRange>
+				<totalPriceRange>300~800</totalPriceRange>
+				<excludedThingDefs>
+					<li MayRequire="Ludeon.RimWorld.Anomaly">Leather_Dread</li>
+				</excludedThingDefs>
+			</li>
+			<li Class="StockGenerator_Category">
+				<categoryDef>Wools</categoryDef>
+				<thingDefCountRange>1~2</thingDefCountRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>Apparel_Parka</thingDef>
+				<countRange>2~4</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>Apparel_Tuque</thingDef>
+				<countRange>2~4</countRange>
+			</li>
+			<li Class="StockGenerator_MarketValue">
+				<tradeTag>BasicClothing</tradeTag>
+				<countRange>3~5</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>Pemmican</thingDef>
+				<countRange>150~300</countRange>
+			</li>
+			<li Class="StockGenerator_Category">
+				<categoryDef>MeatRaw</categoryDef>
+				<thingDefCountRange>1~2</thingDefCountRange>
+				<totalPriceRange>100~300</totalPriceRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>MedicineHerbal</thingDef>
+				<countRange>5~15</countRange>
+			</li>
+			<li Class="StockGenerator_BuyExpensiveSimple" />
+			<li Class="StockGenerator_BuyTradeTag"><tag>Art</tag></li>
+		</stockGenerators>
+	</TraderKindDef>
+</Defs>
