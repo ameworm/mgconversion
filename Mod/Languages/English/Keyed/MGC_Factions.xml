@@ -68,4 +68,9 @@
 	<MGC_FeralCatFactionGreetingWary>{0} yawns, stretches, and eventually says hi.</MGC_FeralCatFactionGreetingWary>
 	<MGC_FeralCatFactionGreetingWarm>{0} purrs at {NEGOTIATOR_labelShort} and asks why you're still wearing all that.</MGC_FeralCatFactionGreetingWarm>
 	<MGC_FeralCatMilitaryAidSent>{0} sends some catgirls over. They might even fight.</MGC_FeralCatMilitaryAidSent>
+	<MGC_CollarFactionGreetingHostile>{0} looks at you like a target and closes the channel.</MGC_CollarFactionGreetingHostile>
+	<MGC_CollarFactionGreetingHostileAppreciative>{0} sits up straight and doesn't blink. Until you make a gesture of goodwill, {0_pronoun} will not do business with you. You can improve relations through a number of activities, like bringing gifts to one of {0_possessive} settlements or releasing {0_possessive} faction's prisoners unharmed.\n\n{0_pronoun} salutes, very sarcastically, and hangs up.</MGC_CollarFactionGreetingHostileAppreciative>
+	<MGC_CollarFactionGreetingWary>{0} gives {NEGOTIATOR_labelShort} a stiff nod. {0_possessive} ears stay flat the whole time.</MGC_CollarFactionGreetingWary>
+	<MGC_CollarFactionGreetingWarm>{0} salutes {NEGOTIATOR_labelShort}. {0_possessive} tail is wagging, which {0_pronoun} would like everyone to ignore.</MGC_CollarFactionGreetingWarm>
+	<MGC_CollarMilitaryAidSent>{0} sends a squad of Iron Collar troopers. They march in, in step.</MGC_CollarMilitaryAidSent>
 </LanguageData>

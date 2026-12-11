@@ -18,4 +18,15 @@
 	<MGC_BrainFailed>{0} botched the transplant. {1}'s brain is ruined.</MGC_BrainFailed>
 	<MGC_BrainDone>{0} wakes up in a new body.</MGC_BrainDone>
 	<MGC_LarvaGrewText>{0} has grown up! The larva is gone and in its place is {1}, a brand new {2} girl.</MGC_LarvaGrewText>
+	<MGC_SquadBreaking>The {0} {1} is down, and her squad is breaking!</MGC_SquadBreaking>
+	<MGC_SquadShaken>The {0} {1} is down. Her squad is shaken.</MGC_SquadShaken>
+	<MGC_WarTaxPay>Pay {0} silver</MGC_WarTaxPay>
+	<MGC_WarTaxNotEnough>Not enough silver in storage</MGC_WarTaxNotEnough>
+	<MGC_WarTaxRefuse>Refuse</MGC_WarTaxRefuse>
+	<MGC_WarTaxWarning>You've turned them down {0} times in a row. If it gets to {1}, they'll stop asking.</MGC_WarTaxWarning>
+	<MGC_WarTaxPaid>Paid {0} silver to {1}.</MGC_WarTaxPaid>
+	<MGC_WarTaxRefused>{0} didn't take that well. {1} more and it's war.</MGC_WarTaxRefused>
+	<MGC_WarTaxIgnored>You ignored the demand from {0}. They're counting that as a no. {1} more and it's war.</MGC_WarTaxIgnored>
+	<MGC_WarTaxWarLabel>War declared</MGC_WarTaxWarLabel>
+	<MGC_WarTaxWarText>{0} is done asking. They've declared war on your colony.</MGC_WarTaxWarText>
 </LanguageData>

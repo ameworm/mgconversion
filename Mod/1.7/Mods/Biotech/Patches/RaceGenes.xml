@@ -86,4 +86,11 @@
 		</value>
 	</Operation>
 
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/XenotypeDef[defName="MGC_Doggirl"]/genes</xpath>
+		<value>
+			<li>MGC_RaceGene_Doggirl</li>
+		</value>
+	</Operation>
+
 </Patch>

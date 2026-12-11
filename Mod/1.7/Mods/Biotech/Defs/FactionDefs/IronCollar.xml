@@ -1,0 +1,452 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<FactionDef ParentName="OutlanderRoughBase">
+		<defName>MGC_IronCollar</defName>
+		<label>dog girl army</label>
+		<description>A dog girl army that answers to nobody but its own commanders. They drill every morning, keep their guns clean and their ranks tidy, and do whatever the brass decides is good for the Collar. Sometimes that's trade. Sometimes it's taking your stuff.
+
+They buy and sell slaves like anything else, and they don't see what the fuss is about.</description>
+		<pawnSingular>dog girl</pawnSingular>
+		<pawnsPlural>dog girls</pawnsPlural>
+		<leaderTitle>commander</leaderTitle>
+		<naturalEnemy>false</naturalEnemy>
+		<factionNameMaker>MGC_NamerFactionCollar</factionNameMaker>
+		<colorSpectrum Inherit="False">
+			<li>(0.35, 0.37, 0.40)</li>
+			<li>(0.55, 0.15, 0.12)</li>
+		</colorSpectrum>
+		<configurationListOrderPriority>810</configurationListOrderPriority>
+		<xenotypeSet Inherit="False">
+			<xenotypeChances>
+				<MGC_Doggirl>999</MGC_Doggirl>
+			</xenotypeChances>
+		</xenotypeSet>
+		<fixedLeaderKinds>
+			<li>MGC_CollarCommander</li>
+		</fixedLeaderKinds>
+		<dialogFactionGreetingHostile>MGC_CollarFactionGreetingHostile</dialogFactionGreetingHostile>
+		<dialogFactionGreetingHostileAppreciative>MGC_CollarFactionGreetingHostileAppreciative</dialogFactionGreetingHostileAppreciative>
+		<dialogFactionGreetingWary>MGC_CollarFactionGreetingWary</dialogFactionGreetingWary>
+		<dialogFactionGreetingWarm>MGC_CollarFactionGreetingWarm</dialogFactionGreetingWarm>
+		<dialogMilitaryAidSent>MGC_CollarMilitaryAidSent</dialogMilitaryAidSent>
+		<caravanTraderKinds Inherit="False">
+			<li>Caravan_Outlander_CombatSupplier</li>
+			<li>Caravan_Outlander_CombatSupplier</li>
+			<li>Caravan_Outlander_PirateMerchant</li>
+			<li>Caravan_Outlander_BulkGoods</li>
+		</caravanTraderKinds>
+		<pawnGroupMakers Inherit="False">
+			<li>
+				<kindDef>Combat</kindDef>
+				<options>
+					<MGC_CollarPup>5</MGC_CollarPup>
+					<MGC_CollarTrooper>20</MGC_CollarTrooper>
+					<MGC_CollarBreacher>4</MGC_CollarBreacher>
+					<MGC_CollarMarksman>6</MGC_CollarMarksman>
+					<MGC_CollarHeavy>4</MGC_CollarHeavy>
+					<MGC_CollarSergeant>7</MGC_CollarSergeant>
+				</options>
+			</li>
+			<li>
+				<kindDef>Peaceful</kindDef>
+				<options>
+					<MGC_CollarPup>15</MGC_CollarPup>
+					<MGC_CollarTrooper>10</MGC_CollarTrooper>
+					<MGC_CollarSergeant>3</MGC_CollarSergeant>
+				</options>
+			</li>
+			<li>
+				<kindDef>Trader</kindDef>
+				<traders>
+					<Town_Trader>1</Town_Trader>
+				</traders>
+				<carriers>
+					<Muffalo>6</Muffalo>
+					<Dromedary>4</Dromedary>
+				</carriers>
+				<guards>
+					<MGC_CollarTrooper>10</MGC_CollarTrooper>
+					<MGC_CollarBreacher>4</MGC_CollarBreacher>
+					<MGC_CollarMarksman>3</MGC_CollarMarksman>
+					<MGC_CollarSergeant>2</MGC_CollarSergeant>
+				</guards>
+			</li>
+			<li>
+				<kindDef>Settlement</kindDef>
+				<options>
+					<MGC_CollarPup>10</MGC_CollarPup>
+					<MGC_CollarTrooper>15</MGC_CollarTrooper>
+					<MGC_CollarBreacher>3</MGC_CollarBreacher>
+					<MGC_CollarMarksman>5</MGC_CollarMarksman>
+					<MGC_CollarHeavy>3</MGC_CollarHeavy>
+					<MGC_CollarSergeant>5</MGC_CollarSergeant>
+				</options>
+			</li>
+		</pawnGroupMakers>
+	</FactionDef>
+
+	<ThingDef ParentName="ApparelMakeableBase">
+		<defName>MGC_CollarOfficerUniform</defName>
+		<label>officer uniform</label>
+		<description>A pressed uniform with a belt and pocket flaps, the kind Iron Collar officers wear. Not much use as armor, but everyone stands up a bit straighter when they see it.</description>
+		<recipeMaker>
+			<researchPrerequisite>ComplexClothing</researchPrerequisite>
+			<displayPriority>209</displayPriority>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Things/Pawn/Humanlike/Apparel/DogOfficerApparel/DogOfficerApparel_Female_south</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<costStuffCount>60</costStuffCount>
+		<stuffCategories>
+			<li>Fabric</li>
+			<li>Leathery</li>
+		</stuffCategories>
+		<thingCategories>
+			<li>ApparelMisc</li>
+		</thingCategories>
+		<statBases>
+			<MaxHitPoints>120</MaxHitPoints>
+			<WorkToMake>4000</WorkToMake>
+			<Mass>0.6</Mass>
+			<StuffEffectMultiplierArmor>0.3</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>0.30</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0.10</StuffEffectMultiplierInsulation_Heat>
+			<EquipDelay>2</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<SocialImpact>0.05</SocialImpact>
+		</equippedStatOffsets>
+		<apparel>
+			<bodyPartGroups>
+				<li>Torso</li>
+				<li>Shoulders</li>
+				<li>Legs</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Things/Pawn/Humanlike/Apparel/DogOfficerApparel/DogOfficerApparel</wornGraphicPath>
+			<layers>
+				<li>Middle</li>
+			</layers>
+			<tags>
+				<li>MGC_CollarOfficer</li>
+			</tags>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+		</apparel>
+		<colorGenerator Class="ColorGenerator_StandardApparel" />
+		<tradeTags>
+			<li>Clothing</li>
+		</tradeTags>
+	</ThingDef>
+
+	<ThingDef ParentName="ApparelMakeableBase">
+		<defName>MGC_CollarInfantryUniform</defName>
+		<label>infantry uniform</label>
+		<description>A plain, tough field uniform with a belt pouch, standard issue for Iron Collar troops. Sturdier than normal clothes and easy to move in.</description>
+		<recipeMaker>
+			<researchPrerequisite>ComplexClothing</researchPrerequisite>
+			<displayPriority>210</displayPriority>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Things/Pawn/Humanlike/Apparel/DogInfantryApparel/DogInfantryApparel_Female_south</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<costStuffCount>60</costStuffCount>
+		<stuffCategories>
+			<li>Fabric</li>
+			<li>Leathery</li>
+		</stuffCategories>
+		<thingCategories>
+			<li>ApparelMisc</li>
+		</thingCategories>
+		<statBases>
+			<MaxHitPoints>120</MaxHitPoints>
+			<WorkToMake>3200</WorkToMake>
+			<Mass>0.6</Mass>
+			<StuffEffectMultiplierArmor>0.5</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>0.30</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0.10</StuffEffectMultiplierInsulation_Heat>
+			<EquipDelay>2</EquipDelay>
+		</statBases>
+		<apparel>
+			<bodyPartGroups>
+				<li>Torso</li>
+				<li>Shoulders</li>
+				<li>Legs</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Things/Pawn/Humanlike/Apparel/DogInfantryApparel/DogInfantryApparel</wornGraphicPath>
+			<layers>
+				<li>Middle</li>
+			</layers>
+			<tags>
+				<li>MGC_CollarInfantry</li>
+			</tags>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+		</apparel>
+		<colorGenerator Class="ColorGenerator_StandardApparel" />
+		<tradeTags>
+			<li>Clothing</li>
+		</tradeTags>
+	</ThingDef>
+
+	<PawnKindDef ParentName="GuardBase">
+		<defName>MGC_CollarPup</defName>
+		<label>pup</label>
+		<labelPlural>pups</labelPlural>
+		<combatPower>40</combatPower>
+		<defaultFactionDef>MGC_IronCollar</defaultFactionDef>
+		<specificApparelRequirements>
+			<li>
+				<requiredTag>MGC_CollarInfantry</requiredTag>
+				<color>(68, 74, 44)</color>
+			</li>
+		</specificApparelRequirements>
+		<weaponTags Inherit="False">
+			<li>Autopistol</li>
+		</weaponTags>
+		<weaponMoney>200~500</weaponMoney>
+		<apparelTags Inherit="False">
+			<li>MGC_CollarInfantry</li>
+		</apparelTags>
+		<apparelRequired Inherit="False">
+		</apparelRequired>
+		<apparelAllowHeadgearChance>0</apparelAllowHeadgearChance>
+	</PawnKindDef>
+	<PawnKindDef ParentName="MercenaryGunnerBase">
+		<defName>MGC_CollarTrooper</defName>
+		<label>trooper</label>
+		<labelPlural>troopers</labelPlural>
+		<combatPower>60</combatPower>
+		<defaultFactionDef>MGC_IronCollar</defaultFactionDef>
+		<specificApparelRequirements>
+			<li>
+				<requiredTag>MGC_CollarInfantry</requiredTag>
+				<color>(68, 74, 44)</color>
+			</li>
+		</specificApparelRequirements>
+		<weaponTags Inherit="False">
+			<li>AssaultRifle</li>
+		</weaponTags>
+		<weaponMoney>500~900</weaponMoney>
+		<apparelTags Inherit="False">
+			<li>MGC_CollarInfantry</li>
+		</apparelTags>
+		<apparelRequired Inherit="False">
+			<li>Apparel_SimpleHelmet</li>
+		</apparelRequired>
+		<apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+	</PawnKindDef>
+	<PawnKindDef ParentName="MercenarySlasherBase">
+		<defName>MGC_CollarBreacher</defName>
+		<label>breacher</label>
+		<labelPlural>breachers</labelPlural>
+		<combatPower>95</combatPower>
+		<defaultFactionDef>MGC_IronCollar</defaultFactionDef>
+		<specificApparelRequirements>
+			<li>
+				<requiredTag>MGC_CollarInfantry</requiredTag>
+				<color>(68, 74, 44)</color>
+			</li>
+		</specificApparelRequirements>
+		<apparelTags Inherit="False">
+			<li>MGC_CollarInfantry</li>
+		</apparelTags>
+		<apparelRequired Inherit="False">
+			<li>Apparel_SimpleHelmet</li>
+		</apparelRequired>
+		<apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+	</PawnKindDef>
+	<PawnKindDef ParentName="MercenarySniperBase">
+		<defName>MGC_CollarMarksman</defName>
+		<label>marksman</label>
+		<labelPlural>marksmen</labelPlural>
+		<combatPower>75</combatPower>
+		<defaultFactionDef>MGC_IronCollar</defaultFactionDef>
+		<specificApparelRequirements>
+			<li>
+				<requiredTag>MGC_CollarInfantry</requiredTag>
+				<color>(68, 74, 44)</color>
+			</li>
+		</specificApparelRequirements>
+		<apparelTags Inherit="False">
+			<li>MGC_CollarInfantry</li>
+		</apparelTags>
+		<apparelRequired Inherit="False">
+		</apparelRequired>
+		<apparelAllowHeadgearChance>0</apparelAllowHeadgearChance>
+	</PawnKindDef>
+	<PawnKindDef ParentName="MercenaryHeavyBase">
+		<defName>MGC_CollarHeavy</defName>
+		<label>heavy trooper</label>
+		<labelPlural>heavy troopers</labelPlural>
+		<combatPower>100</combatPower>
+		<defaultFactionDef>MGC_IronCollar</defaultFactionDef>
+		<specificApparelRequirements>
+			<li>
+				<requiredTag>MGC_CollarInfantry</requiredTag>
+				<color>(68, 74, 44)</color>
+			</li>
+		</specificApparelRequirements>
+		<apparelTags Inherit="False">
+			<li>MGC_CollarInfantry</li>
+		</apparelTags>
+		<apparelRequired Inherit="False">
+			<li>Apparel_AdvancedHelmet</li>
+		</apparelRequired>
+		<apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+	</PawnKindDef>
+	<PawnKindDef ParentName="MercenaryEliteBase">
+		<defName>MGC_CollarSergeant</defName>
+		<label>sergeant</label>
+		<labelPlural>sergeants</labelPlural>
+		<combatPower>100</combatPower>
+		<defaultFactionDef>MGC_IronCollar</defaultFactionDef>
+		<specificApparelRequirements>
+			<li>
+				<requiredTag>MGC_CollarOfficer</requiredTag>
+				<color>(72, 72, 77)</color>
+			</li>
+		</specificApparelRequirements>
+		<weaponTags Inherit="False">
+			<li>AssaultRifle</li>
+		</weaponTags>
+		<weaponMoney>500~900</weaponMoney>
+		<apparelTags Inherit="False">
+			<li>MGC_CollarOfficer</li>
+		</apparelTags>
+		<apparelRequired Inherit="False">
+		</apparelRequired>
+		<apparelAllowHeadgearChance>0</apparelAllowHeadgearChance>
+		<modExtensions>
+			<li Class="MGConversion.OfficerExtension">
+				<radius>12</radius>
+				<fleeChance>0.4</fleeChance>
+				<shakenHediff>MGC_Shaken</shakenHediff>
+			</li>
+		</modExtensions>
+	</PawnKindDef>
+	<PawnKindDef ParentName="MercenaryEliteBase">
+		<defName>MGC_CollarCommander</defName>
+		<label>commander</label>
+		<labelPlural>commanders</labelPlural>
+		<combatPower>130</combatPower>
+		<defaultFactionDef>MGC_IronCollar</defaultFactionDef>
+		<factionLeader>true</factionLeader>
+		<specificApparelRequirements>
+			<li>
+				<requiredTag>MGC_CollarOfficer</requiredTag>
+				<color>(72, 72, 77)</color>
+			</li>
+		</specificApparelRequirements>
+		<apparelTags Inherit="False">
+			<li>MGC_CollarOfficer</li>
+		</apparelTags>
+		<apparelRequired Inherit="False">
+		</apparelRequired>
+		<apparelAllowHeadgearChance>0</apparelAllowHeadgearChance>
+		<modExtensions>
+			<li Class="MGConversion.OfficerExtension">
+				<radius>25</radius>
+				<fleeChance>0.6</fleeChance>
+				<shakenHediff>MGC_Shaken</shakenHediff>
+			</li>
+		</modExtensions>
+	</PawnKindDef>
+
+	<HediffDef>
+		<defName>MGC_Shaken</defName>
+		<label>shaken</label>
+		<description>Her officer just went down in front of her. She's rattled and slow on the trigger until she pulls herself together.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(0.8, 0.8, 0.5)</defaultLabelColor>
+		<isBad>true</isBad>
+		<comps>
+			<li Class="HediffCompProperties_Disappears">
+				<disappearsAfterTicks>2000~3000</disappearsAfterTicks>
+				<showRemainingTime>true</showRemainingTime>
+			</li>
+		</comps>
+		<stages>
+			<li>
+				<statFactors>
+					<AimingDelayFactor>1.4</AimingDelayFactor>
+					<ShootingAccuracyPawn>0.9</ShootingAccuracyPawn>
+				</statFactors>
+			</li>
+		</stages>
+	</HediffDef>
+
+	<IncidentDef>
+		<defName>MGC_CollarPatrol</defName>
+		<label>Iron Collar patrol</label>
+		<category>Misc</category>
+		<targetTags>
+			<li>Map_PlayerHome</li>
+		</targetTags>
+		<workerClass>MGConversion.IncidentWorker_Patrol</workerClass>
+		<baseChance>0.6</baseChance>
+		<minRefireDays>8</minRefireDays>
+		<letterLabel>Patrol</letterLabel>
+		<letterText>A patrol from {FACTION_name} is passing through. They'll stick around your colony for a while and deal with anyone who causes trouble, then move on.</letterText>
+		<letterDef>PositiveEvent</letterDef>
+		<modExtensions>
+			<li Class="MGConversion.PatrolExtension">
+				<faction>MGC_IronCollar</faction>
+			</li>
+		</modExtensions>
+	</IncidentDef>
+
+	<LetterDef ParentName="CustomChoiceLetterBase">
+		<defName>MGC_WarTaxLetter</defName>
+		<letterClass>MGConversion.ChoiceLetter_WarTax</letterClass>
+		<color>(190, 110, 60)</color>
+	</LetterDef>
+
+	<IncidentDef>
+		<defName>MGC_CollarWarTax</defName>
+		<label>Iron Collar war tax</label>
+		<category>Misc</category>
+		<targetTags>
+			<li>Map_PlayerHome</li>
+		</targetTags>
+		<workerClass>MGConversion.IncidentWorker_WarTax</workerClass>
+		<baseChance>0.5</baseChance>
+		<minRefireDays>15</minRefireDays>
+		<earliestDay>10</earliestDay>
+		<letterLabel>War tax</letterLabel>
+		<letterText>{FACTION_name} has sent a demand. They want {AMOUNT} silver as a "contribution to regional security", paid within {DAYS} days.\n\nNobody asked for their protection. They're asking anyway.</letterText>
+		<letterDef>MGC_WarTaxLetter</letterDef>
+		<modExtensions>
+			<li Class="MGConversion.WarTaxExtension">
+				<faction>MGC_IronCollar</faction>
+			</li>
+		</modExtensions>
+	</IncidentDef>
+
+	<RulePackDef>
+		<defName>MGC_NamerFactionCollar</defName>
+		<include>
+			<li>OutlanderPlaceNameUtility</li>
+		</include>
+		<rulePack>
+			<rulesStrings>
+				<li>r_name(p=3)->The Iron Collar</li>
+				<li>r_name->The [ordinal] Iron Collar</li>
+				<li>r_name->Iron Collar [unit]</li>
+				<li>r_name->The Iron Collar of [PlaceOutlander]</li>
+				<li>ordinal->First</li>
+				<li>ordinal->Second</li>
+				<li>ordinal->Third</li>
+				<li>ordinal->Fifth</li>
+				<li>ordinal->Ninth</li>
+				<li>unit->Legion</li>
+				<li>unit->Regiment</li>
+				<li>unit->Battalion</li>
+				<li>unit->Garrison</li>
+			</rulesStrings>
+		</rulePack>
+	</RulePackDef>
+</Defs>

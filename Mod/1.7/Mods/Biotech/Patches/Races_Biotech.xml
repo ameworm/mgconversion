@@ -84,7 +84,7 @@
 	</Operation>
 
 	<Operation Class="PatchOperationAddModExtension">
-		<xpath>Defs/HediffDef[defName="MGC_Salamander_Race" or defName="MGC_Fennec_Race" or defName="MGC_ArcticFox_Race" or defName="MGC_SnowHare_Race" or defName="MGC_Catgirl_Race" or defName="MGC_Mouse_Race"]</xpath>
+		<xpath>Defs/HediffDef[defName="MGC_Salamander_Race" or defName="MGC_Fennec_Race" or defName="MGC_ArcticFox_Race" or defName="MGC_SnowHare_Race" or defName="MGC_Catgirl_Race" or defName="MGC_Mouse_Race" or defName="MGC_Doggirl_Race"]</xpath>
 		<value>
 			<li Class="BigAndSmall.PawnExtension">
 				<forcedEndogenes>

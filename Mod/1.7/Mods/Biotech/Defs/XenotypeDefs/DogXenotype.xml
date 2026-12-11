@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<XenotypeDef>
+		<defName>MGC_Doggirl</defName>
+		<label>dog girl</label>
+		<description>Dog girls are loyal, tough and happiest with someone giving them orders. They're great shots, great with animals and don't feel pain much, which makes them about as close to a born soldier as anyone on the rim gets.\n\nThey're not big thinkers though. They learn slowly and have no feel for art at all.</description>
+		<descriptionShort>Loyal, tough dog girls. Good shooters, good with animals and hard to hurt, but slow learners with no feel for art.</descriptionShort>
+		<iconPath>UI/Icons/Xenotypes/Yttakin</iconPath>
+		<inheritable>true</inheritable>
+		<factionlessGenerationWeight>2</factionlessGenerationWeight>
+		<genes>
+			<li>AptitudeStrong_Shooting</li>
+			<li>AptitudeStrong_Animals</li>
+			<li>Pain_Reduced</li>
+			<li>Learning_Slow</li>
+			<li>AptitudePoor_Artistic</li>
+		</genes>
+		<modExtensions>
+			<li Class="BigAndSmall.XenotypeExtension">
+				<setRace>MGC_Doggirl</setRace>
+				<forceRace>true</forceRace>
+			</li>
+		</modExtensions>
+	</XenotypeDef>
+</Defs>

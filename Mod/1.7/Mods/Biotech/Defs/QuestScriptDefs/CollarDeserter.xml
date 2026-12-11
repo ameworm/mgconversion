@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<PawnKindDef ParentName="SpaceRefugeeBase">
+		<defName>MGC_CollarDeserter</defName>
+		<label>deserter</label>
+		<chemicalAddictionChance>0</chemicalAddictionChance>
+		<initialWillRange>1~3</initialWillRange>
+		<initialResistanceRange>6~12</initialResistanceRange>
+		<useFactionXenotypes>false</useFactionXenotypes>
+		<xenotypeSet Inherit="False">
+			<xenotypeChances>
+				<MGC_Doggirl>999</MGC_Doggirl>
+			</xenotypeChances>
+		</xenotypeSet>
+		<specificApparelRequirements>
+			<li>
+				<requiredTag>MGC_CollarInfantry</requiredTag>
+				<color>(68, 74, 44)</color>
+			</li>
+		</specificApparelRequirements>
+	</PawnKindDef>
+
+	<QuestScriptDef>
+		<defName>MGC_CollarDeserter</defName>
+		<rootSelectionWeight>0.3</rootSelectionWeight>
+		<rootMinPoints>0</rootMinPoints>
+		<expireDaysRange>0.3</expireDaysRange>
+		<rootIncreasesPopulation>true</rootIncreasesPopulation>
+		<defaultCharity>true</defaultCharity>
+		<successHistoryEvent MayRequire="Ludeon.RimWorld.Ideology">CharityFulfilled_ThreatReward_Joiner</successHistoryEvent>
+		<failedOrExpiredHistoryEvent MayRequire="Ludeon.RimWorld.Ideology">CharityRefused_ThreatReward_Joiner</failedOrExpiredHistoryEvent>
+		<questNameRules>
+			<rulesStrings>
+				<li>questName->Deserter</li>
+				<li>questName->AWOL</li>
+				<li>questName->[joiner_nameDef] Slipped Her Collar</li>
+				<li>questName->Off the Leash</li>
+				<li>questName->Hiding [joiner_nameDef]</li>
+			</rulesStrings>
+		</questNameRules>
+		<questDescriptionRules>
+			<rulesStrings>
+				<li>questDescription->A dog girl named [joiner_nameDef] is calling out from nearby, still in her [collar_name] uniform. [joiner_pronoun] walked away from her unit in the middle of the night and wants to stay at [map_definite] for good.\n\n[consequence]\n\n[collar_name] would also pay to get [joiner_objective] back quietly. If you want to take that deal, have someone hear [joiner_objective] out.</li>
+				<li>consequence(collarHostile==True)->[collar_name] is already at war with you, and they don't let deserters go. If you take [joiner_objective] in, a retrieval squad will come for [joiner_objective]. They're bringing:\n\n[raid/raidPawnKinds]</li>
+				<li>consequence(collarHostile==False)->[collar_name] won't attack you over one dog girl, but they'll find out you're hiding [joiner_objective], and they won't like it.</li>
+			</rulesStrings>
+		</questDescriptionRules>
+		<root Class="QuestNode_Sequence">
+			<nodes>
+				<li Class="QuestNode_SubScript">
+					<def>Util_RandomizePointsChallengeRating</def>
+				</li>
+				<li Class="QuestNode_GetMap" />
+				<li Class="QuestNode_GetWalkInSpot" />
+
+				<li Class="MGConversion.QuestNode_GetFactionOfDef">
+					<factionDefs>
+						<li>MGC_IronCollar</li>
+					</factionDefs>
+					<required>true</required>
+					<storeAs>collar</storeAs>
+					<storeLeaderAs>collarLeader</storeLeaderAs>
+				</li>
+
+				<li Class="QuestNode_RecordHistoryEvent" MayRequire="Ludeon.RimWorld.Ideology">
+					<historyDef>CharityFulfilled_ThreatReward_Joiner</historyDef>
+				</li>
+
+				<li Class="QuestNode_GeneratePawn">
+					<storeAs>joiner</storeAs>
+					<kindDef>MGC_CollarDeserter</kindDef>
+					<allowAddictions>false</allowAddictions>
+					<allowPregnant>false</allowPregnant>
+				</li>
+				<li Class="QuestNode_Delay">
+					<delayTicks>$(randInt(600,1200))</delayTicks>
+					<node Class="QuestNode_Sequence">
+						<nodes>
+							<li Class="QuestNode_PawnsArrive">
+								<pawns>$joiner</pawns>
+								<joinPlayer>true</joinPlayer>
+								<walkInSpot>$walkInSpot</walkInSpot>
+								<isSingleReward>true</isSingleReward>
+								<rewardDetailsHidden>true</rewardDetailsHidden>
+							</li>
+							<li Class="QuestNode_SendSignals">
+								<outSignals>JoinerArrived</outSignals>
+							</li>
+						</nodes>
+					</node>
+				</li>
+
+				<li Class="MGConversion.QuestNode_HearOut">
+					<pawn>$joiner</pawn>
+					<text>[joiner_nameDef] keeps tugging at the collar of [joiner_possessive] uniform. [joiner_pronoun] knows [collar_name] offered to buy [joiner_objective] back.\n\n"They'll put me in front of the whole unit. Please don't send me back."</text>
+					<options>
+						<li>
+							<label>You're not going back. You're one of us now.</label>
+							<outSignal>Protect</outSignal>
+						</li>
+						<li>
+							<label>Sorry. Orders are orders.</label>
+							<outSignal>HandOver</outSignal>
+						</li>
+					</options>
+				</li>
+				<li Class="QuestNode_GenerateThingSet">
+					<storeAs>collarPayment</storeAs>
+					<thingSetMaker>MGC_SlaverPayment</thingSetMaker>
+				</li>
+				<li Class="MGConversion.QuestNode_Banish">
+					<inSignal>HandOver</inSignal>
+					<pawn>$joiner</pawn>
+				</li>
+				<li Class="QuestNode_DropPods">
+					<inSignal>HandOver</inSignal>
+					<contents>$collarPayment</contents>
+					<useTradeDropSpot>true</useTradeDropSpot>
+					<customLetterLabel>Deserter returned</customLetterLabel>
+					<customLetterText>[joiner_nameDef] salutes out of habit, then walks off to meet the [collar_name] escort. Their payment drops in a little later.</customLetterText>
+				</li>
+				<li Class="QuestNode_ChangeFactionGoodwill">
+					<inSignal>HandOver</inSignal>
+					<faction>$collar</faction>
+					<change>15</change>
+					<reason>QuestGoodwillReward</reason>
+					<canSendMessage>true</canSendMessage>
+				</li>
+				<li Class="QuestNode_End">
+					<inSignal>HandOver</inSignal>
+					<outcome>Fail</outcome>
+				</li>
+
+				<li Class="QuestNode_Set">
+					<name>raidDelayTicks</name>
+					<value>$(roundToTicksRough(randInt(4500, 5500)))</value>
+				</li>
+				<li Class="QuestNode_IsFactionHostileToPlayer">
+					<factionOf>$collarLeader</factionOf>
+					<node Class="QuestNode_Sequence">
+						<nodes>
+							<li Class="QuestNode_Set">
+								<name>collarHostile</name>
+								<value>true</value>
+							</li>
+							<li Class="QuestNode_Delay">
+								<delayTicks>$raidDelayTicks</delayTicks>
+								<inSignalDisable>HandOver</inSignalDisable>
+								<node Class="QuestNode_SubScript">
+									<def>Util_Raid</def>
+									<prefix>raid</prefix>
+									<parms>
+										<inSignal>$inSignal</inSignal>
+										<map>$map</map>
+										<points>$points</points>
+										<enemyFaction>$collar</enemyFaction>
+										<walkInSpot>$walkInSpot</walkInSpot>
+										<customLetterLabel>{BASELABEL} after [../joiner_nameDef]</customLetterLabel>
+										<customLetterText>{BASETEXT}
+										\n[../collar_name] has come for their deserter.</customLetterText>
+									</parms>
+								</node>
+							</li>
+						</nodes>
+					</node>
+					<elseNode Class="QuestNode_Sequence">
+						<nodes>
+							<li Class="QuestNode_Set">
+								<name>collarHostile</name>
+								<value>false</value>
+							</li>
+							<li Class="QuestNode_Delay">
+								<delayTicks>$raidDelayTicks</delayTicks>
+								<inSignalDisable>HandOver</inSignalDisable>
+								<node Class="QuestNode_ChangeFactionGoodwill">
+									<faction>$collar</faction>
+									<change>-30</change>
+									<canSendMessage>true</canSendMessage>
+								</node>
+							</li>
+						</nodes>
+					</elseNode>
+				</li>
+
+				<li Class="QuestNode_Delay">
+					<delayTicks>$($raidDelayTicks+600)</delayTicks>
+					<inSignalDisable>HandOver</inSignalDisable>
+					<node Class="QuestNode_End" />
+				</li>
+			</nodes>
+		</root>
+	</QuestScriptDef>
+
+</Defs>

@@ -340,4 +340,23 @@
 		</modExtensions>
 	</GeneDef>
 
+	<GeneDef>
+		<defName>MGC_RaceGene_Doggirl</defName>
+		<label>dog girl heritage</label>
+		<description>Makes her look like a dog girl. Kids with mixed parents end up looking like whichever parent they got this from.</description>
+		<iconPath>UI/Icons/Xenotypes/Yttakin</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<canGenerateInGeneSet>false</canGenerateInGeneSet>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_RaceGene</li>
+		</exclusionTags>
+		<modExtensions>
+			<li Class="BigAndSmall.PawnExtension">
+				<thingDefSwap>MGC_Doggirl</thingDefSwap>
+			</li>
+		</modExtensions>
+	</GeneDef>
+
 </Defs>

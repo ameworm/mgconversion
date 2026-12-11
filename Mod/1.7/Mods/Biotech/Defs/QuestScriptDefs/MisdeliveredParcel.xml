@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<ThingDef ParentName="ResourceBase">
+		<defName>MGC_MisdeliveredParcel</defName>
+		<label>misdelivered parcel</label>
+		<description>A harpy post parcel that ended up at the wrong place. Somebody else's name is on the label. Opening it would be rude, but nobody's watching.</description>
+		<graphicData>
+			<texPath>Things/Item/Parcel</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<stackLimit>1</stackLimit>
+		<statBases>
+			<MarketValue>30</MarketValue>
+			<Mass>2</Mass>
+		</statBases>
+		<thingCategories>
+			<li>ItemsMisc</li>
+		</thingCategories>
+		<comps>
+			<li Class="CompProperties_Usable">
+				<useJob>UseItem</useJob>
+				<useLabel>Open parcel</useLabel>
+				<useDuration>180</useDuration>
+			</li>
+			<li Class="MGConversion.CompProperties_UseEffectOpenBox">
+				<contents>MGC_ParcelLoot</contents>
+			</li>
+			<li Class="CompProperties_UseEffectDestroySelf" />
+		</comps>
+	</ThingDef>
+
+	<ThingSetMakerDef>
+		<defName>MGC_MisdeliveredParcelSet</defName>
+		<root Class="ThingSetMaker_StackCount">
+			<fixedParams>
+				<filter>
+					<thingDefs>
+						<li>MGC_MisdeliveredParcel</li>
+					</thingDefs>
+				</filter>
+				<countRange>1~1</countRange>
+			</fixedParams>
+		</root>
+	</ThingSetMakerDef>
+
+	<IncidentDef>
+		<defName>MGC_MisdeliveredParcel</defName>
+		<label>misdelivered parcel</label>
+		<category>Misc</category>
+		<targetTags>
+			<li>Map_PlayerHome</li>
+		</targetTags>
+		<workerClass>IncidentWorker_GiveQuest</workerClass>
+		<questScriptDef>MGC_MisdeliveredParcel</questScriptDef>
+		<baseChance>0.4</baseChance>
+		<minRefireDays>20</minRefireDays>
+		<earliestDay>5</earliestDay>
+	</IncidentDef>
+
+	<QuestScriptDef>
+		<defName>MGC_MisdeliveredParcel</defName>
+		<autoAccept>true</autoAccept>
+		<isRootSpecial>true</isRootSpecial>
+		<questNameRules>
+			<rulesStrings>
+				<li>questName->Wrong Address</li>
+				<li>questName->Return to Sender</li>
+				<li>questName->Not Our Parcel</li>
+			</rulesStrings>
+		</questNameRules>
+		<questDescriptionRules>
+			<rulesStrings>
+				<li>questDescription->A harpy from [asker_faction_name] dropped a parcel at your colony and flew off before anyone could say anything. The label says it's for [recipient_nameFull] at [settlement_label].[label]\n\nIf you carry it to [settlement_label] within [timeout_duration], [asker_faction_name] will tip you for fixing their mistake.[travelTime]\n\nOr you could just keep it. It's not like anyone's checking.</li>
+				<li>label-> Someone wrote "FRAGILE" on it three times.</li>
+				<li>label-> There's a little doodle of a cat on the label.</li>
+				<li>label-> It says "do not open until winter" on the side.</li>
+				<li>label-> Something inside it rattles.</li>
+				<li>label-> It smells faintly of cheese.</li>
+				<li>label-> The return address has been crossed out and rewritten twice.</li>
+				<li>label-> It's covered in feathers and a bit of mud.</li>
+				<li>label-> A note on top says "sorry it's late again".</li>
+				<li>travelTime(canCaravan==True,priority=1)-> The trip takes about [estimatedTravelTime_duration].</li>
+				<li>travelTime-></li>
+			</rulesStrings>
+		</questDescriptionRules>
+		<root Class="QuestNode_Sequence">
+			<nodes>
+				<li Class="QuestNode_GetMap" />
+
+				<li Class="MGConversion.QuestNode_GetFactionOfDef">
+					<factionDefs>
+						<li>MGC_HarpyPost</li>
+					</factionDefs>
+					<mustNotBeHostile>true</mustNotBeHostile>
+					<required>true</required>
+					<storeAs>post</storeAs>
+					<storeLeaderAs>asker</storeLeaderAs>
+				</li>
+				<li Class="QuestNode_GetNearbySettlement">
+					<allowActiveTradeRequest>false</allowActiveTradeRequest>
+					<maxTileDistance>32</maxTileDistance>
+					<storeAs>settlement</storeAs>
+					<storeFactionLeaderAs>recipient</storeFactionLeaderAs>
+					<storeCanCaravanAs>canCaravan</storeCanCaravanAs>
+				</li>
+				<li Class="QuestNode_TradeRequest_RandomOfferDuration">
+					<settlement>$settlement</settlement>
+					<storeAs>timeout</storeAs>
+					<storeEstimatedTravelTimeAs>estimatedTravelTime</storeEstimatedTravelTimeAs>
+				</li>
+
+				<li Class="QuestNode_GenerateThingSet">
+					<storeAs>parcel</storeAs>
+					<thingSetMaker>MGC_MisdeliveredParcelSet</thingSetMaker>
+				</li>
+				<li Class="QuestNode_DropPods">
+					<contents>$parcel</contents>
+					<useTradeDropSpot>true</useTradeDropSpot>
+					<customLetterLabel>Misdelivered parcel</customLetterLabel>
+					<customLetterText>A harpy from [asker_faction_name] just dropped off a parcel and flew away. It's not for you. The label says it belongs to [recipient_nameFull] at [settlement_label].\n\nYou can take it there for a tip, or keep it.</customLetterText>
+				</li>
+				<li Class="QuestNode_TradeRequest_Initiate">
+					<settlement>$settlement</settlement>
+					<requestedThingDef>MGC_MisdeliveredParcel</requestedThingDef>
+					<requestedThingCount>1</requestedThingCount>
+					<duration>$timeout</duration>
+				</li>
+
+				<li Class="QuestNode_Set">
+					<name>rewardValue</name>
+					<value>$(randInt(250, 450))</value>
+				</li>
+				<li Class="QuestNode_GiveRewards">
+					<inSignal>settlement.TradeRequestFulfilled</inSignal>
+					<parms>
+						<allowGoodwill>true</allowGoodwill>
+						<allowRoyalFavor>false</allowRoyalFavor>
+						<giveToCaravan>true</giveToCaravan>
+					</parms>
+					<useDifficultyFactor>false</useDifficultyFactor>
+				</li>
+
+				<li Class="QuestNode_End">
+					<inSignal>settlement.Destroyed</inSignal>
+					<outcome>Fail</outcome>
+				</li>
+				<li Class="QuestNode_Delay">
+					<delayTicks>$timeout</delayTicks>
+					<isQuestTimeout>true</isQuestTimeout>
+					<outSignalComplete>ParcelKept</outSignalComplete>
+				</li>
+				<li Class="QuestNode_End">
+					<inSignal>ParcelKept</inSignal>
+					<outcome>Unknown</outcome>
+				</li>
+				<li Class="QuestNode_End">
+					<inSignal>settlement.TradeRequestFulfilled</inSignal>
+					<outcome>Success</outcome>
+					<sendStandardLetter>true</sendStandardLetter>
+				</li>
+			</nodes>
+		</root>
+	</QuestScriptDef>
+</Defs>
