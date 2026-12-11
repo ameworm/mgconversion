@@ -30,6 +30,45 @@ namespace MGConversion
         public float chance = 1f;
     }
 
+    public class HalfPartExtension : DefModExtension
+    {
+        public GeneDef raceGene;
+    }
+
+    // on a race gene: never gets a half tail on top (oceana tail is her whole lower half)
+    public class NoHalfTailExtension : DefModExtension
+    {
+    }
+
+    // race ears/horns hide when she has a half ears/horns gene
+    public class PawnRenderNodeWorker_RaceEars : PawnRenderNodeWorker_FlipWhenCrawling
+    {
+        protected virtual string Tag => "MGC_HalfEars";
+
+        public override bool CanDrawNow(PawnRenderNode node, PawnDrawParms parms)
+        {
+            return base.CanDrawNow(node, parms) && !HasHalf(parms.pawn, Tag);
+        }
+
+        public static bool HasHalf(Pawn pawn, string tag)
+        {
+            if (pawn?.genes == null)
+                return false;
+            List<Gene> genes = pawn.genes.GenesListForReading;
+            for (int i = 0; i < genes.Count; i++)
+            {
+                if (genes[i].Active && genes[i].def.exclusionTags != null && genes[i].def.exclusionTags.Contains(tag))
+                    return true;
+            }
+            return false;
+        }
+    }
+
+    public class PawnRenderNodeWorker_RaceHorns : PawnRenderNodeWorker_RaceEars
+    {
+        protected override string Tag => "MGC_HalfHorns";
+    }
+
     // a vampire parent always gives a dhampir, other special pairs come from HybridExtension
     [HarmonyPatch(typeof(PregnancyUtility), nameof(PregnancyUtility.ApplyBirthOutcome))]
     public static class Patch_HybridBirth
@@ -45,6 +84,43 @@ namespace MGConversion
                 target = FindHybrid(geneticMother?.genes?.Xenotype, father?.genes?.Xenotype);
             if (target != null)
                 MakeInto(baby, target);
+            else
+                GiveHalfPart(baby, geneticMother ?? baby.GetMother(), father ?? baby.GetFather());
+        }
+
+        // kid looks like one parent, gets a random tail/ears/horns from the other
+        static void GiveHalfPart(Pawn baby, Pawn mom, Pawn dad)
+        {
+            GeneDef kidRace = RaceGene(baby);
+            if (kidRace == null)
+                return;
+            foreach (Gene g in baby.genes.GenesListForReading.ToList())
+            {
+                if (g.def.GetModExtension<HalfPartExtension>()?.raceGene == kidRace)
+                    baby.genes.RemoveGene(g);
+            }
+            GeneDef momRace = RaceGene(mom);
+            GeneDef dadRace = RaceGene(dad);
+            if (momRace == null || dadRace == null || momRace == dadRace)
+                return;
+            GeneDef other = kidRace == momRace ? dadRace : kidRace == dadRace ? momRace : null;
+            if (other == null)
+                return;
+            bool noTail = kidRace.HasModExtension<NoHalfTailExtension>();
+            List<GeneDef> options = DefDatabase<GeneDef>.AllDefsListForReading.Where(d => d.GetModExtension<HalfPartExtension>()?.raceGene == other && !(noTail && d.exclusionTags.Contains("MGC_HalfTail"))).ToList();
+            if (!options.TryRandomElement(out GeneDef half))
+                return;
+            foreach (Gene g in baby.genes.GenesListForReading.ToList())
+            {
+                if (g.def.HasModExtension<HalfPartExtension>() && g.def.ConflictsWith(half))
+                    baby.genes.RemoveGene(g);
+            }
+            baby.genes.AddGene(half, false);
+        }
+
+        static GeneDef RaceGene(Pawn p)
+        {
+            return p?.genes?.GenesListForReading.FirstOrDefault(g => g.Active && g.def.defName.StartsWith("MGC_RaceGene_"))?.def;
         }
 
         static XenotypeDef FindHybrid(XenotypeDef a, XenotypeDef b)

@@ -1,0 +1,714 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<GeneDef>
+		<defName>MGC_HalfTail_Catgirl</defName>
+		<label>cat tail</label>
+		<description>She got her tail from a catgirl parent.</description>
+		<iconPath>UI/Icons/Xenotypes/Yttakin</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_HalfTail</li>
+		</exclusionTags>
+		<renderNodeProperties>
+			<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
+				<debugLabel>Half cat tail</debugLabel>
+				<nodeClass>BigAndSmall.PawnRenderNode_Ultimate</nodeClass>
+				<parentTagDef>Body</parentTagDef>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<shader>Cutout</shader>
+				<conditionalGraphics>
+					<texturePaths><li>Things/Pawn/BodyParts/Catgirl/Tail</li></texturePaths>
+					<colorA><hairColor>true</hairColor><useRottedColor>true</useRottedColor></colorA>
+				</conditionalGraphics>
+				<drawData>
+					<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+					<defaultData><layer>-2</layer></defaultData>
+					<dataNorth><layer>90</layer></dataNorth>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+		<modExtensions>
+			<li Class="MGConversion.HalfPartExtension">
+				<raceGene>MGC_RaceGene_Catgirl</raceGene>
+			</li>
+		</modExtensions>
+	</GeneDef>
+	<GeneDef>
+		<defName>MGC_HalfTail_Doggirl</defName>
+		<label>dog tail</label>
+		<description>She got her tail from a dog girl parent.</description>
+		<iconPath>UI/Icons/Xenotypes/Yttakin</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_HalfTail</li>
+		</exclusionTags>
+		<renderNodeProperties>
+			<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
+				<debugLabel>Half dog tail</debugLabel>
+				<nodeClass>BigAndSmall.PawnRenderNode_Ultimate</nodeClass>
+				<parentTagDef>Body</parentTagDef>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<shader>Cutout</shader>
+				<conditionalGraphics>
+					<texturePaths><li>Things/Pawn/BodyParts/Doggirl/Tail</li></texturePaths>
+					<colorA><hairColor>true</hairColor><useRottedColor>true</useRottedColor></colorA>
+				</conditionalGraphics>
+				<drawData>
+					<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+					<defaultData><layer>-2</layer></defaultData>
+					<dataNorth><layer>90</layer></dataNorth>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+		<modExtensions>
+			<li Class="MGConversion.HalfPartExtension">
+				<raceGene>MGC_RaceGene_Doggirl</raceGene>
+			</li>
+		</modExtensions>
+	</GeneDef>
+	<GeneDef>
+		<defName>MGC_HalfTail_Mouse</defName>
+		<label>mouse tail</label>
+		<description>She got her tail from a mouse girl parent.</description>
+		<iconPath>UI/Icons/Xenotypes/Impid</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_HalfTail</li>
+		</exclusionTags>
+		<renderNodeProperties>
+			<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
+				<debugLabel>Half mouse tail</debugLabel>
+				<nodeClass>BigAndSmall.PawnRenderNode_Ultimate</nodeClass>
+				<parentTagDef>Body</parentTagDef>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<shader>Cutout</shader>
+				<conditionalGraphics>
+					<texturePaths><li>Things/Pawn/BodyParts/Mouse/Tail</li></texturePaths>
+					<colorA><color>(0.95, 0.70, 0.72)</color><useRottedColor>true</useRottedColor></colorA>
+				</conditionalGraphics>
+				<drawData>
+					<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+					<defaultData><layer>-2</layer></defaultData>
+					<dataNorth><layer>90</layer></dataNorth>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+		<modExtensions>
+			<li Class="MGConversion.HalfPartExtension">
+				<raceGene>MGC_RaceGene_Mouse</raceGene>
+			</li>
+		</modExtensions>
+	</GeneDef>
+	<GeneDef>
+		<defName>MGC_HalfTail_Fennec</defName>
+		<label>fennec tail</label>
+		<description>She got her tail from a fennec parent.</description>
+		<iconPath>UI/Icons/Xenotypes/Impid</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_HalfTail</li>
+		</exclusionTags>
+		<renderNodeProperties>
+			<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
+				<debugLabel>Half fennec tail</debugLabel>
+				<nodeClass>BigAndSmall.PawnRenderNode_Ultimate</nodeClass>
+				<parentTagDef>Body</parentTagDef>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<shader>Cutout</shader>
+				<conditionalGraphics>
+					<texturePaths><li>Things/Pawn/BodyParts/Fennec/Tail</li></texturePaths>
+					<colorA><hairColor>true</hairColor><useRottedColor>true</useRottedColor></colorA>
+				</conditionalGraphics>
+				<drawData>
+					<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+					<defaultData><layer>-2</layer></defaultData>
+					<dataNorth><layer>90</layer></dataNorth>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+		<modExtensions>
+			<li Class="MGConversion.HalfPartExtension">
+				<raceGene>MGC_RaceGene_Fennec</raceGene>
+			</li>
+		</modExtensions>
+	</GeneDef>
+	<GeneDef>
+		<defName>MGC_HalfTail_ArcticFox</defName>
+		<label>arctic fox tail</label>
+		<description>She got her tail from an arctic fox parent.</description>
+		<iconPath>UI/Icons/Xenotypes/Impid</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_HalfTail</li>
+		</exclusionTags>
+		<renderNodeProperties>
+			<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
+				<debugLabel>Half arctic fox tail</debugLabel>
+				<nodeClass>BigAndSmall.PawnRenderNode_Ultimate</nodeClass>
+				<parentTagDef>Body</parentTagDef>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<shader>Cutout</shader>
+				<conditionalGraphics>
+					<texturePaths><li>Things/Pawn/BodyParts/Fennec/Tail</li></texturePaths>
+					<colorA><hairColor>true</hairColor><useRottedColor>true</useRottedColor></colorA>
+				</conditionalGraphics>
+				<drawData>
+					<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+					<defaultData><layer>-2</layer></defaultData>
+					<dataNorth><layer>90</layer></dataNorth>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+		<modExtensions>
+			<li Class="MGConversion.HalfPartExtension">
+				<raceGene>MGC_RaceGene_ArcticFox</raceGene>
+			</li>
+		</modExtensions>
+	</GeneDef>
+	<GeneDef>
+		<defName>MGC_HalfTail_SnowHare</defName>
+		<label>snow hare tail</label>
+		<description>She got her tail from a snow hare parent.</description>
+		<iconPath>UI/Icons/Xenotypes/Highmate</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_HalfTail</li>
+		</exclusionTags>
+		<renderNodeProperties>
+			<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
+				<debugLabel>Half snow hare tail</debugLabel>
+				<nodeClass>BigAndSmall.PawnRenderNode_Ultimate</nodeClass>
+				<parentTagDef>Body</parentTagDef>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<shader>Cutout</shader>
+				<conditionalGraphics>
+					<texturePaths><li>Things/Pawn/BodyParts/MoonRabbit/Tail</li></texturePaths>
+					<colorA><hairColor>true</hairColor><useRottedColor>true</useRottedColor></colorA>
+				</conditionalGraphics>
+				<drawData>
+					<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+					<defaultData><layer>-2</layer></defaultData>
+					<dataNorth><layer>90</layer></dataNorth>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+		<modExtensions>
+			<li Class="MGConversion.HalfPartExtension">
+				<raceGene>MGC_RaceGene_SnowHare</raceGene>
+			</li>
+		</modExtensions>
+	</GeneDef>
+	<GeneDef>
+		<defName>MGC_HalfTail_Cowgirl</defName>
+		<label>cow tail</label>
+		<description>She got her tail from a cow girl parent.</description>
+		<iconPath>UI/Icons/Xenotypes/Pigskin</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_HalfTail</li>
+		</exclusionTags>
+		<renderNodeProperties>
+			<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
+				<debugLabel>Half cow girl tail</debugLabel>
+				<nodeClass>BigAndSmall.PawnRenderNode_Ultimate</nodeClass>
+				<parentTagDef>Body</parentTagDef>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<shader>Cutout</shader>
+				<conditionalGraphics>
+					<texturePaths><li>Things/Pawn/BodyParts/Cowgirl/Tail</li></texturePaths>
+					<colorA><hairColor>true</hairColor><useRottedColor>true</useRottedColor></colorA>
+				</conditionalGraphics>
+				<drawData>
+					<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+					<defaultData><layer>-2</layer></defaultData>
+					<dataNorth><layer>90</layer></dataNorth>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+		<modExtensions>
+			<li Class="MGConversion.HalfPartExtension">
+				<raceGene>MGC_RaceGene_Cowgirl</raceGene>
+			</li>
+		</modExtensions>
+	</GeneDef>
+	<GeneDef>
+		<defName>MGC_HalfTail_Gargoyle</defName>
+		<label>gargoyle tail</label>
+		<description>She got her tail from a gargoyle parent.</description>
+		<iconPath>UI/Icons/Xenotypes/Neanderthal</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_HalfTail</li>
+		</exclusionTags>
+		<renderNodeProperties>
+			<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
+				<debugLabel>Half gargoyle tail</debugLabel>
+				<nodeClass>BigAndSmall.PawnRenderNode_Ultimate</nodeClass>
+				<parentTagDef>Body</parentTagDef>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<colorType>Skin</colorType>
+				<shader>Cutout</shader>
+				<conditionalGraphics>
+					<texturePaths><li>Things/Pawn/BodyParts/Gargoyle/Tail</li></texturePaths>
+					<colorA><skinColor>true</skinColor><useRottedColor>true</useRottedColor></colorA>
+				</conditionalGraphics>
+				<drawData>
+					<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+					<defaultData><layer>-2</layer></defaultData>
+					<dataNorth><layer>90</layer></dataNorth>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+		<modExtensions>
+			<li Class="MGConversion.HalfPartExtension">
+				<raceGene>MGC_RaceGene_Gargoyle</raceGene>
+			</li>
+		</modExtensions>
+	</GeneDef>
+	<GeneDef>
+		<defName>MGC_HalfTail_Salamander</defName>
+		<label>salamander tail</label>
+		<description>She got her tail from a salamander parent.</description>
+		<iconPath>UI/Icons/Xenotypes/Impid</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_HalfTail</li>
+		</exclusionTags>
+		<renderNodeProperties>
+			<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
+				<debugLabel>Half salamander tail</debugLabel>
+				<nodeClass>BigAndSmall.PawnRenderNode_Ultimate</nodeClass>
+				<parentTagDef>Body</parentTagDef>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<shader>Cutout</shader>
+				<conditionalGraphics>
+					<texturePaths><li>Things/Pawn/BodyParts/Salamander/Tail</li></texturePaths>
+					<colorA><skinColor>true</skinColor><useRottedColor>true</useRottedColor></colorA>
+				</conditionalGraphics>
+				<drawData>
+					<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+					<defaultData><layer>-2</layer></defaultData>
+					<dataNorth><layer>90</layer></dataNorth>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+		<modExtensions>
+			<li Class="MGConversion.HalfPartExtension">
+				<raceGene>MGC_RaceGene_Salamander</raceGene>
+			</li>
+		</modExtensions>
+	</GeneDef>
+	<GeneDef>
+		<defName>MGC_HalfEars_Catgirl</defName>
+		<label>cat ears</label>
+		<description>She got her ears from a catgirl parent.</description>
+		<iconPath>UI/Icons/Xenotypes/Yttakin</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_HalfEars</li>
+		</exclusionTags>
+		<renderNodeProperties>
+			<li>
+				<debugLabel>Half cat ears</debugLabel>
+				<nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
+				<workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
+				<texPath>Things/Pawn/BodyParts/Catgirl/Ears</texPath>
+				<parentTagDef>Head</parentTagDef>
+				<skipFlag>Hair</skipFlag>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<colorType>Hair</colorType>
+				<drawData>
+					<defaultData><layer>70</layer></defaultData>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+		<modExtensions>
+			<li Class="MGConversion.HalfPartExtension">
+				<raceGene>MGC_RaceGene_Catgirl</raceGene>
+			</li>
+		</modExtensions>
+	</GeneDef>
+	<GeneDef>
+		<defName>MGC_HalfEars_Doggirl</defName>
+		<label>dog ears</label>
+		<description>She got her ears from a dog girl parent.</description>
+		<iconPath>UI/Icons/Xenotypes/Yttakin</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_HalfEars</li>
+		</exclusionTags>
+		<renderNodeProperties>
+			<li>
+				<debugLabel>Half dog ears</debugLabel>
+				<nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
+				<workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
+				<texPath>Things/Pawn/BodyParts/Doggirl/Ears</texPath>
+				<parentTagDef>Head</parentTagDef>
+				<skipFlag>Hair</skipFlag>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<colorType>Hair</colorType>
+				<drawData>
+					<defaultData><layer>70</layer></defaultData>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+		<modExtensions>
+			<li Class="MGConversion.HalfPartExtension">
+				<raceGene>MGC_RaceGene_Doggirl</raceGene>
+			</li>
+		</modExtensions>
+	</GeneDef>
+	<GeneDef>
+		<defName>MGC_HalfEars_Mouse</defName>
+		<label>mouse ears</label>
+		<description>She got her ears from a mouse girl parent.</description>
+		<iconPath>UI/Icons/Xenotypes/Impid</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_HalfEars</li>
+		</exclusionTags>
+		<renderNodeProperties>
+			<li>
+				<debugLabel>Half mouse ears</debugLabel>
+				<nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
+				<workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
+				<texPath>Things/Pawn/BodyParts/Mouse/Ears</texPath>
+				<parentTagDef>Head</parentTagDef>
+				<skipFlag>Hair</skipFlag>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<colorType>Hair</colorType>
+				<drawData>
+					<defaultData><layer>70</layer></defaultData>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+		<modExtensions>
+			<li Class="MGConversion.HalfPartExtension">
+				<raceGene>MGC_RaceGene_Mouse</raceGene>
+			</li>
+		</modExtensions>
+	</GeneDef>
+	<GeneDef>
+		<defName>MGC_HalfEars_Fennec</defName>
+		<label>fennec ears</label>
+		<description>She got her ears from a fennec parent.</description>
+		<iconPath>UI/Icons/Xenotypes/Impid</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_HalfEars</li>
+		</exclusionTags>
+		<renderNodeProperties>
+			<li>
+				<debugLabel>Half fennec ears</debugLabel>
+				<nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
+				<workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
+				<texPath>Things/Pawn/BodyParts/Fennec/Ears</texPath>
+				<parentTagDef>Head</parentTagDef>
+				<skipFlag>Hair</skipFlag>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<colorType>Hair</colorType>
+				<drawData>
+					<defaultData><layer>70</layer></defaultData>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+		<modExtensions>
+			<li Class="MGConversion.HalfPartExtension">
+				<raceGene>MGC_RaceGene_Fennec</raceGene>
+			</li>
+		</modExtensions>
+	</GeneDef>
+	<GeneDef>
+		<defName>MGC_HalfEars_ArcticFox</defName>
+		<label>arctic fox ears</label>
+		<description>She got her ears from an arctic fox parent.</description>
+		<iconPath>UI/Icons/Xenotypes/Impid</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_HalfEars</li>
+		</exclusionTags>
+		<renderNodeProperties>
+			<li>
+				<debugLabel>Half arctic fox ears</debugLabel>
+				<nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
+				<workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
+				<texPath>Things/Pawn/BodyParts/Fennec/Ears</texPath>
+				<parentTagDef>Head</parentTagDef>
+				<skipFlag>Hair</skipFlag>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<colorType>Hair</colorType>
+				<drawData>
+					<defaultData><layer>70</layer></defaultData>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+		<modExtensions>
+			<li Class="MGConversion.HalfPartExtension">
+				<raceGene>MGC_RaceGene_ArcticFox</raceGene>
+			</li>
+		</modExtensions>
+	</GeneDef>
+	<GeneDef>
+		<defName>MGC_HalfEars_SnowHare</defName>
+		<label>snow hare ears</label>
+		<description>She got her ears from a snow hare parent.</description>
+		<iconPath>UI/Icons/Xenotypes/Highmate</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_HalfEars</li>
+		</exclusionTags>
+		<renderNodeProperties>
+			<li>
+				<debugLabel>Half snow hare ears</debugLabel>
+				<nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
+				<workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
+				<texPath>Things/Pawn/BodyParts/MoonRabbit/Ears</texPath>
+				<parentTagDef>Head</parentTagDef>
+				<skipFlag>Hair</skipFlag>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<colorType>Hair</colorType>
+				<drawData>
+					<defaultData><layer>70</layer></defaultData>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+		<modExtensions>
+			<li Class="MGConversion.HalfPartExtension">
+				<raceGene>MGC_RaceGene_SnowHare</raceGene>
+			</li>
+		</modExtensions>
+	</GeneDef>
+	<GeneDef>
+		<defName>MGC_HalfEars_Yttakin</defName>
+		<label>wolf ears</label>
+		<description>She got her ears from a wolfkin parent.</description>
+		<iconPath>UI/Icons/Xenotypes/Yttakin</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_HalfEars</li>
+		</exclusionTags>
+		<renderNodeProperties>
+			<li>
+				<debugLabel>Half wolf ears</debugLabel>
+				<nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
+				<workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
+				<texPath>Things/Pawn/BodyParts/Yttakin/Ears</texPath>
+				<parentTagDef>Head</parentTagDef>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<colorType>Hair</colorType>
+				<drawData>
+					<defaultData>
+						<layer>70</layer>
+					</defaultData>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+		<modExtensions>
+			<li Class="MGConversion.HalfPartExtension">
+				<raceGene>MGC_RaceGene_Yttakin</raceGene>
+			</li>
+		</modExtensions>
+	</GeneDef>
+	<GeneDef>
+		<defName>MGC_HalfEars_Goblin</defName>
+		<label>goblin ears</label>
+		<description>She got her ears from a goblin parent.</description>
+		<iconPath>UI/Icons/Xenotypes/Pigskin</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_HalfEars</li>
+		</exclusionTags>
+		<renderNodeProperties>
+			<li>
+				<debugLabel>Half goblin ears</debugLabel>
+				<nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
+				<workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
+				<texPath>Things/Pawn/BodyParts/Goblin/Ears</texPath>
+				<parentTagDef>Head</parentTagDef>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<colorType>Skin</colorType>
+				<useSkinShader>true</useSkinShader>
+				<useRottenColor>true</useRottenColor>
+				<drawData>
+					<defaultData>
+						<layer>70</layer>
+					</defaultData>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+		<modExtensions>
+			<li Class="MGConversion.HalfPartExtension">
+				<raceGene>MGC_RaceGene_Goblin</raceGene>
+			</li>
+		</modExtensions>
+	</GeneDef>
+	<GeneDef>
+		<defName>MGC_HalfEars_Cowgirl</defName>
+		<label>cow ears</label>
+		<description>She got her ears from a cow girl parent.</description>
+		<iconPath>UI/Icons/Xenotypes/Pigskin</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_HalfEars</li>
+		</exclusionTags>
+		<renderNodeProperties>
+			<li>
+				<debugLabel>Half cow girl ears</debugLabel>
+				<nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
+				<workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
+				<texPath>Things/Pawn/BodyParts/Cowgirl/Ears</texPath>
+				<parentTagDef>Head</parentTagDef>
+				<skipFlag>Hair</skipFlag>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<colorType>Hair</colorType>
+				<drawData>
+					<defaultData><layer>70</layer></defaultData>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+		<modExtensions>
+			<li Class="MGConversion.HalfPartExtension">
+				<raceGene>MGC_RaceGene_Cowgirl</raceGene>
+			</li>
+		</modExtensions>
+	</GeneDef>
+	<GeneDef>
+		<defName>MGC_HalfHorns_Oni</defName>
+		<label>oni horns</label>
+		<description>She got her horns from an oni parent.</description>
+		<iconPath>UI/Icons/Xenotypes/Hussar</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_HalfHorns</li>
+		</exclusionTags>
+		<renderNodeProperties>
+			<li>
+				<debugLabel>Half oni horns</debugLabel>
+				<nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
+				<workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
+				<texPath>Things/Pawn/BodyParts/Oni/Horns</texPath>
+				<parentTagDef>Head</parentTagDef>
+				<skipFlag>Hair</skipFlag>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<drawData>
+					<defaultData>
+						<layer>70</layer>
+					</defaultData>
+					<dataNorth>
+						<layer>10</layer>
+					</dataNorth>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+		<modExtensions>
+			<li Class="MGConversion.HalfPartExtension">
+				<raceGene>MGC_RaceGene_Oni</raceGene>
+			</li>
+		</modExtensions>
+	</GeneDef>
+	<GeneDef>
+		<defName>MGC_HalfHorns_Cowgirl</defName>
+		<label>cow horns</label>
+		<description>She got her horns from a cow girl parent.</description>
+		<iconPath>UI/Icons/Xenotypes/Pigskin</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_HalfHorns</li>
+		</exclusionTags>
+		<renderNodeProperties>
+			<li>
+				<debugLabel>Half cow girl horns</debugLabel>
+				<nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
+				<workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
+				<texPath>Things/Pawn/BodyParts/Cowgirl/Horns</texPath>
+				<parentTagDef>Head</parentTagDef>
+				<skipFlag>Hair</skipFlag>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<drawData>
+					<defaultData><layer>71</layer></defaultData>
+					<dataNorth><layer>69</layer></dataNorth>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+		<modExtensions>
+			<li Class="MGConversion.HalfPartExtension">
+				<raceGene>MGC_RaceGene_Cowgirl</raceGene>
+			</li>
+		</modExtensions>
+	</GeneDef>
+	<GeneDef>
+		<defName>MGC_HalfHorns_Gargoyle</defName>
+		<label>gargoyle horns</label>
+		<description>She got her horns from a gargoyle parent.</description>
+		<iconPath>UI/Icons/Xenotypes/Neanderthal</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_HalfHorns</li>
+		</exclusionTags>
+		<renderNodeProperties>
+			<li>
+				<debugLabel>Half gargoyle horns</debugLabel>
+				<nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
+				<workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
+				<texPath>Things/Pawn/BodyParts/Gargoyle/Horns</texPath>
+				<parentTagDef>Head</parentTagDef>
+				<skipFlag>Hair</skipFlag>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<colorType>Skin</colorType>
+				<useSkinShader>true</useSkinShader>
+				<useRottenColor>true</useRottenColor>
+				<drawData>
+					<defaultData><layer>70</layer></defaultData>
+					<dataNorth><layer>10</layer></dataNorth>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+		<modExtensions>
+			<li Class="MGConversion.HalfPartExtension">
+				<raceGene>MGC_RaceGene_Gargoyle</raceGene>
+			</li>
+		</modExtensions>
+	</GeneDef>
+</Defs>

@@ -16,6 +16,7 @@
 			<li Class="BigAndSmall.PawnExtension">
 				<thingDefSwap>MGC_Oceana</thingDefSwap>
 			</li>
+			<li Class="MGConversion.NoHalfTailExtension" />
 		</modExtensions>
 	</GeneDef>
 

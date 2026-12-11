@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<InteractionDef>
+		<defName>MGC_Headpat</defName>
+		<label>headpat</label>
+		<workerClass>MGConversion.InteractionWorker_Headpat</workerClass>
+		<symbol>Things/Mote/SpeechSymbols/KindWords</symbol>
+		<recipientThought>MGC_GotHeadpat</recipientThought>
+		<logRulesInitiator>
+			<rulesStrings>
+				<li>r_logentry->[INITIATOR_nameDef] [patted] [RECIPIENT_nameDef] on the head.</li>
+				<li>r_logentry->[INITIATOR_nameDef] gave [RECIPIENT_nameDef] a headpat.</li>
+				<li>r_logentry->[INITIATOR_nameDef] scratched [RECIPIENT_nameDef] behind the ears.</li>
+				<li>r_logentry->[INITIATOR_nameDef] ruffled [RECIPIENT_nameDef]'s hair and told her she did good.</li>
+				<li>patted->patted</li>
+				<li>patted->gently patted</li>
+				<li>patted->absentmindedly patted</li>
+			</rulesStrings>
+		</logRulesInitiator>
+	</InteractionDef>
+
+	<ThoughtDef>
+		<defName>MGC_GotHeadpat</defName>
+		<showBubble>true</showBubble>
+		<thoughtClass>Thought_MemorySocial</thoughtClass>
+		<durationDays>10</durationDays>
+		<stackLimit>100</stackLimit>
+		<stackLimitForSameOtherPawn>5</stackLimitForSameOtherPawn>
+		<stackedEffectMultiplier>0.8</stackedEffectMultiplier>
+		<developmentalStageFilter>Baby, Child, Adult</developmentalStageFilter>
+		<socialTargetDevelopmentalStageFilter>Baby, Child, Adult</socialTargetDevelopmentalStageFilter>
+		<stages>
+			<li>
+				<label>gave me headpats</label>
+				<baseOpinionOffset>6</baseOpinionOffset>
+			</li>
+		</stages>
+		<thoughtToMake>MGC_GotHeadpatMood</thoughtToMake>
+	</ThoughtDef>
+
+	<ThoughtDef>
+		<defName>MGC_GotHeadpatMood</defName>
+		<durationDays>1</durationDays>
+		<stackLimit>3</stackLimit>
+		<stackedEffectMultiplier>0.5</stackedEffectMultiplier>
+		<developmentalStageFilter>Baby, Child, Adult</developmentalStageFilter>
+		<stages>
+			<li>
+				<label>headpats</label>
+				<description>Someone patted my head. Best part of the day.</description>
+				<baseMoodEffect>4</baseMoodEffect>
+			</li>
+		</stages>
+	</ThoughtDef>
+</Defs>

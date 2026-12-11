@@ -25,7 +25,7 @@
 			<li>
 				<debugLabel>Cat ears</debugLabel>
 				<nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
-				<workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
+				<workerClass>MGConversion.PawnRenderNodeWorker_RaceEars</workerClass>
 				<texPath>Things/Pawn/BodyParts/Catgirl/Ears</texPath>
 				<parentTagDef>Head</parentTagDef>
 				<skipFlag>Hair</skipFlag>
@@ -46,6 +46,10 @@
 					<texturePaths><li>Things/Pawn/BodyParts/Catgirl/Tail</li></texturePaths>
 					<colorA><hairColor>true</hairColor><useRottedColor>true</useRottedColor></colorA>
 					<alts>
+						<li>
+							<triggerGeneTag><acceptlist><li>MGC_HalfTail</li></acceptlist></triggerGeneTag>
+							<texturePaths><default>BS_Blank</default></texturePaths>
+						</li>
 						<li>
 							<triggerBodyPart>
 								<li><bodyPartDef>Tail</bodyPartDef><partMissing>true</partMissing></li>
