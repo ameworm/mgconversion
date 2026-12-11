@@ -13,6 +13,8 @@
 			<li>(0.85, 0.75, 0.55)</li>
 		</colorSpectrum>
 		<maxConfigurableAtWorldCreation>9999</maxConfigurableAtWorldCreation>
+		<startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+		<requiredCountAtGameStart>0</requiredCountAtGameStart>
 		<configurationListOrderPriority>810</configurationListOrderPriority>
 		<requiredMemes>
 			<li MayRequire="Ludeon.RimWorld.Ideology">Nudism</li>

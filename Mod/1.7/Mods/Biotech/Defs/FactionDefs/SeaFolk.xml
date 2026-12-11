@@ -13,6 +13,8 @@
 			<li>(0.70, 0.65, 0.85)</li>
 		</colorSpectrum>
 		<maxConfigurableAtWorldCreation>9999</maxConfigurableAtWorldCreation>
+		<startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+		<requiredCountAtGameStart>0</requiredCountAtGameStart>
 		<configurationListOrderPriority>801</configurationListOrderPriority>
 		<xenotypeSet Inherit="False">
 			<xenotypeChances>
