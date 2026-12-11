@@ -1,0 +1,1193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<BackstoryDef>
+		<defName>MGC_Harpy_RoostChick</defName>
+		<title>roost chick</title>
+		<titleShort>chick</titleShort>
+		<description>[PAWN_nameDef] grew up in a big depot roost with dozens of other chicks, all of them yelling over each other all day. [PAWN_pronoun] learned to be heard fast.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Social>3</Social>
+			<Intellectual>2</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_LateFlier</defName>
+		<title>late flier</title>
+		<titleShort>late flier</titleShort>
+		<description>[PAWN_nameDef] couldn't fly until [PAWN_pronoun] was ten. Until then [PAWN_pronoun] walked [PAWN_possessive] deliveries, and got to know everyone on the ground along the way.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Social>3</Social>
+			<Plants>2</Plants>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_SortingRoomKid</defName>
+		<title>sorting room kid</title>
+		<titleShort>sorter</titleShort>
+		<description>[PAWN_nameDef] sorted mail in [PAWN_possessive] mother's depot from the time [PAWN_pronoun] could walk. [PAWN_pronoun] learned to read from the addresses.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Intellectual>3</Intellectual>
+			<Social>2</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_StampCollector</defName>
+		<title>stamp collector</title>
+		<titleShort>collector</titleShort>
+		<description>[PAWN_nameDef] collected stamps from every corner of the rim. [PAWN_pronoun] had a whole book of them, and a story about every one.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Artistic>3</Artistic>
+			<Intellectual>2</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_StormChaser</defName>
+		<title>storm chaser</title>
+		<titleShort>storm chaser</titleShort>
+		<description>[PAWN_nameDef] flew into storms on purpose, just to see what it was like. [PAWN_pronoun] got hit by lightning once. It didn't stop [PAWN_objective].</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Intellectual>3</Intellectual>
+			<Social>-1</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_LongHaulCourier</defName>
+		<title>long-haul courier</title>
+		<titleShort>courier</titleShort>
+		<description>[PAWN_nameDef] flew the long routes for the harpy post, spending weeks alone between settlements. [PAWN_pronoun] talked a lot when [PAWN_pronoun] finally landed.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>5</Social>
+			<Shooting>3</Shooting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_ExpressCourier</defName>
+		<title>express courier</title>
+		<titleShort>courier</titleShort>
+		<description>[PAWN_nameDef] ran same-day deliveries, the fastest wings in the whole post. If it had to be there by tonight, it went with [PAWN_objective].</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>4</Social>
+			<Shooting>4</Shooting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_RoutePlanner</defName>
+		<title>route planner</title>
+		<titleShort>planner</titleShort>
+		<description>[PAWN_nameDef] planned the delivery routes for an entire region. [PAWN_pronoun] knows where every settlement is, who lives there, and which ones bite.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>5</Intellectual>
+			<Social>4</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_ParcelInspector</defName>
+		<title>parcel inspector</title>
+		<titleShort>inspector</titleShort>
+		<description>[PAWN_nameDef] checked parcels for bombs and contraband before they went out. [PAWN_pronoun] found a lot more bombs than [PAWN_pronoun] would have liked.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Crafting>4</Crafting>
+			<Intellectual>4</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_DeadLetterClerk</defName>
+		<title>dead letter clerk</title>
+		<titleShort>clerk</titleShort>
+		<description>[PAWN_nameDef] dealt with all the mail nobody could deliver. [PAWN_pronoun] swears [PAWN_pronoun] never read any of it, and knows suspiciously much about everyone.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>5</Intellectual>
+			<Artistic>3</Artistic>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_CourierEscort</defName>
+		<title>courier escort</title>
+		<titleShort>escort</titleShort>
+		<description>[PAWN_nameDef] flew next to the couriers with a rifle, keeping the mail safe from anyone who wanted it more than its owner did.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>5</Shooting>
+			<Medicine>3</Medicine>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_SkyMedic</defName>
+		<title>sky medic</title>
+		<titleShort>sky medic</titleShort>
+		<description>When a settlement got cut off and someone was dying, the harpy post sent [PAWN_nameDef] with a bag of medicine. [PAWN_pronoun] made it in time more often than not.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Medicine>5</Medicine>
+			<Social>3</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_FieldMedic</defName>
+		<title>field medic</title>
+		<titleShort>medic</titleShort>
+		<description>[PAWN_nameDef] flew over battlefields looking for the wounded, landed next to them under fire and carried them out. [PAWN_pronoun] patched up whoever [PAWN_pronoun] found, whatever side they were on.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Medicine>6</Medicine>
+			<Shooting>2</Shooting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_LoveLetterCarrier</defName>
+		<title>love letter carrier</title>
+		<titleShort>carrier</titleShort>
+		<description>For years [PAWN_nameDef] carried letters between two women in rival towns who weren't allowed to see each other. One day they finally ran off together, and [PAWN_nameDef] flew them the last letter.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>5</Social>
+			<Artistic>4</Artistic>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_CourtCourier</defName>
+		<title>court courier</title>
+		<titleShort>courier</titleShort>
+		<description>[PAWN_nameDef] carried the lunar court's orders to the silk syndicate. The rabbits were very fussy, the spiders were very scary, and [PAWN_nameDef] was stuck in the middle.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>5</Social>
+			<Intellectual>3</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_KeeningLetterCarrier</defName>
+		<title>keening letter carrier</title>
+		<titleShort>carrier</titleShort>
+		<description>[PAWN_nameDef] carried the Keening's warnings to people whose family was about to die. Nobody was ever happy to see [PAWN_objective] land.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>5</Social>
+			<Medicine>3</Medicine>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_DisgracedCourier</defName>
+		<title>disgraced courier</title>
+		<titleShort>courier</titleShort>
+		<description>[PAWN_nameDef] was carrying an outlander mayor's wedding ring and dropped it into a lake. [PAWN_pronoun] dove for it for three days. The harpy post let [PAWN_objective] go anyway.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>4</Social>
+			<Plants>3</Plants>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_SnoopingCourier</defName>
+		<title>snooping courier</title>
+		<titleShort>snoop</titleShort>
+		<description>[PAWN_nameDef] got caught reading the mail. The harpy post acted very shocked and fired [PAWN_objective]. Everyone knows they all do it.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>5</Intellectual>
+			<Social>3</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_PigeonHandler</defName>
+		<title>pigeon handler</title>
+		<titleShort>pigeon handler</titleShort>
+		<description>The harpy post tried using pigeons as cheaper couriers and put [PAWN_nameDef] in charge. The pigeons did not work out. [PAWN_pronoun] still has most of them.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Animals>5</Animals>
+			<Social>3</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_DepotGossip</defName>
+		<title>depot gossip</title>
+		<titleShort>gossip</titleShort>
+		<description>[PAWN_nameDef] was the depot's unofficial gossip. [PAWN_pronoun] knew everyone's secrets, and told most of them.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>7</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_SkySniper</defName>
+		<title>sky sniper</title>
+		<titleShort>sniper</titleShort>
+		<description>[PAWN_nameDef] escorted caravans from the air and picked off raiders before they got anywhere near. Nobody ever looks up.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>7</Shooting>
+		</skillGains>
+		<forcedTraits>
+			<ShootingAccuracy>1</ShootingAccuracy>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_NestRunt</defName>
+		<title>nest runt</title>
+		<titleShort>runt</titleShort>
+		<description>[PAWN_nameDef] was the smallest chick in the roost, and had to yell for every scrap of food [PAWN_pronoun] ever got. [PAWN_pronoun] got very good at yelling, and at making a little go a long way.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Social>3</Social>
+			<Cooking>2</Cooking>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_FlightSchoolDropout</defName>
+		<title>flight school dropout</title>
+		<titleShort>dropout</titleShort>
+		<description>[PAWN_nameDef] kept flying into walls until the flight teacher gave up on [PAWN_objective]. So [PAWN_pronoun] learned how to fix walls instead.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Construction>3</Construction>
+			<Social>2</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_RooftopRunner</defName>
+		<title>rooftop runner</title>
+		<titleShort>runner</titleShort>
+		<description>[PAWN_nameDef] grew up on the rooftops of a big outlander city, hopping from one to the next. [PAWN_pronoun] barely ever touched the ground.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Social>3</Social>
+			<Construction>2</Construction>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_FeatherSeller</defName>
+		<title>feather seller</title>
+		<titleShort>feather seller</titleShort>
+		<description>Every time [PAWN_nameDef] moulted, [PAWN_pronoun] gathered up the feathers and sold them to the hat makers in town. [PAWN_pronoun] always knew which ones were the pretty ones.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Artistic>3</Artistic>
+			<Social>2</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_LittleLookout</defName>
+		<title>little lookout</title>
+		<titleShort>lookout</titleShort>
+		<description>[PAWN_nameDef] sat on top of the depot all day, every day, watching for raiders. [PAWN_pronoun] spotted a few, too.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Shooting>3</Shooting>
+			<Intellectual>2</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_CouriersApprentice</defName>
+		<title>courier's apprentice</title>
+		<titleShort>apprentice</titleShort>
+		<description>[PAWN_nameDef] tagged along on [PAWN_possessive] aunt's delivery routes and learned every shortcut, every gossip and every dog to avoid.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Social>3</Social>
+			<Intellectual>2</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_RanchChick</defName>
+		<title>ranch chick</title>
+		<titleShort>ranch chick</titleShort>
+		<description>When [PAWN_nameDef]'s depot burned down, cow girl ranchers took [PAWN_possessive] family in. [PAWN_pronoun] paid them back by herding their animals from the air.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Animals>3</Animals>
+			<Plants>2</Plants>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_CliffNester</defName>
+		<title>cliff nester</title>
+		<titleShort>nester</titleShort>
+		<description>[PAWN_nameDef] grew up in a nest on a sea cliff above a sea folk village, diving into the waves for fish every morning.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Cooking>3</Cooking>
+			<Animals>2</Animals>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_WindowCrasher</defName>
+		<title>window crasher</title>
+		<titleShort>crasher</titleShort>
+		<description>[PAWN_nameDef] flew into every window in town at least once. The glassmaker got to know [PAWN_objective] so well that he ended up teaching [PAWN_objective] the trade.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Crafting>3</Crafting>
+			<Social>2</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_OrbitalChick</defName>
+		<title>orbital chick</title>
+		<titleShort>station chick</titleShort>
+		<description>[PAWN_nameDef] was born on a lunar court station. When [PAWN_pronoun] finally came down to the planet, real gravity flattened [PAWN_objective] for a whole month.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Intellectual>3</Intellectual>
+			<Social>2</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_JuniorCourier</defName>
+		<title>junior courier</title>
+		<titleShort>courier</titleShort>
+		<description>[PAWN_nameDef]'s first route was one tiny village with about twelve people in it. [PAWN_pronoun] was incredibly proud of it, and every one of them knew [PAWN_objective] by name.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>4</Social>
+			<Intellectual>3</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_DepotRunner</defName>
+		<title>depot runner</title>
+		<titleShort>runner</titleShort>
+		<description>[PAWN_nameDef] ran parcels around a busy depot all day long. For years [PAWN_pronoun] basically never left the building.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>4</Social>
+			<Construction>4</Construction>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_ThirdTryEscort</defName>
+		<title>third-try escort</title>
+		<titleShort>escort</titleShort>
+		<description>[PAWN_nameDef] failed the courier escort shooting test twice. [PAWN_pronoun] passed on the third try, and never let anyone forget it.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>4</Shooting>
+			<Medicine>3</Medicine>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_FlightInstructor</defName>
+		<title>flight instructor</title>
+		<titleShort>instructor</titleShort>
+		<description>[PAWN_nameDef] taught chicks how to fly, mostly by nudging them off ledges at the right moment. [PAWN_pronoun] patched up the ones who picked the wrong moment.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>4</Social>
+			<Medicine>4</Medicine>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_RoostNanny</defName>
+		<title>roost nanny</title>
+		<titleShort>nanny</titleShort>
+		<description>[PAWN_nameDef] ran the depot nursery, looking after thirty chicks at a time. Nothing scares [PAWN_objective] anymore.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>5</Social>
+			<Medicine>3</Medicine>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_PlumageStylist</defName>
+		<title>plumage stylist</title>
+		<titleShort>stylist</titleShort>
+		<description>[PAWN_nameDef] did harpies' feathers for festivals and weddings. [PAWN_pronoun] could make anyone look like a bird of paradise, given an hour.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Artistic>5</Artistic>
+			<Social>4</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_RunawayApprentice</defName>
+		<title>runaway apprentice</title>
+		<titleShort>runaway</titleShort>
+		<description>At sixteen [PAWN_nameDef] quit the post to be an aerial act in a travelling circus. The circus went broke within a month, and [PAWN_pronoun] was too proud to go back.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Artistic>5</Artistic>
+			<Social>3</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_WrongAddressCourier</defName>
+		<title>wrong-address courier</title>
+		<titleShort>courier</titleShort>
+		<description>[PAWN_nameDef] delivered to the wrong town on basically every route [PAWN_pronoun] ever flew. People liked [PAWN_objective] too much to complain.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>6</Social>
+			<Intellectual>-1</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_MilitiaMessenger</defName>
+		<title>militia messenger</title>
+		<titleShort>messenger</titleShort>
+		<description>During a big porcelain uprising, [PAWN_nameDef] carried messages for the free porcelain militia, flying right over the slavers' heads.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>4</Social>
+			<Shooting>4</Shooting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_LovesickCourier</defName>
+		<title>lovesick courier</title>
+		<titleShort>courier</titleShort>
+		<description>On [PAWN_possessive] very first route [PAWN_nameDef] fell for a girl in one of the villages. [PAWN_pronoun] delivered nothing on time that whole summer.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>4</Social>
+			<Artistic>4</Artistic>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_HatSnatcher</defName>
+		<title>hat snatcher</title>
+		<titleShort>snatcher</titleShort>
+		<description>[PAWN_nameDef] swooped down over the market and stole hats right off people's heads, then sold them back an hour later. [PAWN_pronoun] called it a service.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Social>3</Social>
+			<Crafting>2</Crafting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_SmugglersChick</defName>
+		<title>smuggler's chick</title>
+		<titleShort>smuggler's kid</titleShort>
+		<description>[PAWN_nameDef]'s parents flew contraband for a living. [PAWN_pronoun] learned to fly low, keep quiet and never answer questions before [PAWN_pronoun] could read.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Intellectual>3</Intellectual>
+			<Social>2</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_NightMarketErrandGirl</defName>
+		<title>night market errand girl</title>
+		<titleShort>errand girl</titleShort>
+		<description>[PAWN_nameDef] ran errands for the stalls at a night market. [PAWN_pronoun] knew exactly which stalls to stay away from, and which ones paid best.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Social>3</Social>
+			<Intellectual>2</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_FreelanceCourier</defName>
+		<title>freelance courier</title>
+		<titleShort>freelancer</titleShort>
+		<description>[PAWN_nameDef] quit the harpy post to work for [PAWN_objective]self. [PAWN_pronoun] charged double and never asked what was in the box.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>5</Social>
+			<Shooting>3</Shooting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_DrugRunner</defName>
+		<title>drug runner</title>
+		<titleShort>runner</titleShort>
+		<description>[PAWN_nameDef] flew drugs between pirate camps. [PAWN_pronoun] learned a lot about what [PAWN_pronoun] was carrying, and sampled more of it than [PAWN_pronoun] should have.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>4</Shooting>
+			<Medicine>3</Medicine>
+		</skillGains>
+		<forcedTraits>
+			<DrugDesire>1</DrugDesire>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_SpyForHire</defName>
+		<title>spy for hire</title>
+		<titleShort>spy</titleShort>
+		<description>[PAWN_nameDef] sold the harpy post's gossip to whoever paid the most. Turns out a lot of people will pay to know what's in other people's mail.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>5</Intellectual>
+			<Social>4</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_Forger</defName>
+		<title>forger</title>
+		<titleShort>forger</titleShort>
+		<description>[PAWN_nameDef] faked letters, seals and documents for anyone who could pay. [PAWN_pronoun] has very good handwriting. Lots of different ones, actually.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Artistic>5</Artistic>
+			<Intellectual>4</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_Blackmailer</defName>
+		<title>blackmailer</title>
+		<titleShort>blackmailer</titleShort>
+		<description>[PAWN_nameDef] read the wrong letter and tried to cash in on what was in it. It went badly, and [PAWN_pronoun] had to leave the region in a hurry.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>5</Social>
+			<Intellectual>3</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_PirateLookout</defName>
+		<title>pirate lookout</title>
+		<titleShort>lookout</titleShort>
+		<description>[PAWN_nameDef] scouted from the air for a pirate band, picking out easy targets and warning them when trouble was coming.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>5</Shooting>
+			<Intellectual>3</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_SkipTracer</defName>
+		<title>skip tracer</title>
+		<titleShort>tracer</titleShort>
+		<description>[PAWN_nameDef] tracked down people who ran off without paying their debts. Nobody can hide from someone looking down from above.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>4</Intellectual>
+			<Shooting>4</Shooting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_SlaverInformant</defName>
+		<title>slaver informant</title>
+		<titleShort>informant</titleShort>
+		<description>[PAWN_nameDef] sold runaway porcelain escape routes to slavers. When the free porcelain militia found out, [PAWN_pronoun] had to disappear.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>5</Social>
+			<Intellectual>3</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_SyndicateRunner</defName>
+		<title>syndicate runner</title>
+		<titleShort>runner</titleShort>
+		<description>[PAWN_nameDef] ran the silk syndicate's back-room orders, the ones that never got written down. The spiders paid well for silence.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>4</Social>
+			<Crafting>4</Crafting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_AirdropSmuggler</defName>
+		<title>airdrop smuggler</title>
+		<titleShort>smuggler</titleShort>
+		<description>[PAWN_nameDef] dropped supplies into besieged towns and got paid in whatever the town had left. Sometimes that was silver. Sometimes it was a goat.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>4</Shooting>
+			<Social>4</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_Fence</defName>
+		<title>fence</title>
+		<titleShort>fence</titleShort>
+		<description>[PAWN_nameDef] sold stolen goods and never once asked where they came from. [PAWN_pronoun] knew what everything was worth, to the silver.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>5</Social>
+			<Intellectual>4</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_ParcelThief</defName>
+		<title>parcel thief</title>
+		<titleShort>thief</titleShort>
+		<description>For years [PAWN_nameDef] stole little things out of the parcels [PAWN_pronoun] carried. Never enough for anyone to notice. Mostly.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Crafting>4</Crafting>
+			<Social>4</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_FakeCourier</defName>
+		<title>fake courier</title>
+		<titleShort>courier</titleShort>
+		<description>[PAWN_nameDef] pretended to be a harpy post courier for a whole year. [PAWN_pronoun] delivered faster and more reliably than the real ones, which is how [PAWN_pronoun] got caught.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>5</Social>
+			<Intellectual>3</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_RansomNoteWriter</defName>
+		<title>ransom note writer</title>
+		<titleShort>writer</titleShort>
+		<description>Kidnappers hired [PAWN_nameDef] to write their ransom notes because [PAWN_pronoun] had nice handwriting. [PAWN_pronoun] never kidnapped anyone [PAWN_objective]self, and is very clear about that.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Artistic>5</Artistic>
+			<Social>3</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_CovenCourier</defName>
+		<title>coven courier</title>
+		<titleShort>courier</titleShort>
+		<description>[PAWN_nameDef] delivered sealed packages for a coven of witches. Some of them hummed. One of them knocked back. [PAWN_pronoun] never opened any.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>4</Social>
+			<Intellectual>4</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_GetawayFlier</defName>
+		<title>getaway flier</title>
+		<titleShort>getaway</titleShort>
+		<description>[PAWN_nameDef] flew the getaway for a cat burglar [PAWN_pronoun] was head over heels for. One night they got caught, and the burglar vanished without a word.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>4</Social>
+			<Shooting>4</Shooting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_DoubleAgent</defName>
+		<title>double agent</title>
+		<titleShort>agent</titleShort>
+		<description>[PAWN_nameDef] spied for the free porcelain militia and the slavers at the same time. It worked great until they both found out in the same week.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>5</Intellectual>
+			<Shooting>3</Shooting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_MigrationChick</defName>
+		<title>migration chick</title>
+		<titleShort>migrant</titleShort>
+		<description>[PAWN_nameDef]'s flock migrated with the seasons, so [PAWN_pronoun] grew up half in the air, somewhere between one home and the next.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Social>3</Social>
+			<Animals>2</Animals>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_PeakNester</defName>
+		<title>peak nester</title>
+		<titleShort>nester</titleShort>
+		<description>[PAWN_nameDef] grew up in a nest on a mountain peak above the clouds. The air was thin, the nights were freezing, and the view was worth it.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Crafting>3</Crafting>
+			<Animals>2</Animals>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_WeatherScout</defName>
+		<title>weather scout</title>
+		<titleShort>scout</titleShort>
+		<description>[PAWN_nameDef] flew ahead of caravans to read the weather and pick out a safe route. [PAWN_pronoun] could smell a storm two days away.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>5</Intellectual>
+			<Social>3</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_StormCourier</defName>
+		<title>storm courier</title>
+		<titleShort>courier</titleShort>
+		<description>[PAWN_nameDef] only took deliveries when the weather was too bad for anyone else, for double pay. Somehow [PAWN_pronoun] never died doing it.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>4</Social>
+			<Intellectual>4</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_GroundedCourier</defName>
+		<title>grounded courier</title>
+		<titleShort>grounded</titleShort>
+		<description>[PAWN_nameDef] crashed in a blizzard and broke a wing. [PAWN_pronoun] set it [PAWN_objective]self and walked two hundred kilometres home through the snow.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Medicine>4</Medicine>
+			<Construction>4</Construction>
+		</skillGains>
+		<forcedTraits>
+			<Tough>0</Tough>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_SkyCartographer</defName>
+		<title>sky cartographer</title>
+		<titleShort>cartographer</titleShort>
+		<description>[PAWN_nameDef] mapped the rim from way up high, where you can see how everything fits together. [PAWN_possessive] maps hang in a lot of trade posts.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>5</Intellectual>
+			<Artistic>4</Artistic>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_KiteMaker</defName>
+		<title>kite maker</title>
+		<titleShort>kite maker</titleShort>
+		<description>[PAWN_nameDef] made kites for a living. Building them taught [PAWN_objective] more about the wind than flying ever did.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Crafting>5</Crafting>
+			<Artistic>4</Artistic>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_TurbineTech</defName>
+		<title>turbine tech</title>
+		<titleShort>tech</titleShort>
+		<description>[PAWN_nameDef] fixed wind turbine blades that nobody else could reach without a crane. [PAWN_pronoun] just flew up with a toolbox.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Construction>5</Construction>
+			<Crafting>4</Crafting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_Roofer</defName>
+		<title>roofer</title>
+		<titleShort>roofer</titleShort>
+		<description>[PAWN_nameDef] fixed roofs all over town and never once needed a ladder. Every roof in that town has [PAWN_possessive] work on it somewhere.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Construction>7</Construction>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_Falconer</defName>
+		<title>falconer</title>
+		<titleShort>falconer</titleShort>
+		<description>[PAWN_nameDef] trained hawks to hunt and to carry small messages. The hawks liked [PAWN_objective], which hawks don't usually do.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Animals>5</Animals>
+			<Shooting>3</Shooting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_SkyRescuer</defName>
+		<title>sky rescuer</title>
+		<titleShort>rescuer</titleShort>
+		<description>[PAWN_nameDef] plucked people off flooded rooftops and cliff ledges and flew them to safety. [PAWN_pronoun] patched them up once they were down.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Medicine>5</Medicine>
+			<Social>3</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_LightningRod</defName>
+		<title>lightning rod</title>
+		<titleShort>lightning rod</titleShort>
+		<description>[PAWN_nameDef] got struck by lightning so many times that a town paid [PAWN_objective] to stand on the tallest tower during storms, to keep it off everyone else. It mostly worked.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>4</Intellectual>
+			<Construction>3</Construction>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_AirshipRigger</defName>
+		<title>airship rigger</title>
+		<titleShort>rigger</titleShort>
+		<description>[PAWN_nameDef] worked the outside of a glitterworld airship, hanging off the hull and fixing whatever broke. [PAWN_pronoun] was the only one on the crew who didn't need a harness.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Crafting>4</Crafting>
+			<Construction>4</Construction>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_StormDeserter</defName>
+		<title>storm deserter</title>
+		<titleShort>deserter</titleShort>
+		<description>Caught in a terrible storm, [PAWN_nameDef] dropped [PAWN_possessive] parcel to save [PAWN_objective]self. It was medicine for a sick town. [PAWN_pronoun] never flew for the post again.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>4</Social>
+			<Medicine>3</Medicine>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_MigrationGuide</defName>
+		<title>migration guide</title>
+		<titleShort>guide</titleShort>
+		<description>[PAWN_nameDef] led big harpy flocks on their seasonal migrations, keeping everyone together and nobody lost.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>5</Social>
+			<Animals>4</Animals>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_StormboundCourier</defName>
+		<title>stormbound courier</title>
+		<titleShort>courier</titleShort>
+		<description>A storm stranded [PAWN_nameDef] in a lighthouse for a week with the keeper, a woman [PAWN_pronoun] still thinks about. When the sky cleared, [PAWN_pronoun] flew off and never went back.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>4</Social>
+			<Artistic>4</Artistic>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_MoonWatcher</defName>
+		<title>moon watcher</title>
+		<titleShort>watcher</titleShort>
+		<description>[PAWN_nameDef] watched the sky for the lunar court and told them when their festivals were. The moon rabbits have a lot of festivals.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>5</Intellectual>
+			<Artistic>3</Artistic>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Harpy_VigilNightFlier</defName>
+		<title>vigil night flier</title>
+		<titleShort>night flier</titleShort>
+		<description>[PAWN_nameDef] flew night patrols for the red vigil, looking for vampire nests from above. [PAWN_pronoun] found more than [PAWN_pronoun] wanted to.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>5</Shooting>
+			<Intellectual>3</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HarpyAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+</Defs>

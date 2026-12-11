@@ -20,6 +20,23 @@
 				<MGC_Harpy>999</MGC_Harpy>
 			</xenotypeChances>
 		</xenotypeSet>
+		<backstoryFilters Inherit="False">
+			<li>
+				<categoriesChildhood>
+					<li>MGC_HarpyChild</li>
+				</categoriesChildhood>
+				<categoriesAdulthood>
+					<li>MGC_HarpyAdult</li>
+				</categoriesAdulthood>
+				<commonality>0.8</commonality>
+			</li>
+			<li>
+				<categories>
+					<li>Outlander</li>
+				</categories>
+				<commonality>0.2</commonality>
+			</li>
+		</backstoryFilters>
 		<fixedLeaderKinds>
 			<li>MGC_HarpyPostmistress</li>
 		</fixedLeaderKinds>
