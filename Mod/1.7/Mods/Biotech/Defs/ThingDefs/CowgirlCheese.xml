@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ThingDef ParentName="OrganicProductBase">
+		<defName>MGC_CowgirlCheese</defName>
+		<label>cow girl cheese</label>
+		<description>Soft cheese made from cow girl milk. Keeps for ages and travels well. Mouse girls go a little crazy for it.</description>
+		<graphicData>
+			<texPath>Things/Item/CowgirlCheese</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<socialPropernessMatters>true</socialPropernessMatters>
+		<stackLimit>75</stackLimit>
+		<statBases>
+			<MarketValue>3</MarketValue>
+			<Mass>0.03</Mass>
+			<Flammability>0.6</Flammability>
+			<WorkToMake>600</WorkToMake>
+			<DeteriorationRate>2</DeteriorationRate>
+			<Nutrition>0.1</Nutrition>
+		</statBases>
+		<ingestible>
+			<foodType>VegetableOrFruit</foodType>
+			<preferability>MealSimple</preferability>
+			<ingestEffect>EatVegetarian</ingestEffect>
+			<ingestSound>Meal_Eat</ingestSound>
+			<optimalityOffsetHumanlikes>6</optimalityOffsetHumanlikes>
+			<specialThoughtDirect>MGC_AteCheese</specialThoughtDirect>
+		</ingestible>
+		<comps>
+			<li Class="CompProperties_Rottable">
+				<daysToRotStart>60</daysToRotStart>
+				<rotDestroys>true</rotDestroys>
+			</li>
+			<li Class="CompProperties_FoodPoisonable" />
+		</comps>
+		<thingCategories>
+			<li>Foods</li>
+		</thingCategories>
+		<allowedArchonexusCount>100</allowedArchonexusCount>
+	</ThingDef>
+
+	<RecipeDef>
+		<defName>MGC_Make_CowgirlCheese</defName>
+		<label>make cow girl cheese</label>
+		<description>Turn cow girl milk into cheese that keeps a lot longer.</description>
+		<jobString>Making cheese.</jobString>
+		<workAmount>600</workAmount>
+		<workSpeedStat>CookSpeed</workSpeedStat>
+		<requiredGiverWorkType>Cooking</requiredGiverWorkType>
+		<workSkill>Cooking</workSkill>
+		<effectWorking>Cook</effectWorking>
+		<soundWorking>Recipe_CookMeal</soundWorking>
+		<recipeUsers>
+			<li>Campfire</li>
+			<li>FueledStove</li>
+			<li>ElectricStove</li>
+		</recipeUsers>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>MGC_CowgirlMilk</li>
+					</thingDefs>
+				</filter>
+				<count>10</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>MGC_CowgirlMilk</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<MGC_CowgirlCheese>6</MGC_CowgirlCheese>
+		</products>
+	</RecipeDef>
+
+	<ThoughtDef>
+		<defName>MGC_AteCheese</defName>
+		<durationDays>1</durationDays>
+		<stackLimit>1</stackLimit>
+		<requiredGenes>
+			<li>MGC_RaceGene_Mouse</li>
+		</requiredGenes>
+		<stages>
+			<li>
+				<label>had cheese</label>
+				<description>Cheese! Best part of the whole day.</description>
+				<baseMoodEffect>5</baseMoodEffect>
+			</li>
+		</stages>
+	</ThoughtDef>
+</Defs>

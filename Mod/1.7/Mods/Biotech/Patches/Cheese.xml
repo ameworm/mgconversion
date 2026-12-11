@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Vanilla Cooking Expanded</li>
+		</mods>
+		<match Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="VCE_Cheese"]/ingestible</xpath>
+			<value>
+				<specialThoughtDirect>MGC_AteCheese</specialThoughtDirect>
+			</value>
+		</match>
+	</Operation>
+</Patch>
