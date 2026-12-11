@@ -3,12 +3,33 @@
 	<GeneDef>
 		<defName>MGC_ChemfuelSac</defName>
 		<label>chemfuel sac</label>
-		<description>Carriers grow a sac that slowly fills with chemfuel. Every few days she can empty it out for a batch of fuel. Kids don't make any, and neither does anyone who's starving.\n\nWhen she dies, the sac goes up in a fireball.</description>
+		<description>Carriers grow a sac that slowly fills with chemfuel. Every few days she can empty it out for a batch of fuel. Kids don't make any, and neither does anyone who's starving.\n\nWhen she dies, the sac goes up in a fireball, and it doesn't grow back if she's brought back to life.</description>
 		<iconPath>UI/Icons/Genes/Gene_FireResistant</iconPath>
 		<displayCategory>Miscellaneous</displayCategory>
 		<biostatCpx>1</biostatCpx>
 		<biostatMet>-1</biostatMet>
+		<renderNodeProperties>
+			<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
+				<debugLabel>Chemfuel sac</debugLabel>
+				<nodeClass>BigAndSmall.PawnRenderNode_Ultimate</nodeClass>
+				<parentTagDef>Body</parentTagDef>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<shader>Cutout</shader>
+				<conditionalGraphics>
+					<texturePaths><li>Things/Pawn/BodyParts/Boomadoe/Sac</li></texturePaths>
+					<colorA><color>(0.93, 0.83, 0.47)</color><useRottedColor>true</useRottedColor></colorA>
+				</conditionalGraphics>
+				<drawData>
+					<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+					<defaultData><layer>-2</layer></defaultData>
+					<dataNorth><layer>90</layer></dataNorth>
+				</drawData>
+			</li>
+		</renderNodeProperties>
 		<modExtensions>
+			<li Class="MGConversion.LoseOnDeathExtension">
+				<hediff>MGC_ChemfuelSac</hediff>
+			</li>
 			<li Class="BigAndSmall.PawnExtension">
 				<applyBodyHediff>
 					<li>

@@ -35,23 +35,6 @@
 					<dataNorth><layer>10</layer></dataNorth>
 				</drawData>
 			</li>
-
-			<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
-				<debugLabel>Boomadoe sac</debugLabel>
-				<nodeClass>BigAndSmall.PawnRenderNode_Ultimate</nodeClass>
-				<parentTagDef>Body</parentTagDef>
-				<rotDrawMode>Fresh, Rotting</rotDrawMode>
-				<shader>Cutout</shader>
-				<conditionalGraphics>
-					<texturePaths><li>Things/Pawn/BodyParts/Boomadoe/Sac</li></texturePaths>
-					<colorA><color>(0.93, 0.83, 0.47)</color><useRottedColor>true</useRottedColor></colorA>
-				</conditionalGraphics>
-				<drawData>
-					<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
-					<defaultData><layer>-2</layer></defaultData>
-					<dataNorth><layer>90</layer></dataNorth>
-				</drawData>
-			</li>
 		</renderNodeProperties>
 	</HediffDef>
 
