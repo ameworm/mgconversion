@@ -10,6 +10,20 @@
 		</value>
 	</Operation>
 
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/XenotypeDef[defName="Neanderthal"]</xpath>
+		<value>
+			<li Class="MGConversion.NoKidsExtension" />
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/FactionDef[defName="TribeRoughNeanderthal"]/pawnGroupMakers/li/options/Tribal_Child</xpath>
+		<match Class="PatchOperationRemove">
+			<xpath>Defs/FactionDef[defName="TribeRoughNeanderthal"]/pawnGroupMakers/li/options/Tribal_Child</xpath>
+		</match>
+	</Operation>
+
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/XenotypeDef[defName="Neanderthal"]/label</xpath>
 		<value><label>gargoyle</label></value>
@@ -17,12 +31,12 @@
 
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/XenotypeDef[defName="Neanderthal"]/description</xpath>
-		<value><description>Gargoyles are stone-skinned girls with horns, wings and a tail. They're really hard to hurt: blades and blows bounce off, fire barely does anything and they almost never get sick. They're also slow, slow to learn, have no patience for books, art or talking, and they get aggressive.\n\nSomething ancient carved the first ones to guard temples and tombs, long before people showed up. Whoever made them is gone, but they're still out there guarding old ruins.</description></value>
+		<value><description>Gargoyles are stone-skinned girls with horns, wings and a tail. They're really hard to hurt: blades and blows bounce off, fire barely does anything and they almost never get sick. They're also slow, slow to learn, have no patience for books, art or talking, and they get aggressive.\n\nSomething ancient carved the first ones to guard temples and tombs, long before people showed up. Whoever made them is gone, but they're still out there guarding old ruins.\n\nThey can't have kids. Nobody has ever seen a baby gargoyle, and the gargoyles don't like being asked where new ones come from.</description></value>
 	</Operation>
 
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/XenotypeDef[defName="Neanderthal"]/descriptionShort</xpath>
-		<value><descriptionShort>Stone-skinned girls with horns, wings and a tail. Really hard to hurt, resist fire and disease, hit hard. Slow, slow learners, bad at intellectual, social and art, and aggressive.</descriptionShort></value>
+		<value><descriptionShort>Stone-skinned girls with horns, wings and a tail. Really hard to hurt, resist fire and disease, hit hard. Slow, slow learners, bad at intellectual, social and art, and aggressive. Can't have kids.</descriptionShort></value>
 	</Operation>
 
 	<Operation Class="PatchOperationReplace">
@@ -71,6 +85,7 @@
 			<genes>
 				<li>MeleeDamage_Strong</li>
 				<li>Robust</li>
+				<li>Sterile</li>
 				<li>Immunity_Strong</li>
 				<li>Aggression_Aggressive</li>
 				<li>AptitudePoor_Intellectual</li>

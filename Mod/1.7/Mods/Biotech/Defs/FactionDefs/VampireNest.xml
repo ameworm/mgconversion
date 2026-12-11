@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<!-- hidden, only shows up through the vigil nest quest -->
+	<FactionDef ParentName="PirateBandBase">
+		<defName>MGC_VampireNest</defName>
+		<label>vampire nest</label>
+		<description>Vampires who stopped pretending. They live in hidden nests with a crowd of thralls who do whatever they're told, and they take what they want from whoever lives nearby, blood included.\n\nThe Red Vigil hunts them.</description>
+		<pawnSingular>nest vampire</pawnSingular>
+		<pawnsPlural>nest vampires</pawnsPlural>
+		<leaderTitle>elder</leaderTitle>
+		<factionNameMaker>MGC_NamerFactionNest</factionNameMaker>
+		<hidden>true</hidden>
+		<requiredCountAtGameStart>1</requiredCountAtGameStart>
+		<settlementGenerationWeight>0</settlementGenerationWeight>
+		<canSiege>false</canSiege>
+		<canStageAttacks>false</canStageAttacks>
+		<colorSpectrum>
+			<li>(0.35, 0.02, 0.08)</li>
+			<li>(0.15, 0.05, 0.10)</li>
+		</colorSpectrum>
+		<xenotypeSet Inherit="False">
+			<xenotypeChances>
+				<Sanguophage>0.4</Sanguophage>
+			</xenotypeChances>
+		</xenotypeSet>
+		<fixedLeaderKinds>
+			<li>MGC_NestElder</li>
+		</fixedLeaderKinds>
+		<pawnGroupMakers Inherit="False">
+			<li>
+				<kindDef>Combat</kindDef>
+				<options>
+					<MGC_NestThrall>10</MGC_NestThrall>
+					<MGC_NestThrallGunner>8</MGC_NestThrallGunner>
+					<MGC_NestVampire>6</MGC_NestVampire>
+					<MGC_NestElder>1</MGC_NestElder>
+				</options>
+			</li>
+			<li>
+				<kindDef>Settlement</kindDef>
+				<options>
+					<MGC_NestThrall>10</MGC_NestThrall>
+					<MGC_NestThrallGunner>8</MGC_NestThrallGunner>
+					<MGC_NestVampire>6</MGC_NestVampire>
+					<MGC_NestElder>1</MGC_NestElder>
+				</options>
+			</li>
+		</pawnGroupMakers>
+	</FactionDef>
+
+	<RulePackDef>
+		<defName>MGC_NamerFactionNest</defName>
+		<rulePack>
+			<rulesStrings>
+				<li>r_name->The [adj] Nest</li>
+				<li>r_name->The Nest of [place]</li>
+				<li>adj->Hungry</li>
+				<li>adj->Red</li>
+				<li>adj->Velvet</li>
+				<li>adj->Long Night</li>
+				<li>adj->Pale</li>
+				<li>place->Hollow Hill</li>
+				<li>place->the Drowned Chapel</li>
+				<li>place->Ashgate</li>
+				<li>place->the Low Roads</li>
+			</rulesStrings>
+		</rulePack>
+	</RulePackDef>
+
+	<PawnKindDef ParentName="MercenarySlasherBase">
+		<defName>MGC_NestThrall</defName>
+		<label>thrall</label>
+		<labelPlural>thralls</labelPlural>
+		<defaultFactionDef>MGC_VampireNest</defaultFactionDef>
+		<useFactionXenotypes>false</useFactionXenotypes>
+		<xenotypeSet Inherit="False">
+			<xenotypeChances />
+		</xenotypeSet>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="MercenaryGunnerBase">
+		<defName>MGC_NestThrallGunner</defName>
+		<label>thrall gunner</label>
+		<labelPlural>thrall gunners</labelPlural>
+		<defaultFactionDef>MGC_VampireNest</defaultFactionDef>
+		<useFactionXenotypes>false</useFactionXenotypes>
+		<xenotypeSet Inherit="False">
+			<xenotypeChances />
+		</xenotypeSet>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="MercenarySlasherBase">
+		<defName>MGC_NestVampire</defName>
+		<label>nest vampire</label>
+		<labelPlural>nest vampires</labelPlural>
+		<defaultFactionDef>MGC_VampireNest</defaultFactionDef>
+		<useFactionXenotypes>false</useFactionXenotypes>
+		<xenotypeSet Inherit="False">
+			<xenotypeChances>
+				<Sanguophage>999</Sanguophage>
+			</xenotypeChances>
+		</xenotypeSet>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="MercenaryEliteBase">
+		<defName>MGC_NestElder</defName>
+		<label>nest elder</label>
+		<labelPlural>nest elders</labelPlural>
+		<defaultFactionDef>MGC_VampireNest</defaultFactionDef>
+		<factionLeader>true</factionLeader>
+		<useFactionXenotypes>false</useFactionXenotypes>
+		<xenotypeSet Inherit="False">
+			<xenotypeChances>
+				<Sanguophage>999</Sanguophage>
+			</xenotypeChances>
+		</xenotypeSet>
+	</PawnKindDef>
+</Defs>

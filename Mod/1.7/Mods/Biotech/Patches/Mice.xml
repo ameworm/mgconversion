@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<!-- town mice -->
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/FactionDef[@Name="OutlanderFactionBase"]/xenotypeSet/xenotypeChances</xpath>
+		<value>
+			<MGC_Mouse>0.05</MGC_Mouse>
+		</value>
+	</Operation>
+
+	<!-- country mice, vanilla tribes have no xenotype list at all -->
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/FactionDef[@Name="TribeBase"]/xenotypeSet/xenotypeChances</xpath>
+		<match Class="PatchOperationAdd">
+			<xpath>Defs/FactionDef[@Name="TribeBase"]/xenotypeSet/xenotypeChances</xpath>
+			<value>
+				<MGC_Mouse>0.05</MGC_Mouse>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/FactionDef[@Name="TribeBase"]</xpath>
+			<value>
+				<xenotypeSet>
+					<xenotypeChances>
+						<MGC_Mouse>0.05</MGC_Mouse>
+					</xenotypeChances>
+				</xenotypeSet>
+			</value>
+		</nomatch>
+	</Operation>
+</Patch>

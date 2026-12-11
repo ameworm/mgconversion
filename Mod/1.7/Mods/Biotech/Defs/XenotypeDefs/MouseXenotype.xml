@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<XenotypeDef>
+		<defName>MGC_Mouse</defName>
+		<label>mouse girl</label>
+		<description>Mouse girls are tiny, quick and very good with their hands. Town mice sew and cook for half the outlander towns on the rim, country mice do the same for the tribes, and both sides think the other one has it all wrong. They have a lot of kids.\n\nThey're also fragile, and they hit like a wet paper towel. Best kept away from the front.</description>
+		<descriptionShort>Tiny, quick mouse girls. Great crafters and cooks with lots of kids, but fragile and weak in a fight.</descriptionShort>
+		<iconPath>UI/Icons/Xenotypes/Impid</iconPath>
+		<inheritable>true</inheritable>
+		<factionlessGenerationWeight>3</factionlessGenerationWeight>
+		<genes>
+			<li>MoveSpeed_Quick</li>
+			<li>AptitudeStrong_Crafting</li>
+			<li>AptitudeStrong_Cooking</li>
+			<li>Fertile</li>
+			<li>Delicate</li>
+			<li>MeleeDamage_Weak</li>
+		</genes>
+		<modExtensions>
+			<li Class="BigAndSmall.XenotypeExtension">
+				<setRace>MGC_Mouse</setRace>
+				<forceRace>true</forceRace>
+			</li>
+		</modExtensions>
+	</XenotypeDef>
+</Defs>

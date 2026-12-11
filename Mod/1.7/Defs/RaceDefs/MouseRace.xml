@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<HediffDef ParentName="BS_DefaultRaceTracker">
+		<defName>MGC_Mouse_Race</defName>
+		<label>mouse girl</label>
+		<description>Tiny mouse girl with big round ears and a long thin tail. Jumps at every noise.</description>
+		<defaultLabelColor>(0.80, 0.72, 0.65)</defaultLabelColor>
+		<stages Inherit="False">
+			<li>
+				<statOffsets>
+					<SM_Cosmetic_BodySizeOffset>-0.3</SM_Cosmetic_BodySizeOffset>
+				</statOffsets>
+			</li>
+		</stages>
+		<comps>
+			<li Class="BigAndSmall.CompProperties_Race">
+				<canSwapAwayFrom>true</canSwapAwayFrom>
+				<bodyDefOverride>Male</bodyDefOverride>
+				<bodyDefOverride_Female>Female</bodyDefOverride_Female>
+				<hairColorOverride>
+					<li>(120, 95, 75)</li>
+					<li>(165, 150, 140)</li>
+					<li>(110, 110, 115)</li>
+					<li>(245, 242, 238)</li>
+					<li>(70, 58, 52)</li>
+					<li>(200, 170, 135)</li>
+					<li>(200, 170, 135)</li>  <!-- dummy, b&s never picks the last one -->
+				</hairColorOverride>
+			</li>
+		</comps>
+		<renderNodeProperties>
+			<li>
+				<debugLabel>Mouse ears</debugLabel>
+				<nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
+				<workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
+				<texPath>Things/Pawn/BodyParts/Mouse/Ears</texPath>
+				<parentTagDef>Head</parentTagDef>
+				<skipFlag>Hair</skipFlag>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<colorType>Hair</colorType>
+				<drawData>
+					<defaultData><layer>70</layer></defaultData>
+				</drawData>
+			</li>
+
+			<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
+				<debugLabel>Mouse tail</debugLabel>
+				<nodeClass>BigAndSmall.PawnRenderNode_Ultimate</nodeClass>
+				<parentTagDef>Body</parentTagDef>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<shader>Cutout</shader>
+				<conditionalGraphics>
+					<texturePaths><li>Things/Pawn/BodyParts/Mouse/Tail</li></texturePaths>
+					<colorA><color>(0.95, 0.70, 0.72)</color><useRottedColor>true</useRottedColor></colorA>
+					<alts>
+						<li>
+							<triggerBodyPart>
+								<li><bodyPartDef>Tail</bodyPartDef><partMissing>true</partMissing></li>
+							</triggerBodyPart>
+							<texturePaths><default>BS_Blank</default></texturePaths>
+						</li>
+					</alts>
+				</conditionalGraphics>
+				<drawData>
+					<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+					<defaultData><layer>-2</layer></defaultData>
+					<dataNorth><layer>90</layer></dataNorth>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+	</HediffDef>
+	<ThingDef ParentName="Human" BS_Alt="ThingDef_AlienRace">
+		<defName>MGC_Mouse</defName>
+		<label>mouse girl</label>
+		<description>Tiny mouse girl with big round ears and a long thin tail. Jumps at every noise.</description>
+		<race>
+			<body>BS_HumanoidWithTail_Body</body>
+		</race>
+		<modExtensions>
+			<li Class="BigAndSmall.RaceExtension">
+				<raceHediff>MGC_Mouse_Race</raceHediff>
+				<femaleGenderChance>1</femaleGenderChance>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+</Defs>

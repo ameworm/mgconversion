@@ -61,7 +61,8 @@
 			<rulesStrings>
 				<li>questDescription->A porcelain named [joiner_nameDef] is calling out from nearby. [joiner_pronoun] got out of a slaver pen and [enemyFaction_pawnsPlural] from [enemyFaction_name] are right behind [joiner_objective].
 \n[joiner_pronoun] wants to stay at [map_definite] for good.
-\nIf you take [joiner_objective] in, you'll have to deal with the [enemyFaction_pawnsPlural] too. They're bringing: \n\n[raid/raidPawnKinds]</li>
+\nIf you take [joiner_objective] in, you'll have to deal with the [enemyFaction_pawnsPlural] too. They're bringing: \n\n[raid/raidPawnKinds]
+\nThe [enemyFaction_pawnsPlural] also said they'd pay to get [joiner_objective] back quietly. If you want to take that deal, have someone hear [joiner_objective] out before they get here.</li>
 			</rulesStrings>
 		</questDescriptionRules>
 		<root Class="QuestNode_Sequence">
@@ -122,6 +123,49 @@
 					</node>
 				</li>
 
+				<li Class="MGConversion.QuestNode_HearOut">
+					<pawn>$joiner</pawn>
+					<text>[joiner_nameDef] already knows about the slavers' offer. [joiner_pronoun] keeps looking at the edge of the map.\n\n"Are you going to give me back?"</text>
+					<options>
+						<li>
+							<label>No. You're staying, we'll deal with them.</label>
+							<outSignal>Protect</outSignal>
+						</li>
+						<li>
+							<label>Sorry. We're taking the deal.</label>
+							<outSignal>HandOver</outSignal>
+						</li>
+					</options>
+				</li>
+				<li Class="QuestNode_GenerateThingSet">
+					<storeAs>slaverPayment</storeAs>
+					<thingSetMaker>MGC_SlaverPayment</thingSetMaker>
+				</li>
+				<li Class="MGConversion.QuestNode_Banish">
+					<inSignal>HandOver</inSignal>
+					<pawn>$joiner</pawn>
+				</li>
+				<li Class="QuestNode_DropPods">
+					<inSignal>HandOver</inSignal>
+					<contents>$slaverPayment</contents>
+					<useTradeDropSpot>true</useTradeDropSpot>
+					<customLetterLabel>Slavers paid</customLetterLabel>
+					<customLetterText>[joiner_nameDef] walks off toward the [enemyFaction_pawnsPlural] without looking back. They call off the raid, and their payment drops in a little later.</customLetterText>
+				</li>
+				<li Class="QuestNode_IsSet">
+					<name>militia</name>
+					<node Class="QuestNode_ChangeFactionGoodwill">
+						<inSignal>HandOver</inSignal>
+						<faction>$militia</faction>
+						<change>-25</change>
+						<canSendMessage>true</canSendMessage>
+					</node>
+				</li>
+				<li Class="QuestNode_End">
+					<inSignal>HandOver</inSignal>
+					<outcome>Fail</outcome>
+				</li>
+
 				<li Class="QuestNode_IsSet">
 					<name>militia</name>
 					<node Class="QuestNode_Sequence">
@@ -139,10 +183,11 @@
 
 				<li Class="QuestNode_Set">
 					<name>raidDelayTicks</name>
-					<value>$(roundToTicksRough(randInt(1800, 2400)))</value>
+					<value>$(roundToTicksRough(randInt(4500, 5500)))</value>
 				</li>
 				<li Class="QuestNode_Delay">
 					<delayTicks>$raidDelayTicks</delayTicks>
+					<inSignalDisable>HandOver</inSignalDisable>
 					<node Class="QuestNode_SubScript">
 						<def>Util_Raid</def>
 						<prefix>raid</prefix>
@@ -161,10 +206,25 @@
 
 				<li Class="QuestNode_Delay">
 					<delayTicks>$($raidDelayTicks+600)</delayTicks>
+					<inSignalDisable>HandOver</inSignalDisable>
 					<node Class="QuestNode_End" />
 				</li>
 			</nodes>
 		</root>
 	</QuestScriptDef>
+
+	<ThingSetMakerDef>
+		<defName>MGC_SlaverPayment</defName>
+		<root Class="ThingSetMaker_StackCount">
+			<fixedParams>
+				<filter>
+					<thingDefs>
+						<li>Silver</li>
+					</thingDefs>
+				</filter>
+				<countRange>500~900</countRange>
+			</fixedParams>
+		</root>
+	</ThingSetMakerDef>
 
 </Defs>
