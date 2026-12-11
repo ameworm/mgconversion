@@ -70,7 +70,7 @@
 		<labelFemale>woman in black</labelFemale>
 		<labelPlural>women in black</labelPlural>
 		<race>Human</race>
-		<defaultFactionDef>OutlanderCivil</defaultFactionDef>
+		<defaultFactionDef>MGC_Keening</defaultFactionDef>
 		<combatPower>55</combatPower>
 		<minGenerationAge>20</minGenerationAge>
 		<maxGenerationAge>70</maxGenerationAge>
@@ -136,5 +136,10 @@
 				<range>8~16</range>
 			</li>
 		</skills>
+		<modExtensions>
+			<li Class="MGConversion.FactionIdeoExtension">
+				<faction>MGC_Keening</faction>
+			</li>
+		</modExtensions>
 	</PawnKindDef>
 </Defs>

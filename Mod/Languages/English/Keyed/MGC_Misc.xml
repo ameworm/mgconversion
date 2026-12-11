@@ -29,4 +29,5 @@
 	<MGC_WarTaxIgnored>You ignored the demand from {0}. They're counting that as a no. {1} more and it's war.</MGC_WarTaxIgnored>
 	<MGC_WarTaxWarLabel>War declared</MGC_WarTaxWarLabel>
 	<MGC_WarTaxWarText>{0} is done asking. They've declared war on your colony.</MGC_WarTaxWarText>
+	<MGC_BansheeWail>{0} let out a death wail as she fell.</MGC_BansheeWail>
 </LanguageData>

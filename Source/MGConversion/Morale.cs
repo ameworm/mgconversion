@@ -49,6 +49,41 @@ namespace MGConversion
         }
     }
 
+    // put on a faction: combat groups always get at least one of these per perPawns soldiers
+    public class SquadLeaderExtension : DefModExtension
+    {
+        public PawnKindDef leaderKind;
+        public int perPawns = 8;
+        public int minGroupSize = 3;
+    }
+
+    [HarmonyPatch(typeof(PawnGroupMakerUtility), nameof(PawnGroupMakerUtility.GeneratePawns))]
+    public static class Patch_SquadLeaders
+    {
+        static void Postfix(PawnGroupMakerParms parms, ref IEnumerable<Pawn> __result)
+        {
+            SquadLeaderExtension ext = parms?.faction?.def?.GetModExtension<SquadLeaderExtension>();
+            if (ext?.leaderKind == null || parms.groupKind != PawnGroupKindDefOf.Combat)
+                return;
+            List<Pawn> pawns = __result.ToList();
+            __result = pawns;
+            if (pawns.Count < ext.minGroupSize)
+                return;
+            int want = 1 + pawns.Count / (ext.perPawns + 1);
+            int have = pawns.Count(p => p.kindDef == ext.leaderKind);
+            // swap the cheapest grunts so the raid stays about the same size
+            List<Pawn> grunts = pawns.Where(p => p.kindDef != ext.leaderKind && p.kindDef.GetModExtension<OfficerExtension>() == null)
+                .OrderBy(p => p.kindDef.combatPower).ToList();
+            for (int i = 0; have < want && i < grunts.Count; i++, have++)
+            {
+                Pawn old = grunts[i];
+                Pawn leader = PawnGenerator.GeneratePawn(new PawnGenerationRequest(ext.leaderKind, parms.faction, PawnGenerationContext.NonPlayer, tile: parms.tile, mustBeCapableOfViolence: true, inhabitant: parms.inhabitants));
+                pawns[pawns.IndexOf(old)] = leader;
+                Find.WorldPawns.PassToWorld(old, RimWorld.Planet.PawnDiscardDecideMode.Discard);
+            }
+        }
+    }
+
     [HarmonyPatch(typeof(Pawn_HealthTracker), "MakeDowned")]
     public static class Patch_OfficerDowned
     {

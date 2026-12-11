@@ -19,6 +19,11 @@
 				<color>(68, 74, 44)</color>
 			</li>
 		</specificApparelRequirements>
+		<modExtensions>
+			<li Class="MGConversion.FactionIdeoExtension">
+				<faction>MGC_IronCollar</faction>
+			</li>
+		</modExtensions>
 	</PawnKindDef>
 
 	<QuestScriptDef>

@@ -28,6 +28,7 @@
 				<nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
 				<workerClass>MGConversion.PawnRenderNodeWorker_RaceEars</workerClass>
 				<texPath>Things/Pawn/BodyParts/Doggirl/Ears</texPath>
+				<drawSize>(1.2, 1.2)</drawSize>
 				<parentTagDef>Head</parentTagDef>
 				<skipFlag>Hair</skipFlag>
 				<rotDrawMode>Fresh, Rotting</rotDrawMode>

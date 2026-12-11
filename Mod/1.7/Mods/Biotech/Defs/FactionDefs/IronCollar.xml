@@ -83,6 +83,12 @@ They buy and sell slaves like anything else, and they don't see what the fuss is
 				</options>
 			</li>
 		</pawnGroupMakers>
+		<modExtensions>
+			<li Class="MGConversion.SquadLeaderExtension">
+				<leaderKind>MGC_CollarSergeant</leaderKind>
+				<perPawns>8</perPawns>
+			</li>
+		</modExtensions>
 	</FactionDef>
 
 	<ThingDef ParentName="ApparelMakeableBase">

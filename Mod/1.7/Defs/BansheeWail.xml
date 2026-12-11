@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<HediffDef>
+		<defName>MGC_RingingEars</defName>
+		<label>ringing ears</label>
+		<description>Heard a banshee's death wail up close. Everything sounds far away and it's hard to focus.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<isBad>true</isBad>
+		<defaultLabelColor>(0.78, 0.80, 0.88)</defaultLabelColor>
+		<comps>
+			<li Class="HediffCompProperties_Disappears">
+				<disappearsAfterTicks>1500~2500</disappearsAfterTicks>
+				<showRemainingTime>true</showRemainingTime>
+			</li>
+		</comps>
+		<stages>
+			<li>
+				<capMods>
+					<li>
+						<capacity>Hearing</capacity>
+						<offset>-0.5</offset>
+					</li>
+				</capMods>
+				<statFactors>
+					<AimingDelayFactor>1.25</AimingDelayFactor>
+					<ShootingAccuracyPawn>0.8</ShootingAccuracyPawn>
+				</statFactors>
+			</li>
+		</stages>
+	</HediffDef>
+
+	<ThoughtDef>
+		<defName>MGC_KilledBanshee</defName>
+		<durationDays>4</durationDays>
+		<stackLimit>1</stackLimit>
+		<stages>
+			<li>
+				<label>killed a banshee</label>
+				<description>Her scream is still in my head. I keep hearing it whenever it gets quiet.</description>
+				<baseMoodEffect>-8</baseMoodEffect>
+			</li>
+		</stages>
+	</ThoughtDef>
+
+	<ThoughtDef>
+		<defName>MGC_HeardBansheeWail</defName>
+		<durationDays>1</durationDays>
+		<stackLimit>1</stackLimit>
+		<stages>
+			<li>
+				<label>heard a banshee's last wail</label>
+				<description>That sound is going to stay with me for a while.</description>
+				<baseMoodEffect>-3</baseMoodEffect>
+			</li>
+		</stages>
+	</ThoughtDef>
+</Defs>
