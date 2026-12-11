@@ -115,7 +115,7 @@
 
 	<BackstoryDef>
 		<defName>MGC_Banshee_LateBloomer</defName>
-		<title>late awakening</title>
+		<title>late awakener</title>
 		<titleShort>late bloomer</titleShort>
 		<description>[PAWN_nameDef] lived a whole normal life, farm, workshop, grandkids, before [PAWN_pronoun] woke up hearing things at sixty. The Keening came to get [PAWN_objective] a week later. [PAWN_pronoun] still isn't over how pale [PAWN_pronoun] got.</description>
 		<slot>Adulthood</slot>

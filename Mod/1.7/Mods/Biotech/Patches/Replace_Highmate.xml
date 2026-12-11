@@ -42,6 +42,7 @@
 				<li>Libido_High</li>
 				<li>PsychicBonding</li>
 				<li>MGC_Swimmer</li>
+				<li MayRequire="Ludeon.RimWorld.Odyssey">MGC_Angler</li>
 				<li>MGC_RaceGene_Oceana</li>
 			</genes>
 		</value>

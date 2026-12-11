@@ -17,6 +17,7 @@
 			<li>Aggression_Aggressive</li>
 			<li>MinTemp_SmallIncrease</li>
 			<li>AptitudePoor_Intellectual</li>
+			<li MayRequire="Ludeon.RimWorld.Odyssey">MGC_Angler</li>
 		</genes>
 		<modExtensions>
 			<li Class="BigAndSmall.XenotypeExtension">

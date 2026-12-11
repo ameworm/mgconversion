@@ -1,0 +1,1208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<BackstoryDef>
+		<defName>MGC_Isopod_HatchedInTheDark</defName>
+		<title>trench hatchling</title>
+		<titleShort>hatchling</titleShort>
+		<description>[PAWN_nameDef] grew up at the bottom of a deep sea trench where no light ever reached. The first time [PAWN_pronoun] saw a sunrise [PAWN_pronoun] cried, and not in a good way.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Mining>3</Mining>
+			<Crafting>2</Crafting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_TidePoolKid</defName>
+		<title>tide pool kid</title>
+		<titleShort>tide pooler</titleShort>
+		<description>[PAWN_nameDef] spent [PAWN_possessive] whole childhood in the tide pools with the oceana kids, catching crabs and getting pinched by them.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Animals>3</Animals>
+			<Social>2</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_WreckPicker</defName>
+		<title>wreck picker</title>
+		<titleShort>picker</titleShort>
+		<description>[PAWN_nameDef] poked around sunken shipwrecks for anything shiny. [PAWN_pronoun] had a whole pile of junk, and knew exactly what every piece was.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Crafting>3</Crafting>
+			<Intellectual>2</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_LittleGuard</defName>
+		<title>little guard</title>
+		<titleShort>little guard</titleShort>
+		<description>[PAWN_nameDef] followed the reef guards around everywhere until they gave up and gave [PAWN_objective] a tiny spear of [PAWN_possessive] own.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Melee>3</Melee>
+			<Construction>2</Construction>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_SleepyHatchling</defName>
+		<title>sleepy hatchling</title>
+		<titleShort>sleepyhead</titleShort>
+		<description>[PAWN_nameDef] slept through [PAWN_possessive] own hatching day party. And the next one. And honestly most of [PAWN_possessive] childhood.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Cooking>2</Cooking>
+			<Social>-1</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_ReefGuard</defName>
+		<title>reef guard</title>
+		<titleShort>reef guard</titleShort>
+		<description>[PAWN_nameDef] stood guard on the reef wall for years. Nothing ever got past, mostly because nothing could move [PAWN_objective].</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>5</Melee>
+			<Construction>3</Construction>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_NetMender</defName>
+		<title>net mender</title>
+		<titleShort>mender</titleShort>
+		<description>[PAWN_nameDef] fixed the village's fishing nets every single day. [PAWN_pronoun] got so good at it [PAWN_pronoun] could do it in the dark, which [PAWN_pronoun] usually did.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Crafting>5</Crafting>
+			<Animals>3</Animals>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_WreckDiver</defName>
+		<title>wreck diver</title>
+		<titleShort>diver</titleShort>
+		<description>[PAWN_nameDef] salvaged shipwrecks off the coast and sold whatever [PAWN_pronoun] dragged up to passing traders. Most of it was junk. Some of it was very good junk.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Crafting>4</Crafting>
+			<Mining>4</Mining>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_HarpoonHunter</defName>
+		<title>harpoon hunter</title>
+		<titleShort>harpooner</titleShort>
+		<description>[PAWN_nameDef] hunted big fish at night with a harpoon. [PAWN_pronoun] can see fine down in the dark, and they can't.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>5</Shooting>
+			<Animals>3</Animals>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_BottomFeederCook</defName>
+		<title>bottom feeder cook</title>
+		<titleShort>cook</titleShort>
+		<description>[PAWN_nameDef] cooked anything that sank to the sea floor. People loved [PAWN_possessive] food, as long as they didn't ask what was in it.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Cooking>5</Cooking>
+			<Animals>3</Animals>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_LighthouseKeeper</defName>
+		<title>lighthouse keeper</title>
+		<titleShort>keeper</titleShort>
+		<description>[PAWN_nameDef] hates the sun and loves the night, so keeping a lighthouse was the perfect job. [PAWN_pronoun] slept all day and read all night.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Construction>4</Construction>
+			<Intellectual>4</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_PearlFarmer</defName>
+		<title>pearl farmer</title>
+		<titleShort>pearl farmer</titleShort>
+		<description>[PAWN_nameDef] grew oysters on the sea floor and sold the pearls to the sea folk traders. [PAWN_pronoun] had a good eye for the pretty ones.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Animals>4</Animals>
+			<Artistic>4</Artistic>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_SeaWallBuilder</defName>
+		<title>sea wall builder</title>
+		<titleShort>wall builder</titleShort>
+		<description>[PAWN_nameDef] built the big stone sea walls that keep storms out of the village. [PAWN_pronoun] hauled most of the stones by hand, very slowly.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Construction>5</Construction>
+			<Mining>4</Mining>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_MilitiaShieldTrainer</defName>
+		<title>militia shield trainer</title>
+		<titleShort>trainer</titleShort>
+		<description>The free porcelain militia hired [PAWN_nameDef] to teach their runaways how to take a hit. Mostly that meant hitting [PAWN_objective], a lot.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>5</Melee>
+			<Social>3</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_HarpyPostAnchor</defName>
+		<title>harpy post anchor</title>
+		<titleShort>anchor</titleShort>
+		<description>The harpy post paid [PAWN_nameDef] to sit on their parcels during storms so they wouldn't blow away. It was the best job [PAWN_pronoun] ever had.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>3</Social>
+			<Construction>2</Construction>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_AteTheContraband</defName>
+		<title>customs guard</title>
+		<titleShort>ex customs</titleShort>
+		<description>[PAWN_nameDef] worked customs at a port, and one day [PAWN_pronoun] ate a whole crate of confiscated drugs, because [PAWN_pronoun] eats anything. [PAWN_pronoun] got fired, after a very long nap.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>4</Intellectual>
+			<Social>3</Social>
+		</skillGains>
+		<forcedTraits>
+			<DrugDesire>1</DrugDesire>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_SunburntDeserter</defName>
+		<title>sunburnt deserter</title>
+		<titleShort>deserter</titleShort>
+		<description>[PAWN_nameDef] signed up with an outlander army. A week later they marched through a desert in full sun. [PAWN_pronoun] deserted that night and never looked back.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>4</Shooting>
+			<Construction>3</Construction>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_BeachRock</defName>
+		<title>accidental landmark</title>
+		<titleShort>landmark</titleShort>
+		<description>[PAWN_nameDef] took a nap on a beach that lasted a month. When [PAWN_pronoun] woke up, a colony had built a wall around [PAWN_objective] because they thought [PAWN_pronoun] was a boulder.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Construction>3</Construction>
+			<Social>-1</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_SingersBodyguard</defName>
+		<title>singer's bodyguard</title>
+		<titleShort>bodyguard</titleShort>
+		<description>[PAWN_nameDef] guarded a famous oceana singer on tour for years and took every hit meant for her. She was [PAWN_nameDef]'s first love. When the tour ended, so did they.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>5</Melee>
+			<Social>3</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_NightMarketGuard</defName>
+		<title>night market guard</title>
+		<titleShort>market guard</titleShort>
+		<description>[PAWN_nameDef] guarded the sea folk night market. Once the sun was down [PAWN_pronoun] could see every pickpocket in the place, and [PAWN_pronoun] was very hard to run past.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>5</Melee>
+			<Intellectual>3</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_Beached</defName>
+		<title>beached foundling</title>
+		<titleShort>foundling</titleShort>
+		<description>[PAWN_nameDef] washed up on a beach as a baby after a big storm. A family of outlander fishers found [PAWN_objective] in the seaweed and raised [PAWN_objective] like one of their own.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Social>3</Social>
+			<Cooking>2</Cooking>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_CaveKid</defName>
+		<title>cave kid</title>
+		<titleShort>cave kid</titleShort>
+		<description>[PAWN_nameDef]'s family moved into the caves along the coast to get away from the sun. [PAWN_pronoun] spent [PAWN_possessive] childhood digging new rooms and making things to put in them.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Mining>3</Mining>
+			<Crafting>2</Crafting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_RanchFoster</defName>
+		<title>ranch foster</title>
+		<titleShort>foster kid</titleShort>
+		<description>[PAWN_nameDef] lived with the cow girl ranchers for a few years. [PAWN_pronoun] and the rancher's daughter were the two slowest kids in the valley, and spent most afternoons napping in the hay together.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Animals>3</Animals>
+			<Plants>2</Plants>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_FirstMolt</defName>
+		<title>shell carver</title>
+		<titleShort>carver</titleShort>
+		<description>When [PAWN_nameDef] shed [PAWN_possessive] first shell, the land kids made fun of [PAWN_objective] for it. So [PAWN_pronoun] started carving little things out of the old shells, and soon everyone wanted one.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Crafting>3</Crafting>
+			<Artistic>2</Artistic>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_SalvageYardKid</defName>
+		<title>salvage yard kid</title>
+		<titleShort>yard kid</titleShort>
+		<description>[PAWN_nameDef] grew up in a scrapyard on the coast, sorting junk and building forts out of whatever washed in.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Crafting>3</Crafting>
+			<Construction>2</Construction>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_NightSchool</defName>
+		<title>night student</title>
+		<titleShort>student</titleShort>
+		<description>[PAWN_nameDef] only ever went to school at night. The teacher was a sleepy old harpy, and they both nodded off a lot, but [PAWN_pronoun] learned to read anyway.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Intellectual>3</Intellectual>
+			<Social>2</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_BigHat</defName>
+		<title>straw hat kid</title>
+		<titleShort>hat kid</titleShort>
+		<description>[PAWN_nameDef] wore a giant straw hat everywhere [PAWN_pronoun] went to keep the sun off. For years nobody in town actually saw [PAWN_possessive] face.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Social>2</Social>
+			<Crafting>2</Crafting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_RolledDownTheHill</defName>
+		<title>little roller</title>
+		<titleShort>roller</titleShort>
+		<description>[PAWN_nameDef] curled up into a ball for fun, rolled down a big hill and ended up in the middle of a goblin camp. The goblins kept [PAWN_objective] for a week, and taught [PAWN_objective] some very rude words.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Melee>3</Melee>
+			<Social>2</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_RiverFerry</defName>
+		<title>ferrywoman</title>
+		<titleShort>ferrywoman</titleShort>
+		<description>[PAWN_nameDef] ran a ferry across a wide river. It was the slowest ferry anyone had ever seen, but in all those years it never sank once.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Construction>4</Construction>
+			<Social>4</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_NightShiftMiner</defName>
+		<title>night shift miner</title>
+		<titleShort>miner</titleShort>
+		<description>[PAWN_nameDef] worked the mines on the night shift. No sun, nobody around, and [PAWN_pronoun] could see down there better than the miners with lamps.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Mining>7</Mining>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_IceHouseKeeper</defName>
+		<title>ice house keeper</title>
+		<titleShort>ice keeper</titleShort>
+		<description>[PAWN_nameDef] ran the town ice house, keeping food frozen all year round. The cold never bothered [PAWN_objective], so [PAWN_pronoun] basically lived in there.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Cooking>4</Cooking>
+			<Construction>4</Construction>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_VigilNightWatch</defName>
+		<title>vigil night watch</title>
+		<titleShort>night watch</titleShort>
+		<description>The red vigil put [PAWN_nameDef] on night watch, since [PAWN_pronoun] can see in the dark. [PAWN_pronoun] spotted plenty of things out there [PAWN_pronoun] would rather not have.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>5</Shooting>
+			<Intellectual>3</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_SilkWarehouseGuard</defName>
+		<title>silk warehouse guard</title>
+		<titleShort>guard</titleShort>
+		<description>[PAWN_nameDef] guarded a silk syndicate warehouse for years. The spiders liked [PAWN_objective] because [PAWN_pronoun] never stole a single thread.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>5</Melee>
+			<Crafting>3</Crafting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_MoonlightFarmer</defName>
+		<title>moonlight farmer</title>
+		<titleShort>farmer</titleShort>
+		<description>[PAWN_nameDef] only ever worked [PAWN_possessive] fields at night. The neighbours never saw [PAWN_objective] and figured the crops just grew by themselves.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Plants>5</Plants>
+			<Animals>3</Animals>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_WolfkinRaidShield</defName>
+		<title>wolfkin raid shield</title>
+		<titleShort>raid shield</titleShort>
+		<description>Wolfkin pirates paid [PAWN_nameDef] to walk in front of them during raids and soak up the bullets. It took [PAWN_objective] a pretty long time to notice they were the bad guys.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>4</Melee>
+			<Shooting>3</Shooting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_JunkShopOwner</defName>
+		<title>junk shop owner</title>
+		<titleShort>shopkeeper</titleShort>
+		<description>[PAWN_nameDef] ran a little shop full of things [PAWN_pronoun] found on the beach. Most of it was junk, but [PAWN_pronoun] could sell anything to anyone.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>5</Social>
+			<Crafting>3</Crafting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_GarbageDisposal</defName>
+		<title>garbage eater</title>
+		<titleShort>garbage eater</titleShort>
+		<description>An outlander town paid [PAWN_nameDef] to eat their garbage. [PAWN_pronoun] would have done it for free, honestly. It was the dream job.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Cooking>3</Cooking>
+			<Social>2</Social>
+		</skillGains>
+		<forcedTraits>
+			<Gourmand>0</Gourmand>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_SleepStudy</defName>
+		<title>sleep test subject</title>
+		<titleShort>test subject</titleShort>
+		<description>A team of glitterworld researchers paid [PAWN_nameDef] to sleep for science. [PAWN_pronoun] was the best test subject they ever had, and [PAWN_pronoun] picked up a lot just from listening to them talk.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>4</Intellectual>
+			<Medicine>3</Medicine>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_MissedTheBoat</defName>
+		<title>stranded villager</title>
+		<titleShort>stranded</titleShort>
+		<description>[PAWN_nameDef] dozed off on the docks, and [PAWN_possessive] whole village sailed off without [PAWN_objective]. [PAWN_pronoun] waited for years and never found them again.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Construction>4</Construction>
+			<Social>3</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_HarpysSweetheart</defName>
+		<title>harpy's sweetheart</title>
+		<titleShort>sweetheart</titleShort>
+		<description>[PAWN_nameDef] fell hard for the harpy courier who flew by every week, and for a while she stayed a lot longer than her deliveries needed. Then the harpy post moved her to a new route.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>4</Social>
+			<Artistic>4</Artistic>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_SparringDummy</defName>
+		<title>sparring dummy</title>
+		<titleShort>dummy</titleShort>
+		<description>The older kids in [PAWN_nameDef]'s village practised their punches on [PAWN_possessive] shell. Honestly, [PAWN_pronoun] never really noticed.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Melee>3</Melee>
+			<Social>2</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_SiegeBaby</defName>
+		<title>siege baby</title>
+		<titleShort>siege baby</titleShort>
+		<description>[PAWN_nameDef] was born in the middle of a siege. The mortars went off day and night for months, and [PAWN_pronoun] slept through every single one.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Shooting>2</Shooting>
+			<Construction>3</Construction>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_BarracksKid</defName>
+		<title>barracks kid</title>
+		<titleShort>barracks kid</titleShort>
+		<description>[PAWN_nameDef] grew up in the guard barracks, polishing armour for the guards and stealing their rations when they weren't looking.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Crafting>3</Crafting>
+			<Melee>2</Melee>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_TheFort</defName>
+		<title>living fort</title>
+		<titleShort>fort</titleShort>
+		<description>When [PAWN_nameDef] played war with the feral cat kittens, [PAWN_pronoun] always got to be the fort, because [PAWN_pronoun] wouldn't move. [PAWN_pronoun] won every game.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Melee>3</Melee>
+			<Social>2</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_CaravanGuard</defName>
+		<title>caravan guard</title>
+		<titleShort>caravan guard</titleShort>
+		<description>[PAWN_nameDef] walked next to sea folk trade caravans for ten years. Bandits tried their luck now and then. Nobody ever tried twice.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>4</Shooting>
+			<Social>3</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_SiegeBreaker</defName>
+		<title>siege breaker</title>
+		<titleShort>breaker</titleShort>
+		<description>[PAWN_nameDef]'s job was to walk up to enemy walls under fire and open the gates by hand. [PAWN_pronoun] was very good at it.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>5</Melee>
+			<Construction>4</Construction>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_MortarHauler</defName>
+		<title>mortar hauler</title>
+		<titleShort>hauler</titleShort>
+		<description>[PAWN_nameDef] carried shells for a mortar team, three at a time. After a while they let [PAWN_objective] fire a few too.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>4</Shooting>
+			<Construction>4</Construction>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_ShieldWall</defName>
+		<title>shield bearer</title>
+		<titleShort>shield</titleShort>
+		<description>[PAWN_nameDef] stood in the front row of the sea folk shield wall for years. Most fights ended with the enemy getting tired before [PAWN_pronoun] did.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>7</Melee>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_FieldMedic</defName>
+		<title>field medic</title>
+		<titleShort>medic</titleShort>
+		<description>[PAWN_nameDef] crawled out under fire to drag the wounded back to safety, since bullets mostly bounce off [PAWN_objective]. Then [PAWN_pronoun] patched them up.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Medicine>5</Medicine>
+			<Melee>3</Melee>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_Sellsword</defName>
+		<title>sellsword</title>
+		<titleShort>sellsword</titleShort>
+		<description>[PAWN_nameDef] hired out to any outlander town that needed muscle. [PAWN_pronoun] was cheap, slow and extremely hard to kill.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>4</Shooting>
+			<Melee>4</Melee>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_MilitiaSergeant</defName>
+		<title>militia sergeant</title>
+		<titleShort>sergeant</titleShort>
+		<description>[PAWN_nameDef] trained an outlander town's militia. It was slow going, but by the end most of them could at least hold a rifle the right way round.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>4</Shooting>
+			<Social>4</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_MechBreaker</defName>
+		<title>mech breaker</title>
+		<titleShort>mech breaker</titleShort>
+		<description>[PAWN_nameDef] hunted lone mechanoids for scrap with a really big hammer. [PAWN_pronoun] sold the parts to anyone who could use them.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>5</Melee>
+			<Crafting>3</Crafting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_TrenchDigger</defName>
+		<title>trench digger</title>
+		<titleShort>digger</titleShort>
+		<description>[PAWN_nameDef] dug the trenches in a long, ugly war. Pretty much all of them.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Construction>5</Construction>
+			<Mining>4</Mining>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_KeeningEscort</defName>
+		<title>keening escort</title>
+		<titleShort>escort</titleShort>
+		<description>A banshee once hired [PAWN_nameDef] to walk her across a warzone so she could reach her dying kin in time. They made it. After that, the Keening called on [PAWN_objective] a lot.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>4</Melee>
+			<Medicine>4</Medicine>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_PatientSniper</defName>
+		<title>patient sniper</title>
+		<titleShort>sniper</titleShort>
+		<description>[PAWN_nameDef] could lie perfectly still for three days straight, which it turns out makes a great sniper.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>7</Shooting>
+		</skillGains>
+		<forcedTraits>
+			<ShootingAccuracy>1</ShootingAccuracy>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_DisgracedGunner</defName>
+		<title>disgraced gunner</title>
+		<titleShort>gunner</titleShort>
+		<description>During a night fight [PAWN_nameDef] shot [PAWN_possessive] own captain. The captain lived, but [PAWN_nameDef] didn't stick around to find out if [PAWN_pronoun] was forgiven.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>4</Shooting>
+			<Medicine>3</Medicine>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_ChargeLeader</defName>
+		<title>charge leader</title>
+		<titleShort>charge leader</titleShort>
+		<description>[PAWN_nameDef] led a charge so slow that the enemy had time to pack up and leave before [PAWN_pronoun] got there. It counted as a win.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>4</Melee>
+			<Social>4</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_FrostfurAuxiliary</defName>
+		<title>frostfur auxiliary</title>
+		<titleShort>auxiliary</titleShort>
+		<description>[PAWN_nameDef] fought alongside the frostfur clans for one long winter. [PAWN_pronoun] was the only one in the whole unit who didn't need a coat.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>4</Melee>
+			<Shooting>4</Shooting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_WarPoet</defName>
+		<title>war poet</title>
+		<titleShort>poet</titleShort>
+		<description>[PAWN_nameDef] shared a foxhole with a fennec sharpshooter for a whole war. They wrote each other poems between the shooting. Then the war ended, and they went their separate ways.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>4</Shooting>
+			<Artistic>4</Artistic>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_BombTech</defName>
+		<title>bomb tech</title>
+		<titleShort>bomb tech</titleShort>
+		<description>[PAWN_nameDef] disarmed traps and bombs for a mercenary company. When one went off anyway, [PAWN_possessive] shell took most of it.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Crafting>4</Crafting>
+			<Intellectual>4</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_LureChaser</defName>
+		<title>lure chaser</title>
+		<titleShort>chaser</titleShort>
+		<description>As a kid [PAWN_nameDef] loved following the little glowing lights out into the deep. One of them turned out to have a very big mouth behind it. [PAWN_pronoun] still follows them, just more carefully.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Animals>3</Animals>
+			<Intellectual>2</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_RuinCrawler</defName>
+		<title>ruin crawler</title>
+		<titleShort>crawler</titleShort>
+		<description>There was a sunken ancient city near [PAWN_nameDef]'s village, and [PAWN_pronoun] spent [PAWN_possessive] childhood crawling around in it in total darkness, just for fun.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Intellectual>3</Intellectual>
+			<Mining>2</Mining>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_WhaleFallKid</defName>
+		<title>whale fall kid</title>
+		<titleShort>whale kid</titleShort>
+		<description>When a whale dies it sinks to the sea floor and feeds everything around it for years. [PAWN_nameDef]'s family lived off one for most of [PAWN_possessive] childhood.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Cooking>3</Cooking>
+			<Animals>2</Animals>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_RuinCartographer</defName>
+		<title>ruin cartographer</title>
+		<titleShort>cartographer</titleShort>
+		<description>[PAWN_nameDef] mapped the sunken ancient cities on the sea floor, ones nobody else could see well enough to draw. [PAWN_possessive] maps sold for a lot.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>5</Intellectual>
+			<Artistic>4</Artistic>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_VentMiner</defName>
+		<title>vent miner</title>
+		<titleShort>vent miner</titleShort>
+		<description>[PAWN_nameDef] mined metals from around the hot vents on the sea floor. The heat was rough, but the metal was worth it.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Mining>5</Mining>
+			<Crafting>4</Crafting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_VaultCracker</defName>
+		<title>vault cracker</title>
+		<titleShort>cracker</titleShort>
+		<description>[PAWN_nameDef] cracked open sealed ancient vaults on the sea floor for anyone who would pay. Most of them were empty. Some of them weren't.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Crafting>5</Crafting>
+			<Intellectual>4</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_SonarTech</defName>
+		<title>sonar tech</title>
+		<titleShort>sonar tech</titleShort>
+		<description>[PAWN_nameDef] ran the sonar on a deep sea research sub. [PAWN_pronoun] heard a lot of things down there that weren't on any chart.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>5</Intellectual>
+			<Shooting>3</Shooting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_ResearchDiver</defName>
+		<title>research diver</title>
+		<titleShort>diver</titleShort>
+		<description>A glitterworld research ship hired [PAWN_nameDef] to dive deeper than their machines could go and bring back samples. [PAWN_pronoun] picked up a lot of science along the way.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>5</Intellectual>
+			<Medicine>3</Medicine>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_GlowFarmer</defName>
+		<title>glow farmer</title>
+		<titleShort>glow farmer</titleShort>
+		<description>[PAWN_nameDef] grew glowing algae in jars and sold them as lamps. They were pretty, they never ran out, and they smelled a bit.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Plants>4</Plants>
+			<Artistic>4</Artistic>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_PressureMedic</defName>
+		<title>pressure medic</title>
+		<titleShort>medic</titleShort>
+		<description>[PAWN_nameDef] treated divers who came up too fast and got sick from it. [PAWN_pronoun] saw a lot of them, and saved most.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Medicine>7</Medicine>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_LeviathanWatcher</defName>
+		<title>leviathan watcher</title>
+		<titleShort>watcher</titleShort>
+		<description>Once a year, something huge passes under [PAWN_nameDef]'s village. [PAWN_pronoun] watched for it every year and wrote down everything [PAWN_pronoun] saw. Nobody believes [PAWN_objective].</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>4</Intellectual>
+			<Animals>4</Animals>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_StormBellRinger</defName>
+		<title>storm bell ringer</title>
+		<titleShort>bell ringer</titleShort>
+		<description>[PAWN_nameDef] rang the old bell on the pier whenever a storm was coming. [PAWN_pronoun] was never wrong once, and never explained how [PAWN_pronoun] knew.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Construction>4</Construction>
+			<Social>4</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_TideReader</defName>
+		<title>tide reader</title>
+		<titleShort>tide reader</titleShort>
+		<description>[PAWN_nameDef] read the tides for the lunar court. The moon rabbits care a lot about anything to do with the moon, and they paid well for it.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>5</Intellectual>
+			<Social>3</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_CovenDiver</defName>
+		<title>coven diver</title>
+		<titleShort>diver</titleShort>
+		<description>[PAWN_nameDef] dove for strange deep sea ingredients for a coven of witches. [PAWN_pronoun] learned what most of them do, and decided not to ask about the rest.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Medicine>4</Medicine>
+			<Animals>4</Animals>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_SealBreaker</defName>
+		<title>seal breaker</title>
+		<titleShort>seal breaker</titleShort>
+		<description>[PAWN_nameDef] opened something that was sealed up in a sunken ruin. The village moved away soon after. Nobody says why.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Mining>5</Mining>
+			<Intellectual>3</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_LostDiver</defName>
+		<title>lost diver</title>
+		<titleShort>lost diver</titleShort>
+		<description>[PAWN_nameDef] went too deep once and came back up weeks later with no memory of where [PAWN_pronoun] had been. [PAWN_pronoun] came back a lot tougher, and a little bit slower.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>5</Melee>
+			<Intellectual>-1</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_EelWrangler</defName>
+		<title>eel wrangler</title>
+		<titleShort>wrangler</titleShort>
+		<description>[PAWN_nameDef] wrangled electric eels for a small power station. [PAWN_pronoun] learned a lot about electricity the hard way. [PAWN_possessive] hair never went flat again.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Animals>5</Animals>
+			<Intellectual>3</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_LampHolder</defName>
+		<title>lamp holder</title>
+		<titleShort>lamp holder</titleShort>
+		<description>[PAWN_nameDef] sat on the sea floor with a lamp on [PAWN_possessive] head so the village could lure fish into the nets. It was easy work, and [PAWN_pronoun] made a lot of fish friends.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Animals>4</Animals>
+			<Social>3</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_ListeningPostOperator</defName>
+		<title>listening post operator</title>
+		<titleShort>operator</titleShort>
+		<description>[PAWN_nameDef] spent years alone at a listening post on the sea floor. Every night [PAWN_pronoun] sang over the radio with an oceana at the next post along. Then [PAWN_possessive] post shut down, and that was that.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>4</Intellectual>
+			<Social>4</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Isopod_TrenchHermit</defName>
+		<title>trench hermit</title>
+		<titleShort>hermit</titleShort>
+		<description>[PAWN_nameDef] lived alone at the bottom of the deepest trench for ten years. [PAWN_pronoun] came back up knowing a whole lot about very little.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>5</Intellectual>
+			<Crafting>3</Crafting>
+			<Social>-2</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_IsopodAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+</Defs>

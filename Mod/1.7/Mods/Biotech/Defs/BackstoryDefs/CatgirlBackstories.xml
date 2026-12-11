@@ -1,0 +1,1244 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<BackstoryDef>
+		<defName>MGC_Catgirl_KittenOfThePride</defName>
+		<title>kitten of the pride</title>
+		<titleShort>kitten</titleShort>
+		<description>[PAWN_nameDef] grew up in a big noisy pride, wrestling [PAWN_possessive] sisters and chasing lizards around camp. Whenever [PAWN_pronoun] wandered too far, somebody picked [PAWN_objective] up by the scruff and carried [PAWN_objective] back.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Melee>3</Melee>
+			<Animals>2</Animals>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_RanchStray</defName>
+		<title>ranch stray</title>
+		<titleShort>stray</titleShort>
+		<description>The cow girl ranchers found [PAWN_nameDef] in a hay barn, half starved and hissing at everyone. They raised [PAWN_objective] on fresh milk and farm chores, and [PAWN_pronoun] came out a lot calmer than most cats.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Plants>3</Plants>
+			<Animals>2</Animals>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_LostKitten</defName>
+		<title>lost kitten</title>
+		<titleShort>lost</titleShort>
+		<description>[PAWN_nameDef] wandered off from [PAWN_possessive] pride as a kitten and never found the way back. [PAWN_pronoun] grew up alone in the brush, eating whatever [PAWN_pronoun] could catch, and didn't see a piece of clothing until [PAWN_pronoun] was grown.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Melee>3</Melee>
+			<Animals>3</Animals>
+			<Social>-2</Social>
+		</skillGains>
+		<forcedTraits>
+			<Nudist>0</Nudist>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_CatgirlChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_ShippedByAccident</defName>
+		<title>crate kitten</title>
+		<titleShort>crate kitten</titleShort>
+		<description>[PAWN_nameDef] fell asleep in a trade crate and woke up three weeks later in a frostfur camp. The foxes and hares fussed over [PAWN_objective] all winter, then shipped [PAWN_objective] back home with a little knitted hat on.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Animals>2</Animals>
+			<Crafting>2</Crafting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_Runt</defName>
+		<title>runt of the litter</title>
+		<titleShort>runt</titleShort>
+		<description>[PAWN_nameDef] was the smallest of [PAWN_possessive] litter and always the last one to the food. So [PAWN_pronoun] stopped waiting, got quick, and learned to grab [PAWN_possessive] share before anyone noticed.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Melee>2</Melee>
+			<Cooking>2</Cooking>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_FishThief</defName>
+		<title>fish thief</title>
+		<titleShort>thief</titleShort>
+		<description>[PAWN_nameDef] spent [PAWN_possessive] whole childhood raiding the pride's fish drying racks. [PAWN_pronoun] got caught all the time. [PAWN_pronoun] never once cared.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Animals>3</Animals>
+			<Melee>1</Melee>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_SeaFolkFoundling</defName>
+		<title>sea folk foundling</title>
+		<titleShort>foundling</titleShort>
+		<description>[PAWN_nameDef] washed up on a beach as a kitten and got taken in by isopods from the sea folk. [PAWN_pronoun] still hates getting wet, but [PAWN_pronoun] knows boats, nets and knots better than any cat alive.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Animals>2</Animals>
+			<Crafting>3</Crafting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_RaidersOrphan</defName>
+		<title>raider's orphan</title>
+		<titleShort>orphan</titleShort>
+		<description>Pirates hit [PAWN_nameDef]'s camp when [PAWN_pronoun] was little. [PAWN_pronoun] grew up in the burned out ruins, scrapping with other strays for every bite of food.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Melee>3</Melee>
+			<Shooting>2</Shooting>
+			<Social>-2</Social>
+		</skillGains>
+		<forcedTraits>
+			<Nerves>-2</Nerves>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_CatgirlChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_CurtainClimber</defName>
+		<title>curtain climber</title>
+		<titleShort>climber</titleShort>
+		<description>[PAWN_nameDef] climbed everything in camp. Tents, totems, drying racks, the shaman once. [PAWN_pronoun] got stuck on top of things a lot more often than [PAWN_pronoun] managed to get down.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Construction>3</Construction>
+		</skillGains>
+		<forcedTraits>
+			<SpeedOffset>1</SpeedOffset>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_CatgirlChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_DuskHunter</defName>
+		<title>dusk hunter</title>
+		<titleShort>hunter</titleShort>
+		<description>[PAWN_nameDef] hunts the way cats are meant to, at dawn and dusk when the prey can't see well. [PAWN_pronoun] spends the middle of the day asleep and gets cranky if anyone wakes [PAWN_objective].</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>4</Shooting>
+			<Melee>3</Melee>
+		</skillGains>
+		<forcedTraits>
+			<NightOwl>0</NightOwl>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_RiverFisher</defName>
+		<title>river fisher</title>
+		<titleShort>fisher</titleShort>
+		<description>[PAWN_nameDef] fishes the warm rivers with a spear and [PAWN_possessive] bare hands. [PAWN_pronoun] figures clothes and water don't mix, so [PAWN_pronoun] stopped bothering with either one.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Animals>4</Animals>
+			<Cooking>3</Cooking>
+		</skillGains>
+		<forcedTraits>
+			<Nudist>0</Nudist>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_DenMother</defName>
+		<title>den mother</title>
+		<titleShort>den mother</titleShort>
+		<description>[PAWN_nameDef] raised half the kittens in [PAWN_possessive] pride. [PAWN_pronoun] patched up their scrapes, broke up their fights and made sure everyone got fed, even the ones who didn't deserve it.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Cooking>3</Cooking>
+			<Medicine>3</Medicine>
+			<Social>2</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_FarScout</defName>
+		<title>far scout</title>
+		<titleShort>scout</titleShort>
+		<description>[PAWN_nameDef] ranged days away from camp, scouting for game and trouble. [PAWN_pronoun] knows every watering hole for miles and can cover a lot of ground fast.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>2</Melee>
+			<Shooting>3</Shooting>
+			<Plants>2</Plants>
+		</skillGains>
+		<forcedTraits>
+			<Nudist>0</Nudist>
+			<SpeedOffset>1</SpeedOffset>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_AlleyQueen</defName>
+		<title>alley queen</title>
+		<titleShort>alley queen</titleShort>
+		<description>[PAWN_nameDef] ran the back streets of an outlander town with a gang of strays. Mostly they stole fish off sea folk caravans and fought other gangs over who got to sleep on the warm rooftops.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>4</Melee>
+			<Social>3</Social>
+		</skillGains>
+		<forcedTraits>
+			<Nimble>0</Nimble>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_TempleCat</defName>
+		<title>temple cat</title>
+		<titleShort>temple cat</titleShort>
+		<description>The lunar court kept [PAWN_nameDef] in their palace as a lucky charm, fed [PAWN_objective] off silver plates and let [PAWN_objective] nap on silk cushions. [PAWN_pronoun] got bored of it and just walked out one day.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>4</Social>
+			<Artistic>3</Artistic>
+		</skillGains>
+		<workDisables>
+			<li>ManualDumb</li>
+		</workDisables>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_WarehouseMouser</defName>
+		<title>warehouse mouser</title>
+		<titleShort>mouser</titleShort>
+		<description>[PAWN_nameDef] kept rats out of a silk syndicate warehouse in exchange for fish. [PAWN_pronoun] got friendly with the porcelain who worked there and really didn't like how the spiders treated them.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>4</Melee>
+			<Crafting>3</Crafting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_WitchsFamiliar</defName>
+		<title>witch's familiar</title>
+		<titleShort>familiar</titleShort>
+		<description>[PAWN_nameDef] spent years as a coven witch's familiar, carrying messages and keeping her company at night. [PAWN_pronoun] picked up a lot of herb lore and some things [PAWN_pronoun] can't really explain.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Medicine>3</Medicine>
+			<Intellectual>3</Intellectual>
+		</skillGains>
+		<forcedTraits>
+			<PsychicSensitivity>1</PsychicSensitivity>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_SleepingSentry</defName>
+		<title>sleeping sentry</title>
+		<titleShort>sentry</titleShort>
+		<description>[PAWN_nameDef] dozed off on watch the night raiders came. Nobody died, but the pride never let [PAWN_objective] forget it, and eventually [PAWN_pronoun] left so [PAWN_pronoun] wouldn't have to hear about it anymore.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>3</Shooting>
+			<Melee>3</Melee>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_BadGambler</defName>
+		<title>bad gambler</title>
+		<titleShort>gambler</titleShort>
+		<description>[PAWN_nameDef] lost [PAWN_possessive] whole stash of pelts betting on beetle races at a goblin market. Then [PAWN_pronoun] bet what [PAWN_pronoun] didn't have. The goblin union is still looking for [PAWN_objective].</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>4</Social>
+		</skillGains>
+		<forcedTraits>
+			<Greedy>0</Greedy>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_PitFighter</defName>
+		<title>pit fighter</title>
+		<titleShort>pit fighter</titleShort>
+		<description>A rival pride sold [PAWN_nameDef] to pirates, who threw [PAWN_objective] in the fighting pits. [PAWN_pronoun] won enough fights to get close to the gate, then won one more against the guard.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>7</Melee>
+		</skillGains>
+		<forcedTraits>
+			<Brawler>0</Brawler>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_EarBiter</defName>
+		<title>ear biter</title>
+		<titleShort>ear biter</titleShort>
+		<description>[PAWN_nameDef] got exiled for biting the chief's ear in an argument. [PAWN_pronoun] maintains it was a fair argument and that [PAWN_pronoun] was winning.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>4</Melee>
+			<Social>-2</Social>
+		</skillGains>
+		<forcedTraits>
+			<Abrasive>0</Abrasive>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_SunspotPhilosopher</defName>
+		<title>sunspot philosopher</title>
+		<titleShort>philosopher</titleShort>
+		<description>[PAWN_nameDef] napped through [PAWN_possessive] tribe's entire war, moving from sunspot to sunspot. [PAWN_pronoun] has a lot of opinions about how it was fought.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>4</Intellectual>
+			<Social>2</Social>
+		</skillGains>
+		<forcedTraits>
+			<Industriousness>-1</Industriousness>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_ShamansApprentice</defName>
+		<title>shaman's apprentice</title>
+		<titleShort>apprentice</titleShort>
+		<description>[PAWN_nameDef] was supposed to be sorting herbs for the pride's shaman. Mostly [PAWN_pronoun] napped in the herb basket, but some of it stuck anyway.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Medicine>3</Medicine>
+			<Intellectual>2</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_KeeningWitness</defName>
+		<title>keening witness</title>
+		<titleShort>witness</titleShort>
+		<description>A woman in black walked into [PAWN_nameDef]'s camp one night, sat by [PAWN_possessive] mother's bed, and somehow the fever broke. [PAWN_nameDef] followed the banshee around for a week after, until she gently sent [PAWN_objective] home.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Social>2</Social>
+			<Medicine>2</Medicine>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_WolfkinHostage</defName>
+		<title>wolfkin hostage</title>
+		<titleShort>hostage</titleShort>
+		<description>[PAWN_nameDef] was handed over to wolfkin pirates as a hostage to keep the peace. The peace didn't last, and [PAWN_pronoun] had to fight [PAWN_possessive] own way home.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Melee>3</Melee>
+			<Shooting>2</Shooting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_PotPusher</defName>
+		<title>pot pusher</title>
+		<titleShort>pusher</titleShort>
+		<description>[PAWN_nameDef] pushed every clay pot in camp off a ledge, one at a time, staring right at whoever made it. [PAWN_pronoun] ended up having to make the new ones.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Crafting>3</Crafting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_PrideTanner</defName>
+		<title>pride tanner</title>
+		<titleShort>tanner</titleShort>
+		<description>[PAWN_nameDef] scraped and cured every hide the hunters dragged back to camp. [PAWN_pronoun] is very good at it. [PAWN_pronoun] will also smell like it for the rest of [PAWN_possessive] life.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Crafting>5</Crafting>
+			<Animals>2</Animals>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_DrumKeeper</defName>
+		<title>drum keeper</title>
+		<titleShort>drummer</titleShort>
+		<description>[PAWN_nameDef] kept the pride's war drums and set the beat for the moon dances. Everyone in camp knew [PAWN_objective], and everyone had an opinion about [PAWN_possessive] tempo.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Artistic>4</Artistic>
+			<Social>3</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_SunstoneCarver</defName>
+		<title>sunstone carver</title>
+		<titleShort>carver</titleShort>
+		<description>[PAWN_nameDef] carved big flat stones that soak up heat all day and stay warm into the night. Every good nap spot in the pride was [PAWN_possessive] work.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Artistic>3</Artistic>
+			<Construction>4</Construction>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_Bonesetter</defName>
+		<title>bonesetter</title>
+		<titleShort>bonesetter</titleShort>
+		<description>Cats fall off things. [PAWN_nameDef] was the one who set the bones afterward, and [PAWN_pronoun] got a lot of practice.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Medicine>6</Medicine>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_WatchCaptain</defName>
+		<title>night watch captain</title>
+		<titleShort>captain</titleShort>
+		<description>[PAWN_nameDef] ran the pride's night watch. [PAWN_pronoun] can see fine in the dark, so mostly [PAWN_pronoun] just had to keep everyone else awake.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>4</Shooting>
+			<Social>3</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_PostRunner</defName>
+		<title>harpy post runner</title>
+		<titleShort>runner</titleShort>
+		<description>[PAWN_nameDef] is the only cat the harpy post ever hired. [PAWN_pronoun] ran the ground routes, the jungles and caves where a harpy can't land, and never lost a parcel.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>3</Social>
+			<Shooting>3</Shooting>
+		</skillGains>
+		<forcedTraits>
+			<SpeedOffset>2</SpeedOffset>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_VigilTracker</defName>
+		<title>vigil tracker</title>
+		<titleShort>tracker</titleShort>
+		<description>The red vigil paid [PAWN_nameDef] to find vampire nests. Cats see fine in the dark, and vampires really don't expect to get found by one.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>4</Shooting>
+			<Melee>3</Melee>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_PorcelainSmuggler</defName>
+		<title>porcelain smuggler</title>
+		<titleShort>smuggler</titleShort>
+		<description>[PAWN_nameDef] snuck runaway porcelain through cat territory to the free militia. The slavers never figured out which pride was helping, and [PAWN_pronoun] never told.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>4</Social>
+			<Medicine>2</Medicine>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_DuneTrader</defName>
+		<title>dune trader</title>
+		<titleShort>trader</titleShort>
+		<description>[PAWN_nameDef] crossed the deserts with salamander and fennec caravans. [PAWN_pronoun] argued with the fennecs the entire way, about everything, for years.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>4</Social>
+			<Plants>2</Plants>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_GargoyleRoommate</defName>
+		<title>gargoyle roommate</title>
+		<titleShort>roommate</titleShort>
+		<description>[PAWN_nameDef] lived in an old ruin with a gargoyle tribe for years. They barely said a word to each other. [PAWN_pronoun] says those were the best years of [PAWN_possessive] life.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Construction>4</Construction>
+			<Melee>3</Melee>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_FourDayChief</defName>
+		<title>four day chief</title>
+		<titleShort>chief</titleShort>
+		<description>[PAWN_nameDef] became chief of [PAWN_possessive] pride completely by accident. [PAWN_pronoun] lasted four days before everyone agreed that was a mistake, [PAWN_objective] included.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>5</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_FishHoarder</defName>
+		<title>fish hoarder</title>
+		<titleShort>hoarder</titleShort>
+		<description>During a bad famine, [PAWN_nameDef] got caught with a whole pit of dried fish hidden under [PAWN_possessive] bed. The pride didn't take it well.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Cooking>5</Cooking>
+		</skillGains>
+		<forcedTraits>
+			<Gourmand>0</Gourmand>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_FrozeOnTheHunt</defName>
+		<title>frozen hunter</title>
+		<titleShort>gatherer</titleShort>
+		<description>[PAWN_nameDef] locked up when a thrumbo charged the hunting party, and someone else got hurt because of it. [PAWN_pronoun] went back to gathering after that and never really got over it.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Animals>3</Animals>
+			<Plants>4</Plants>
+		</skillGains>
+		<forcedTraits>
+			<Nerves>-1</Nerves>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_LaserChaser</defName>
+		<title>laser chaser</title>
+		<titleShort>chaser</titleShort>
+		<description>[PAWN_nameDef] found an old targeting laser in a ruin and chased the dot for a whole summer. [PAWN_pronoun] never caught it, but [PAWN_pronoun] did figure out how the gun attached to it worked.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>5</Shooting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_ShopWindowCat</defName>
+		<title>shop window cat</title>
+		<titleShort>window cat</titleShort>
+		<description>An outlander shop paid [PAWN_nameDef] to nap in their front window and pull in customers. It worked really well. [PAWN_pronoun] considers it the hardest job [PAWN_pronoun] ever had.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>4</Social>
+			<Artistic>2</Artistic>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_MoonDancer</defName>
+		<title>moon dancer</title>
+		<titleShort>dancer</titleShort>
+		<description>[PAWN_nameDef] learned the moon dances before [PAWN_pronoun] could even hunt. Every full moon [PAWN_pronoun] was out in front of the fire, showing off for the whole pride.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Artistic>3</Artistic>
+			<Social>2</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_LunarStowaway</defName>
+		<title>lunar stowaway</title>
+		<titleShort>stowaway</titleShort>
+		<description>[PAWN_nameDef] snuck onto a lunar court shuttle to see where it went. It went to orbit. The moon rabbits were very polite about sending [PAWN_objective] back down, and [PAWN_pronoun] spent the rest of [PAWN_possessive] childhood trying to figure out how the shuttle worked.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Intellectual>3</Intellectual>
+			<Construction>2</Construction>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_SingedTail</defName>
+		<title>little firebug</title>
+		<titleShort>firebug</titleShort>
+		<description>[PAWN_nameDef] was fascinated by fire as a kitten. One night [PAWN_pronoun] took a torch on a walk through camp and burned down half the pride's tents. [PAWN_pronoun] still likes fire. A lot.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Crafting>3</Crafting>
+		</skillGains>
+		<forcedTraits>
+			<Pyromaniac>0</Pyromaniac>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_CatgirlChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_MirrorFighter</defName>
+		<title>mirror fighter</title>
+		<titleShort>fighter</titleShort>
+		<description>[PAWN_nameDef] found an old mirror in a ruin and spent a whole week fighting the cat inside it. [PAWN_pronoun] says it was a draw.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Melee>3</Melee>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_PrideMidwife</defName>
+		<title>pride midwife</title>
+		<titleShort>midwife</titleShort>
+		<description>[PAWN_nameDef] delivered half the litters born in [PAWN_possessive] camp. [PAWN_pronoun] is the calm one in the room when everyone else is panicking.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Medicine>5</Medicine>
+			<Social>2</Social>
+		</skillGains>
+		<forcedTraits>
+			<Kind>0</Kind>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_TallGrassAmbusher</defName>
+		<title>tall grass ambusher</title>
+		<titleShort>ambusher</titleShort>
+		<description>[PAWN_nameDef] can lie perfectly still in tall grass for hours, waiting for prey to wander close. Then [PAWN_pronoun] doesn't miss.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>4</Shooting>
+			<Melee>3</Melee>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_BasketWeaver</defName>
+		<title>basket weaver</title>
+		<titleShort>weaver</titleShort>
+		<description>[PAWN_nameDef] weaves baskets out of grass and reeds. Technically they're for carrying things. In practice they're mostly for cats to nap in.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Crafting>4</Crafting>
+			<Plants>3</Plants>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_SaltHauler</defName>
+		<title>salt hauler</title>
+		<titleShort>hauler</titleShort>
+		<description>[PAWN_nameDef] dragged salt back from the dry flats so the pride had something to trade. It's heavy, boring work and [PAWN_pronoun] was very good at it.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Construction>3</Construction>
+			<Social>3</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_RainCaller</defName>
+		<title>rain caller</title>
+		<titleShort>rain caller</titleShort>
+		<description>[PAWN_nameDef] led the pride's rain rituals. [PAWN_pronoun] was right about half the time, which [PAWN_pronoun] points out is pretty good for a guess.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>3</Intellectual>
+			<Social>4</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_HuntTeacher</defName>
+		<title>hunt teacher</title>
+		<titleShort>teacher</titleShort>
+		<description>[PAWN_nameDef] taught the young cats how to stalk and pounce. Most of [PAWN_possessive] students turned out fine. A couple of them still can't land a jump.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>4</Melee>
+			<Social>3</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_GoblinsBodyguard</defName>
+		<title>goblin's bodyguard</title>
+		<titleShort>bodyguard</titleShort>
+		<description>A goblin trader hired [PAWN_nameDef] to keep hobgoblins off her during market season. [PAWN_nameDef] got paid in shiny stuff, which [PAWN_pronoun] didn't mind as much as [PAWN_pronoun] expected.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>5</Melee>
+			<Social>2</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_OniDrinkingBuddy</defName>
+		<title>oni drinking buddy</title>
+		<titleShort>drinker</titleShort>
+		<description>[PAWN_nameDef] spent a year drinking with a crew of oni mercenaries. [PAWN_pronoun] is a total lightweight and never won a single round. They loved [PAWN_objective] anyway.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>4</Social>
+			<Cooking>3</Cooking>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_MechScavenger</defName>
+		<title>mech scavenger</title>
+		<titleShort>scavenger</titleShort>
+		<description>[PAWN_nameDef] picked through dead mechanoid hulks for parts to trade. [PAWN_pronoun] has a pretty good idea which ones are really dead now. Pretty good.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Crafting>4</Crafting>
+			<Construction>3</Construction>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_SilkModel</defName>
+		<title>silk model</title>
+		<titleShort>model</titleShort>
+		<description>The silk syndicate dressed [PAWN_nameDef] up to show off their clothes to rich buyers. [PAWN_pronoun] got very good at standing still and looking unimpressed, which turned out to be the whole job.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Artistic>3</Artistic>
+			<Social>4</Social>
+		</skillGains>
+		<forcedTraits>
+			<Beauty>1</Beauty>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_SporelingCaves</defName>
+		<title>cave wanderer</title>
+		<titleShort>caver</titleShort>
+		<description>[PAWN_nameDef] spent a season down in the sporeling caves. [PAWN_pronoun] came back up pale, quiet, and weirdly comfortable in the dark. [PAWN_pronoun] won't really say what happened down there.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Plants>3</Plants>
+			<Mining>4</Mining>
+		</skillGains>
+		<forcedTraits>
+			<Undergrounder>0</Undergrounder>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_DuelLoser</defName>
+		<title>beaten duelist</title>
+		<titleShort>duelist</titleShort>
+		<description>[PAWN_nameDef] lost a duel over [PAWN_possessive] hunting territory and left the pride rather than live next to the cat who beat [PAWN_objective]. [PAWN_pronoun] still keeps track of what other people have.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>5</Melee>
+		</skillGains>
+		<forcedTraits>
+			<Jealous>0</Jealous>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_TookItTooFar</defName>
+		<title>blood raider</title>
+		<titleShort>raider</titleShort>
+		<description>During a raid on a rival pride, [PAWN_nameDef] didn't stop when everyone else did. Nobody talks about it. Nobody looks at [PAWN_objective] the same way either.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>6</Melee>
+		</skillGains>
+		<forcedTraits>
+			<Bloodlust>0</Bloodlust>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_AteTheSeedStock</defName>
+		<title>seed eater</title>
+		<titleShort>seed eater</titleShort>
+		<description>In a bad winter, [PAWN_nameDef] ate the pride's planting seeds. All of them. Spring was very awkward.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Plants>4</Plants>
+			<Cooking>3</Cooking>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_LostTheTotem</defName>
+		<title>totem seeker</title>
+		<titleShort>seeker</titleShort>
+		<description>[PAWN_nameDef] dropped the pride's hunt totem in a river and got sent out to find it. [PAWN_pronoun] never did. [PAWN_pronoun] looked for years, and picked up a lot about animals along the way.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Animals>5</Animals>
+			<Plants>2</Plants>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_NapChampion</defName>
+		<title>nap champion</title>
+		<titleShort>champion</titleShort>
+		<description>[PAWN_nameDef] won the pride's yearly napping contest three years running. The judges had no notes.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>4</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_StorytellersKitten</defName>
+		<title>storyteller's kitten</title>
+		<titleShort>listener</titleShort>
+		<description>[PAWN_nameDef] grew up at the fire every night, listening to the old cats tell stories about the first cats who came here. [PAWN_pronoun] can still tell most of them word for word.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Social>3</Social>
+			<Artistic>2</Artistic>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_VampiresWard</defName>
+		<title>vampire's ward</title>
+		<titleShort>ward</titleShort>
+		<description>A vampire found [PAWN_nameDef] as a kitten and, for reasons she never explained, raised [PAWN_objective] in a cold old manor full of books. After that, nothing really scares [PAWN_objective].</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Intellectual>3</Intellectual>
+			<Social>2</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_CagedPet</defName>
+		<title>caged pet</title>
+		<titleShort>pet</titleShort>
+		<description>Pirates kept [PAWN_nameDef] in a cage as a kitten and poked at [PAWN_objective] for fun. [PAWN_pronoun] learned to bite before [PAWN_pronoun] learned to talk to people.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Melee>4</Melee>
+			<Social>-2</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_LegendKeeper</defName>
+		<title>legend keeper</title>
+		<titleShort>keeper</titleShort>
+		<description>[PAWN_nameDef] knows every chief, every war and every famous nap in [PAWN_possessive] pride's history by heart. Ask [PAWN_objective] about any of it and clear your afternoon.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>4</Intellectual>
+			<Social>4</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_ThrumboStalker</defName>
+		<title>thrumbo stalker</title>
+		<titleShort>stalker</titleShort>
+		<description>[PAWN_nameDef] once hunted a thrumbo alone and lived. Barely. [PAWN_pronoun] has the scars to prove it and shows them to anyone who asks, and most people who don't.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>5</Shooting>
+			<Melee>3</Melee>
+		</skillGains>
+		<forcedTraits>
+			<Tough>0</Tough>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_Pilgrim</defName>
+		<title>pilgrim</title>
+		<titleShort>pilgrim</titleShort>
+		<description>[PAWN_nameDef] walked for months to find the crashed ship the first cats supposedly came out of. [PAWN_pronoun] found a ship. Whether it was the right one is still up for debate.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>3</Intellectual>
+			<Plants>3</Plants>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_BoneArmorer</defName>
+		<title>bone armorer</title>
+		<titleShort>armorer</titleShort>
+		<description>[PAWN_nameDef] made armor out of bone and hide for the pride's fighters. It's ugly, but it stops a spear, and the fighters stopped complaining after the first raid.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Crafting>5</Crafting>
+			<Construction>2</Construction>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_HiveBreachSurvivor</defName>
+		<title>hive breach survivor</title>
+		<titleShort>survivor</titleShort>
+		<description>Bug girls broke into [PAWN_nameDef]'s den from below. [PAWN_pronoun] held the tunnel mouth alone until help came, and afterward [PAWN_pronoun] helped dig the whole thing shut.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>4</Melee>
+			<Mining>3</Mining>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_NightMarketKeeper</defName>
+		<title>night market keeper</title>
+		<titleShort>keeper</titleShort>
+		<description>[PAWN_nameDef] ran a night market where dhampirs and vampires both came to shop. Somehow [PAWN_pronoun] kept them from killing each other every single night.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>6</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_RodeoRider</defName>
+		<title>ranch rodeo rider</title>
+		<titleShort>rider</titleShort>
+		<description>[PAWN_nameDef] rode muffalo at the cow girl ranchers' summer fairs. The cows thought it was hilarious. The muffalo did not.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Animals>6</Animals>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_ImperialMenagerie</defName>
+		<title>menagerie escapee</title>
+		<titleShort>escapee</titleShort>
+		<description>Some empire noble caught [PAWN_nameDef] and kept [PAWN_objective] in a menagerie to show off to guests. [PAWN_pronoun] got out in the middle of a feast and took a roast with [PAWN_objective].</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>4</Melee>
+			<Social>3</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_ThrumboPoacher</defName>
+		<title>thrumbo poacher</title>
+		<titleShort>poacher</titleShort>
+		<description>[PAWN_nameDef] sold thrumbo horn to outlander traders on the side. When [PAWN_possessive] pride found out, they hunted [PAWN_objective] instead.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>4</Shooting>
+			<Social>3</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_BackedTheWrongCat</defName>
+		<title>exiled loyalist</title>
+		<titleShort>loyalist</titleShort>
+		<description>[PAWN_nameDef] backed a challenger for chief. The challenger lost, and everyone who backed her had to leave. [PAWN_pronoun] still thinks [PAWN_pronoun] was right.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>4</Social>
+			<Melee>3</Melee>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_RuinedTheFeast</defName>
+		<title>feast ruiner</title>
+		<titleShort>feast ruiner</titleShort>
+		<description>[PAWN_nameDef] knocked over the entire solstice feast. It took the pride all season to make. Nobody has forgotten, and nobody plans to.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Cooking>5</Cooking>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_SoldTheMap</defName>
+		<title>map seller</title>
+		<titleShort>map seller</titleShort>
+		<description>[PAWN_nameDef] sold maps of the pride's hunting grounds to outlanders. They came, they hunted everything, and [PAWN_pronoun] had to leave in a hurry.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>3</Intellectual>
+			<Social>4</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_ThrumboWhisperer</defName>
+		<title>thrumbo whisperer</title>
+		<titleShort>whisperer</titleShort>
+		<description>[PAWN_nameDef] claims [PAWN_pronoun] can talk to thrumbos. One has never killed [PAWN_objective], so maybe.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Animals>6</Animals>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_BirdWatcher</defName>
+		<title>bird watcher</title>
+		<titleShort>watcher</titleShort>
+		<description>[PAWN_nameDef] can sit at a window chattering at birds for hours. [PAWN_pronoun] has never caught one this way, but [PAWN_possessive] aim got really good.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>4</Shooting>
+			<Animals>3</Animals>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Catgirl_DeskSweeper</defName>
+		<title>desk sweeper</title>
+		<titleShort>sweeper</titleShort>
+		<description>[PAWN_nameDef] is banned from every outlander shop for the same reason: [PAWN_pronoun] knocks things off counters. Usually while looking right at the owner.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Crafting>4</Crafting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CatgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+</Defs>

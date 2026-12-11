@@ -1,0 +1,1240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_CalfOfTheHerd</defName>
+		<title>calf of the herd</title>
+		<titleShort>calf</titleShort>
+		<description>[PAWN_nameDef] grew up in a big ranch nursery with about thirty other calves. Everyone pitched in, and [PAWN_pronoun] spent most mornings bottle feeding the baby animals while the grown-ups worked the fields.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Animals>3</Animals>
+			<Social>2</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_HayloftNapper</defName>
+		<title>hayloft napper</title>
+		<titleShort>napper</titleShort>
+		<description>Every time there were chores to do, [PAWN_nameDef] went missing. Every time, somebody found [PAWN_objective] asleep up in the hayloft with straw in [PAWN_possessive] hair.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Plants>2</Plants>
+			<Animals>2</Animals>
+		</skillGains>
+		<forcedTraits>
+			<Industriousness>-1</Industriousness>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_CowgirlChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_BarnCatsSister</defName>
+		<title>barn cat's sister</title>
+		<titleShort>sister</titleShort>
+		<description>The ranch took in a half-starved stray catgirl the same year [PAWN_nameDef] was born. They grew up as sisters, scrapping in the yard all day and sharing a bed every night.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Melee>3</Melee>
+			<Animals>2</Animals>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_CheeseCellarKid</defName>
+		<title>cheese cellar kid</title>
+		<titleShort>cellar kid</titleShort>
+		<description>[PAWN_nameDef] spent [PAWN_possessive] childhood down in the cheese cellar, helping the old ladies turn the wheels and listening to their gossip.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Cooking>3</Cooking>
+			<Crafting>2</Crafting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_WagonCalf</defName>
+		<title>wagon calf</title>
+		<titleShort>wagon kid</titleShort>
+		<description>[PAWN_nameDef] grew up on the rancher caravans, riding the wagons from town to town and napping on top of the muffalo. [PAWN_pronoun] knew every trader on the road by name.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Social>3</Social>
+			<Animals>2</Animals>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_FenceJumper</defName>
+		<title>fence jumper</title>
+		<titleShort>jumper</titleShort>
+		<description>No fence could hold [PAWN_nameDef]. [PAWN_pronoun] kept getting out of the paddock and wandering off, and one time the ranchers found [PAWN_objective] two towns over, happy as anything.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Melee>3</Melee>
+			<Plants>-1</Plants>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_Milkmaid</defName>
+		<title>milkmaid</title>
+		<titleShort>milkmaid</titleShort>
+		<description>[PAWN_nameDef] got up before dawn every day of [PAWN_possessive] life to milk the herd. [PAWN_pronoun] could do a whole barn before breakfast, and then help cook it.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Animals>4</Animals>
+			<Cooking>3</Cooking>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_HayBaler</defName>
+		<title>hay baler</title>
+		<titleShort>baler</titleShort>
+		<description>Every summer [PAWN_nameDef] cut, baled and stacked hay from sunup to sundown. In the off season [PAWN_pronoun] built barns to put it all in, and half the barns on the ranch are [PAWN_possessive] work.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Plants>4</Plants>
+			<Construction>4</Construction>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_MuffaloDrover</defName>
+		<title>muffalo drover</title>
+		<titleShort>drover</titleShort>
+		<description>[PAWN_nameDef] ran the long trail, moving herds of muffalo hundreds of miles to market. It was slow work, but so was [PAWN_nameDef], so it suited [PAWN_objective] fine.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Animals>5</Animals>
+			<Social>3</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_Farrier</defName>
+		<title>farrier</title>
+		<titleShort>farrier</titleShort>
+		<description>[PAWN_nameDef] shod every hoof on the ranch, and once word got around that [PAWN_pronoun] was handy, [PAWN_pronoun] ended up fixing every wagon, gate and roof too.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Crafting>5</Crafting>
+			<Construction>3</Construction>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_Cheesemaker</defName>
+		<title>cheesemaker</title>
+		<titleShort>cheesemaker</titleShort>
+		<description>[PAWN_nameDef]'s cheese was famous a few valleys over. People would trade a whole crate of goods for one wheel, and [PAWN_pronoun] never told anyone the recipe.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Cooking>5</Cooking>
+			<Crafting>3</Crafting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_RanchVet</defName>
+		<title>ranch vet</title>
+		<titleShort>vet</titleShort>
+		<description>[PAWN_nameDef] looked after the sick and hurt animals on the ranch. Sometimes a rancher came in with a broken arm instead, and [PAWN_pronoun] fixed them up the same way.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Medicine>5</Medicine>
+			<Animals>4</Animals>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_DairyUnionRep</defName>
+		<title>dairy union rep</title>
+		<titleShort>union rep</titleShort>
+		<description>[PAWN_nameDef] haggled milk prices with outlander towns for the dairy union. Traders yelled, threatened and cried at [PAWN_objective], and [PAWN_pronoun] never lost [PAWN_possessive] temper once.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>6</Social>
+			<Intellectual>3</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_PitchforkGuard</defName>
+		<title>pitchfork guard</title>
+		<titleShort>guard</titleShort>
+		<description>The ranch gave [PAWN_nameDef] a rifle and put [PAWN_objective] on guard duty. [PAWN_pronoun] shot the barn. They gave [PAWN_objective] a pitchfork instead, and nobody has messed with the ranch since.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>6</Melee>
+			<Shooting>-3</Shooting>
+		</skillGains>
+		<forcedTraits>
+			<Brawler>0</Brawler>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_GoblinHayBuyer</defName>
+		<title>goblin union hay buyer</title>
+		<titleShort>hay trader</titleShort>
+		<description>Every season [PAWN_nameDef] sold hay to the goblin union. It took a few years and a lot of counting the silver twice, but [PAWN_pronoun] learned exactly how hard you have to haggle with goblins.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>5</Social>
+			<Animals>3</Animals>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_WoolSupplier</defName>
+		<title>wool supplier</title>
+		<titleShort>shearer</titleShort>
+		<description>[PAWN_nameDef] sheared alpacas and sold the wool to the silk syndicate. The spiders were extremely picky about wool, so [PAWN_pronoun] got extremely good at it.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Crafting>4</Crafting>
+			<Animals>4</Animals>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_Rustled</defName>
+		<title>herd tracker</title>
+		<titleShort>tracker</titleShort>
+		<description>Wolfkin pirates stole [PAWN_nameDef]'s whole herd one night. [PAWN_pronoun] tracked them for a month, got [PAWN_possessive] animals back and walked every last one home on foot.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>4</Melee>
+			<Animals>4</Animals>
+		</skillGains>
+		<forcedTraits>
+			<Tough>0</Tough>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_LostTheHerd</defName>
+		<title>sleepy herder</title>
+		<titleShort>herder</titleShort>
+		<description>[PAWN_nameDef] fell asleep on night watch and the whole herd wandered off a cliff. [PAWN_pronoun] left the ranch the next morning, before anyone had the chance to forgive [PAWN_objective].</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Plants>4</Plants>
+			<Animals>-2</Animals>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_AlpacaBubble</defName>
+		<title>alpaca speculator</title>
+		<titleShort>investor</titleShort>
+		<description>[PAWN_nameDef] sold the family herd and bet the whole ranch on alpacas. Alpaca prices crashed the next month. [PAWN_pronoun] still thinks [PAWN_pronoun] was just early.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>4</Social>
+			<Plants>3</Plants>
+			<Intellectual>-1</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_RodeoChampion</defName>
+		<title>rodeo champion</title>
+		<titleShort>champion</titleShort>
+		<description>[PAWN_nameDef] once rode a thrumbo for eight whole seconds, which is still the record. [PAWN_pronoun] is also the only cow girl anyone has ever seen run.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Animals>5</Animals>
+			<Melee>3</Melee>
+		</skillGains>
+		<forcedTraits>
+			<SpeedOffset>1</SpeedOffset>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_SummerWithSeaFolk</defName>
+		<title>summer guest</title>
+		<titleShort>guest</titleShort>
+		<description>[PAWN_nameDef] spent a summer in an oceana village by the sea. [PAWN_pronoun] never did learn to swim, but [PAWN_pronoun] came home able to gut a fish faster than anyone on the ranch.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Cooking>3</Cooking>
+			<Social>2</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_PenPal</defName>
+		<title>pen pal</title>
+		<titleShort>pen pal</titleShort>
+		<description>Every week [PAWN_nameDef] wrote a letter to a girl on the other side of the world, and every week a harpy dropped one back. They never met, but [PAWN_pronoun] still has every letter.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Social>3</Social>
+			<Intellectual>2</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_TownCalf</defName>
+		<title>town calf</title>
+		<titleShort>town kid</titleShort>
+		<description>[PAWN_nameDef] grew up in a big outlander city and didn't see a real cow until [PAWN_pronoun] was twelve. It was awkward for everyone involved.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Intellectual>3</Intellectual>
+			<Social>2</Social>
+			<Animals>-1</Animals>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_CircusStrongcalf</defName>
+		<title>circus strongcalf</title>
+		<titleShort>strongcalf</titleShort>
+		<description>[PAWN_nameDef] ran away with a travelling carnival and became the little strongman act, lifting grown-ups over [PAWN_possessive] head for a crowd. [PAWN_possessive] parents found [PAWN_objective] a year later.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Melee>3</Melee>
+			<Artistic>2</Artistic>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_HerbFetcher</defName>
+		<title>herb fetcher</title>
+		<titleShort>fetcher</titleShort>
+		<description>[PAWN_nameDef] ran errands for the witch who lived down the road, picking herbs and roots for her. The pay was good and [PAWN_pronoun] learned not to ask what they were for.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Plants>3</Plants>
+			<Medicine>2</Medicine>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_RoadsideCook</defName>
+		<title>roadside cook</title>
+		<titleShort>cook</titleShort>
+		<description>[PAWN_nameDef] ran a little diner on the caravan route. Traders, travellers and the odd raider all came through, and everyone got the same plate and the same smile.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Cooking>5</Cooking>
+			<Social>3</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_HayWagonUnderground</defName>
+		<title>hay wagon smuggler</title>
+		<titleShort>smuggler</titleShort>
+		<description>[PAWN_nameDef] drove a hay wagon with a false bottom, and under the hay were runaway porcelain on their way to the militia. No slaver ever thought to check the slow cow girl with the hay.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>4</Social>
+			<Plants>4</Plants>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_SeaFolkDeckhand</defName>
+		<title>sea folk deckhand</title>
+		<titleShort>deckhand</titleShort>
+		<description>[PAWN_nameDef] hauled nets on oceana fishing boats for years. [PAWN_pronoun] was a great worker and a terrible swimmer, which the whole crew found very stressful.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Cooking>4</Cooking>
+			<Construction>4</Construction>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_OrbitalDairy</defName>
+		<title>orbital milker</title>
+		<titleShort>space milker</titleShort>
+		<description>The lunar court wanted fresh milk, so they flew [PAWN_nameDef] up to one of their stations to look after the cows. [PAWN_pronoun] spent years milking cows in orbit and still isn't sure how the gravity worked.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Animals>5</Animals>
+			<Intellectual>3</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_HarpyPostSorter</defName>
+		<title>harpy post sorter</title>
+		<titleShort>sorter</titleShort>
+		<description>[PAWN_nameDef] couldn't fly, so the harpy post put [PAWN_objective] to work in a depot sorting parcels. [PAWN_pronoun] knew where every settlement on the map was without ever visiting one.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>4</Intellectual>
+			<Social>3</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_SakeBreweryHand</defName>
+		<title>sake brewery hand</title>
+		<titleShort>brewer</titleShort>
+		<description>[PAWN_nameDef] hauled rice and barrels at an oni sake brewery. The oni paid partly in sake, and by the end [PAWN_pronoun] could keep up with them.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Plants>4</Plants>
+			<Cooking>4</Cooking>
+		</skillGains>
+		<forcedTraits>
+			<DrugDesire>1</DrugDesire>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_FrostfurSledHauler</defName>
+		<title>frostfur sled hauler</title>
+		<titleShort>hauler</titleShort>
+		<description>[PAWN_nameDef] spent a winter with the frostfur clans, pulling the heavy sleds the foxes and hares couldn't. They paid [PAWN_objective] in furs and knitted [PAWN_objective] a scarf for each horn.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Animals>4</Animals>
+			<Crafting>4</Crafting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_MeatShield</defName>
+		<title>meat shield</title>
+		<titleShort>merc</titleShort>
+		<description>A mercenary company hired [PAWN_nameDef] purely because [PAWN_pronoun] was hard to kill. [PAWN_pronoun] couldn't shoot, so [PAWN_pronoun] stood in front and patched up whoever was behind.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>5</Melee>
+			<Medicine>3</Medicine>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_AccidentalMayor</defName>
+		<title>accidental mayor</title>
+		<titleShort>mayor</titleShort>
+		<description>[PAWN_nameDef] moved to an outlander town for a quiet life. Everyone kept coming to [PAWN_objective] with their problems, and one day [PAWN_pronoun] noticed [PAWN_pronoun] was running the place.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>5</Social>
+			<Intellectual>4</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_VigilStableHand</defName>
+		<title>vigil stable hand</title>
+		<titleShort>stable hand</titleShort>
+		<description>[PAWN_nameDef] kept the horses for a red vigil outpost. [PAWN_pronoun] fed them, groomed them, saddled them at night and never once asked what the hunters went out to hunt.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Animals>5</Animals>
+			<Melee>3</Melee>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_GoblinWarbandCook</defName>
+		<title>goblin warband cook</title>
+		<titleShort>camp cook</titleShort>
+		<description>[PAWN_nameDef] cooked for a goblin warband for a year. [PAWN_pronoun] is the only person who ever got goblins to eat their vegetables, and they still talk about [PAWN_objective].</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Cooking>5</Cooking>
+			<Social>3</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_SlimePirateHostage</defName>
+		<title>slime pirate hostage</title>
+		<titleShort>hostage</titleShort>
+		<description>Slime pirates kidnapped [PAWN_nameDef] for ransom. [PAWN_pronoun] was so calm and nice about the whole thing that they felt bad, and let [PAWN_objective] go with a bag of snacks.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>5</Social>
+			<Cooking>3</Cooking>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_SoldTheRecipe</defName>
+		<title>recipe seller</title>
+		<titleShort>sellout</titleShort>
+		<description>[PAWN_nameDef] sold the ranch's secret cheese recipe to an outlander food company for a pile of silver. The silver ran out fast. The valley still hasn't forgiven [PAWN_objective].</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>4</Social>
+			<Cooking>4</Cooking>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_ScammedInTheCity</defName>
+		<title>city odd-jobber</title>
+		<titleShort>odd-jobber</titleShort>
+		<description>[PAWN_nameDef] went to the big city for one weekend and got scammed out of everything [PAWN_pronoun] owned. [PAWN_pronoun] was too embarrassed to go home, so [PAWN_pronoun] stayed and took whatever odd jobs came up.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Construction>4</Construction>
+			<Artistic>3</Artistic>
+			<Social>-1</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_OneCowBand</defName>
+		<title>one-cow band</title>
+		<titleShort>busker</titleShort>
+		<description>[PAWN_nameDef] busked [PAWN_possessive] way across the rim playing three instruments at once, all of them badly. People paid [PAWN_objective] mostly to stop, which still counts.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Artistic>5</Artistic>
+			<Social>3</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_DroughtBaby</defName>
+		<title>drought baby</title>
+		<titleShort>drought kid</titleShort>
+		<description>[PAWN_nameDef] was born in the long dry year. As soon as [PAWN_pronoun] could walk [PAWN_pronoun] was hauling water buckets out to the fields, and [PAWN_pronoun] never really stopped.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Plants>3</Plants>
+			<Animals>2</Animals>
+		</skillGains>
+		<forcedTraits>
+			<Tough>0</Tough>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_CowgirlChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_CellarReader</defName>
+		<title>cellar reader</title>
+		<titleShort>reader</titleShort>
+		<description>Every raid season [PAWN_nameDef]'s family hid in the root cellar for days at a time. There wasn't much to do down there, so [PAWN_pronoun] read every book they had. Twice.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Intellectual>3</Intellectual>
+			<Cooking>2</Cooking>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_RaisedByTheVet</defName>
+		<title>vet's ward</title>
+		<titleShort>ward</titleShort>
+		<description>A fever went through the ranch and took most of [PAWN_nameDef]'s family. The ranch vet took [PAWN_objective] in, and [PAWN_pronoun] grew up handing over bandages and holding down grumpy animals.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Medicine>3</Medicine>
+			<Animals>2</Animals>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_RationCounter</defName>
+		<title>ration counter</title>
+		<titleShort>counter</titleShort>
+		<description>During a bad winter the grown-ups put [PAWN_nameDef] in charge of counting the rations, since [PAWN_pronoun] was the only one who never snuck any. Nobody starved.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Intellectual>3</Intellectual>
+			<Cooking>2</Cooking>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_LanternWatch</defName>
+		<title>lantern watcher</title>
+		<titleShort>watcher</titleShort>
+		<description>[PAWN_nameDef] sat on the fence every night with a lantern and a stick, watching for wolves. [PAWN_pronoun] slept through most days and nobody minded.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Melee>3</Melee>
+			<Animals>2</Animals>
+		</skillGains>
+		<forcedTraits>
+			<NightOwl>0</NightOwl>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_CowgirlChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_WellDigger</defName>
+		<title>well digger</title>
+		<titleShort>digger</titleShort>
+		<description>During the long drought [PAWN_nameDef] dug wells all over the valley. Some of them even had water in them.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Construction>4</Construction>
+			<Mining>4</Mining>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_FamineCook</defName>
+		<title>famine cook</title>
+		<titleShort>cook</titleShort>
+		<description>When famine hit, [PAWN_nameDef] fed two hundred people out of one pot for a whole year. [PAWN_pronoun] can make a meal out of almost nothing, and has.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Cooking>6</Cooking>
+			<Social>3</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_FeverNurse</defName>
+		<title>fever nurse</title>
+		<titleShort>nurse</titleShort>
+		<description>[PAWN_nameDef] worked the sick barn all through a plague year, sleeping maybe three hours a night. Most of [PAWN_possessive] patients made it.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Medicine>6</Medicine>
+			<Social>3</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_WallRaiser</defName>
+		<title>wall raiser</title>
+		<titleShort>builder</titleShort>
+		<description>After the third raid in a year, [PAWN_nameDef] started building walls around the ranch. Then a second wall. Then a gate for the second wall. [PAWN_pronoun] kind of never stopped.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Construction>6</Construction>
+			<Melee>3</Melee>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_LastOneStanding</defName>
+		<title>lone rebuilder</title>
+		<titleShort>rebuilder</titleShort>
+		<description>Raiders burned [PAWN_nameDef]'s ranch to the ground. Everyone else packed up and left. [PAWN_pronoun] stayed and rebuilt the whole thing, board by board, on [PAWN_possessive] own.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Construction>5</Construction>
+			<Plants>4</Plants>
+		</skillGains>
+		<forcedTraits>
+			<Tough>0</Tough>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_MechScrapRancher</defName>
+		<title>mech scrap rancher</title>
+		<titleShort>scrapper</titleShort>
+		<description>A mech cluster landed right in the middle of [PAWN_nameDef]'s pasture. Once it was finally dealt with, [PAWN_pronoun] took it apart and sold the pieces, which paid better than the cows ever did.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Crafting>5</Crafting>
+			<Intellectual>3</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_ManhunterSeason</defName>
+		<title>club rancher</title>
+		<titleShort>club rancher</titleShort>
+		<description>Every spring something went mad and charged the ranch. [PAWN_nameDef] couldn't shoot it, so [PAWN_pronoun] learned to put it down with a big club instead.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>5</Melee>
+			<Animals>4</Animals>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_WaterFeud</defName>
+		<title>feud negotiator</title>
+		<titleShort>negotiator</titleShort>
+		<description>[PAWN_nameDef]'s ranch fought the next town over about a river for years. [PAWN_pronoun] did the talking, and the punching when the talking didn't work.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>5</Social>
+			<Melee>3</Melee>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_SyndicateDebt</defName>
+		<title>syndicate debtor</title>
+		<titleShort>debtor</titleShort>
+		<description>[PAWN_nameDef] borrowed a lot of silver from the silk syndicate to save the ranch. The ranch didn't make it, the silver was gone, and [PAWN_pronoun] left before the spiders came to collect.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>4</Social>
+			<Crafting>4</Crafting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_ControlledBurn</defName>
+		<title>blight burner</title>
+		<titleShort>burner</titleShort>
+		<description>[PAWN_nameDef] tried to burn out a blight before it spread. It was not controlled. The blight is gone, and so is the rest of the valley.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Plants>4</Plants>
+			<Construction>3</Construction>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_PoliteBandit</defName>
+		<title>polite bandit</title>
+		<titleShort>bandit</titleShort>
+		<description>During the famine [PAWN_nameDef] turned bandit and held up caravans on the road. [PAWN_pronoun] only ever took food, and said sorry every single time.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>5</Melee>
+			<Social>3</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_BarnWinter</defName>
+		<title>snowbound rancher</title>
+		<titleShort>snowbound</titleShort>
+		<description>A blizzard trapped [PAWN_nameDef]'s whole ranch in one barn with all the animals for forty days. Everyone came out closer, and a lot smellier.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Animals>5</Animals>
+			<Social>3</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_RanchAuctioneer</defName>
+		<title>ranch auctioneer</title>
+		<titleShort>auctioneer</titleShort>
+		<description>When the hard years came and ranches went under, [PAWN_nameDef] was the one who sold them off. [PAWN_pronoun] was a very fast talker, for a cow girl.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>6</Social>
+			<Intellectual>3</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_BansheesNiece</defName>
+		<title>banshee's niece</title>
+		<titleShort>niece</titleShort>
+		<description>A woman in black turned up at [PAWN_nameDef]'s ranch one night and said raiders were coming. Turned out she was [PAWN_possessive] great-aunt. [PAWN_nameDef] believed her and got everyone out before they hit.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>4</Social>
+			<Medicine>4</Medicine>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_StubbornOne</defName>
+		<title>flood holdout</title>
+		<titleShort>holdout</titleShort>
+		<description>When the river flooded, [PAWN_nameDef] refused to leave and sat on the barn roof with a cow for three days. They both made it, and neither of them will talk about it.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Animals>4</Animals>
+			<Construction>4</Construction>
+		</skillGains>
+		<forcedTraits>
+			<Nerves>2</Nerves>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_SpiteShot</defName>
+		<title>spite shooter</title>
+		<titleShort>shooter</titleShort>
+		<description>[PAWN_nameDef] was told over and over that cow girls can't shoot. So [PAWN_pronoun] practised every single day for ten years, purely out of spite. Now [PAWN_pronoun] can shoot, and [PAWN_pronoun] will tell you about it.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>8</Shooting>
+		</skillGains>
+		<forcedTraits>
+			<ShootingAccuracy>1</ShootingAccuracy>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_VigilMarksman</defName>
+		<title>vigil marksman</title>
+		<titleShort>marksman</titleShort>
+		<description>The red vigil took [PAWN_nameDef] in and put a rifle in [PAWN_possessive] hands. It took years of drills at the range, and a lot of very patient hunters, but in the end [PAWN_pronoun] could actually hit things.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>7</Shooting>
+			<Melee>2</Melee>
+		</skillGains>
+		<forcedTraits>
+			<ShootingAccuracy>1</ShootingAccuracy>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_BoomratSniper</defName>
+		<title>boomrat sniper</title>
+		<titleShort>sniper</titleShort>
+		<description>[PAWN_nameDef] spent every night for years shooting boomrats off the fence posts. The first thousand or so went pretty badly.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>6</Shooting>
+			<Animals>3</Animals>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_TheGlasses</defName>
+		<title>four-eyed shooter</title>
+		<titleShort>four-eyes</titleShort>
+		<description>Everyone thought cow girls just can't shoot, [PAWN_nameDef] included. Then a travelling doctor gave [PAWN_objective] a pair of glasses. Turns out [PAWN_pronoun] just couldn't see.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>7</Shooting>
+			<Intellectual>2</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_HeadRanchersDaughter</defName>
+		<title>head rancher's daughter</title>
+		<titleShort>heir</titleShort>
+		<description>[PAWN_nameDef] was raised to run the ranch one day. From the age of six [PAWN_pronoun] sat through every single union meeting, and actually listened to most of them.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Social>3</Social>
+			<Intellectual>2</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_ShowCalf</defName>
+		<title>show calf</title>
+		<titleShort>show kid</titleShort>
+		<description>[PAWN_nameDef] groomed and showed animals at every union fair growing up. [PAWN_pronoun] still has a whole box of ribbons somewhere.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Animals>3</Animals>
+			<Artistic>2</Artistic>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_MessengerCalf</defName>
+		<title>messenger calf</title>
+		<titleShort>messenger</titleShort>
+		<description>[PAWN_nameDef] carried messages between the ranches of the union. [PAWN_pronoun] was slow, but [PAWN_pronoun] always got there, and everyone gave [PAWN_objective] a snack for the road.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Social>3</Social>
+			<Animals>2</Animals>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_TheBiter</defName>
+		<title>little biter</title>
+		<titleShort>biter</titleShort>
+		<description>During a big union vote, little [PAWN_nameDef] bit one of the elders on the leg. Nobody remembers what the vote was about. Everyone remembers the bite.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Melee>3</Melee>
+			<Social>-1</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_UnionElder</defName>
+		<title>union elder</title>
+		<titleShort>elder</titleShort>
+		<description>[PAWN_nameDef] sat on the dairy union council for years, settling fights over fences, water and who owned which calf. [PAWN_pronoun] was fair, and very, very patient.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>6</Social>
+			<Intellectual>3</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_HerdbookKeeper</defName>
+		<title>herdbook keeper</title>
+		<titleShort>herdbook</titleShort>
+		<description>[PAWN_nameDef] kept the breeding records for every animal in the union, going back generations. Ask [PAWN_objective] about any cow in the valley and [PAWN_pronoun]'ll tell you her great-grandmother's name.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>5</Intellectual>
+			<Animals>4</Animals>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_ButterChurner</defName>
+		<title>butter churner</title>
+		<titleShort>churner</titleShort>
+		<description>[PAWN_nameDef] churned butter all day, every day, for fifteen years. The butter was great. [PAWN_possessive] arms are kind of terrifying.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Cooking>4</Cooking>
+			<Melee>4</Melee>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_BullHandler</defName>
+		<title>bull handler</title>
+		<titleShort>bull handler</titleShort>
+		<description>[PAWN_nameDef] looked after the union's prize bulls, big mean animals nobody else would go near. [PAWN_pronoun] just walked in and scratched them behind the ears.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Animals>6</Animals>
+			<Melee>3</Melee>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_SeedVaultKeeper</defName>
+		<title>seed vault keeper</title>
+		<titleShort>seed keeper</titleShort>
+		<description>[PAWN_nameDef] kept the union's seed stock safe through droughts, raids and blights. In all those years [PAWN_pronoun] never lost a single seed.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Plants>5</Plants>
+			<Intellectual>4</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_DuesCollector</defName>
+		<title>dues collector</title>
+		<titleShort>collector</titleShort>
+		<description>[PAWN_nameDef] went from ranch to ranch collecting the union dues. Everyone hated [PAWN_objective] for it, but very politely, and they always offered [PAWN_objective] tea.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>5</Social>
+			<Intellectual>3</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_BrandDesigner</defName>
+		<title>brand designer</title>
+		<titleShort>designer</titleShort>
+		<description>[PAWN_nameDef] designed every ranch brand in the valley. Is it art? [PAWN_pronoun] thinks so. The cows were not asked.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Artistic>5</Artistic>
+			<Crafting>4</Crafting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_FairJudge</defName>
+		<title>fair judge</title>
+		<titleShort>judge</titleShort>
+		<description>[PAWN_nameDef] judged the pies and animals at the union fair for years. [PAWN_pronoun] took a bribe exactly once, and still feels bad about it.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Cooking>4</Cooking>
+			<Social>4</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_StrikeLeader</defName>
+		<title>strike leader</title>
+		<titleShort>striker</titleShort>
+		<description>When the outlander towns tried to lowball the union, [PAWN_nameDef] led a milk strike. Not one drop left the valley. The towns gave in within a week.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>5</Social>
+			<Melee>3</Melee>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_CheeseExportClerk</defName>
+		<title>cheese export clerk</title>
+		<titleShort>clerk</titleShort>
+		<description>[PAWN_nameDef] set up the deal where harpies fly union cheese all the way up to the lunar court. The moon rabbits pay very well for cheese.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>5</Intellectual>
+			<Social>4</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_RiggedTheVote</defName>
+		<title>vote rigger</title>
+		<titleShort>vote rigger</titleShort>
+		<description>[PAWN_nameDef] got caught rigging the head rancher vote so [PAWN_possessive] girlfriend would win. They both got kicked out of the union, and left together holding hands.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>5</Social>
+			<Intellectual>-1</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Cowgirl_OfficialTasteTester</defName>
+		<title>official taste tester</title>
+		<titleShort>taste tester</titleShort>
+		<description>[PAWN_nameDef] made up the job of official union taste tester, gave it to [PAWN_objective]self, and tasted every batch of milk and cheese for years. Somehow nobody ever stopped [PAWN_objective].</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Cooking>5</Cooking>
+			<Social>3</Social>
+		</skillGains>
+		<forcedTraits>
+			<Gourmand>0</Gourmand>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_CowgirlAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+</Defs>

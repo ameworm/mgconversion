@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<GeneDef>
+		<defName>MGC_Angler</defName>
+		<label>natural angler</label>
+		<description>Carriers just get fish. They know where they hide, when they bite and how to pull them in, so they fish faster and bring more home.</description>
+		<iconPath>UI/Icons/Genes/Gene_NakedSpeed</iconPath>
+		<displayCategory>Miscellaneous</displayCategory>
+		<biostatCpx>1</biostatCpx>
+		<biostatMet>-1</biostatMet>
+		<statFactors>
+			<FishingSpeed>1.5</FishingSpeed>
+			<FishingYield>1.25</FishingYield>
+		</statFactors>
+	</GeneDef>
+
+	<ThoughtDef>
+		<defName>MGC_AteFish</defName>
+		<durationDays>1</durationDays>
+		<stackLimit>1</stackLimit>
+		<requiredGenes>
+			<li>MGC_RaceGene_Catgirl</li>
+		</requiredGenes>
+		<stages>
+			<li>
+				<label>had fish</label>
+				<description>Fish! Best food ever made, no contest.</description>
+				<baseMoodEffect>5</baseMoodEffect>
+			</li>
+		</stages>
+	</ThoughtDef>
+</Defs>

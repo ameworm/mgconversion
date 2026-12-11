@@ -20,6 +20,7 @@
 			<li>Sleepy</li>
 			<li>UVSensitivity_Mild</li>
 			<li>MGC_Swimmer</li>
+			<li MayRequire="Ludeon.RimWorld.Odyssey">MGC_Angler</li>
 		</genes>
 		<modExtensions>
 			<li Class="BigAndSmall.XenotypeExtension">

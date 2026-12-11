@@ -20,6 +20,23 @@
 				<MGC_Isopod>0.5</MGC_Isopod>
 			</xenotypeChances>
 		</xenotypeSet>
+		<backstoryFilters Inherit="False">
+			<li>
+				<categoriesChildhood>
+					<li>MGC_IsopodChild</li>
+				</categoriesChildhood>
+				<categoriesAdulthood>
+					<li>MGC_IsopodAdult</li>
+				</categoriesAdulthood>
+				<commonality>0.8</commonality>
+			</li>
+			<li>
+				<categories>
+					<li>Outlander</li>
+				</categories>
+				<commonality>0.2</commonality>
+			</li>
+		</backstoryFilters>
 		<fixedLeaderKinds>
 			<li>MGC_SeaMatriarch</li>
 		</fixedLeaderKinds>
@@ -106,6 +123,23 @@
 			</xenotypeChances>
 		</xenotypeSet>
 		<apparelRequired Inherit="False" />
+		<backstoryFiltersOverride>
+			<li>
+				<categoriesChildhood>
+					<li>MGC_OceanaChild</li>
+				</categoriesChildhood>
+				<categoriesAdulthood>
+					<li>MGC_OceanaAdult</li>
+				</categoriesAdulthood>
+				<commonality>0.8</commonality>
+			</li>
+			<li>
+				<categories>
+					<li>Outlander</li>
+				</categories>
+				<commonality>0.2</commonality>
+			</li>
+		</backstoryFiltersOverride>
 	</PawnKindDef>
 
 	<PawnKindDef ParentName="TraderBase">
@@ -118,6 +152,23 @@
 			</xenotypeChances>
 		</xenotypeSet>
 		<apparelRequired Inherit="False" />
+		<backstoryFiltersOverride>
+			<li>
+				<categoriesChildhood>
+					<li>MGC_OceanaChild</li>
+				</categoriesChildhood>
+				<categoriesAdulthood>
+					<li>MGC_OceanaAdult</li>
+				</categoriesAdulthood>
+				<commonality>0.8</commonality>
+			</li>
+			<li>
+				<categories>
+					<li>Outlander</li>
+				</categories>
+				<commonality>0.2</commonality>
+			</li>
+		</backstoryFiltersOverride>
 	</PawnKindDef>
 
 	<!-- isopod only fighters so the game never has to throw out an oceana -->

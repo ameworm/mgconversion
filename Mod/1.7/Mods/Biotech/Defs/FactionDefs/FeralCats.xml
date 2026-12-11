@@ -22,6 +22,23 @@
 				<MGC_Catgirl>1</MGC_Catgirl>
 			</xenotypeChances>
 		</xenotypeSet>
+		<backstoryFilters Inherit="False">
+			<li>
+				<categoriesChildhood>
+					<li>MGC_CatgirlChild</li>
+				</categoriesChildhood>
+				<categoriesAdulthood>
+					<li>MGC_CatgirlAdult</li>
+				</categoriesAdulthood>
+				<commonality>0.8</commonality>
+			</li>
+			<li>
+				<categories>
+					<li>Tribal</li>
+				</categories>
+				<commonality>0.2</commonality>
+			</li>
+		</backstoryFilters>
 		<allowedArrivalTemperatureRange>10~45</allowedArrivalTemperatureRange>
 		<minSettlementTemperatureChanceCurve>
 			<points>

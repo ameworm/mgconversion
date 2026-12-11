@@ -19,6 +19,23 @@
 				<MGC_Cowgirl>999</MGC_Cowgirl>
 			</xenotypeChances>
 		</xenotypeSet>
+		<backstoryFilters Inherit="False">
+			<li>
+				<categoriesChildhood>
+					<li>MGC_CowgirlChild</li>
+				</categoriesChildhood>
+				<categoriesAdulthood>
+					<li>MGC_CowgirlAdult</li>
+				</categoriesAdulthood>
+				<commonality>0.8</commonality>
+			</li>
+			<li>
+				<categories>
+					<li>Outlander</li>
+				</categories>
+				<commonality>0.2</commonality>
+			</li>
+		</backstoryFilters>
 		<dialogFactionGreetingHostile>MGC_CowgirlFactionGreetingHostile</dialogFactionGreetingHostile>
 		<dialogFactionGreetingHostileAppreciative>MGC_CowgirlFactionGreetingHostileAppreciative</dialogFactionGreetingHostileAppreciative>
 		<dialogFactionGreetingWary>MGC_CowgirlFactionGreetingWary</dialogFactionGreetingWary>

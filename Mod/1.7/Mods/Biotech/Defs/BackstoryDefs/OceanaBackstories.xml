@@ -1,0 +1,601 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<BackstoryDef>
+		<defName>MGC_Oceana_ChoirKid</defName>
+		<title>choir kid</title>
+		<titleShort>choir kid</titleShort>
+		<description>[PAWN_nameDef] sang in the village tide choir from the time [PAWN_pronoun] was four. [PAWN_pronoun] was loud, [PAWN_pronoun] was a little off key, and everyone adored [PAWN_objective].</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Artistic>3</Artistic>
+			<Social>2</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_OceanaChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Oceana_MarketChatterbox</defName>
+		<title>market chatterbox</title>
+		<titleShort>chatterbox</titleShort>
+		<description>[PAWN_nameDef] hung around the sea folk market every day and talked to every single trader who came through. Most of them gave [PAWN_objective] something just to get a word in.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Social>3</Social>
+			<Intellectual>2</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_OceanaChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Oceana_ShellRider</defName>
+		<title>shell rider</title>
+		<titleShort>shell rider</titleShort>
+		<description>An old isopod guard looked after [PAWN_nameDef] growing up. [PAWN_pronoun] rode around everywhere on her shell, very slowly, waving at everyone.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Social>3</Social>
+			<Animals>2</Animals>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_OceanaChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Oceana_ShellSeller</defName>
+		<title>shell seller</title>
+		<titleShort>shell seller</titleShort>
+		<description>[PAWN_nameDef] collected pretty shells on the beach and sold them to travellers. [PAWN_pronoun] always picked the best ones, and charged accordingly.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Artistic>3</Artistic>
+			<Social>2</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_OceanaChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Oceana_PortInterpreter</defName>
+		<title>port interpreter</title>
+		<titleShort>interpreter</titleShort>
+		<description>[PAWN_nameDef] grew up in a busy port full of traders from everywhere. By the time [PAWN_pronoun] was ten [PAWN_pronoun] could speak three languages and haggle in all of them.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Intellectual>3</Intellectual>
+			<Social>2</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_OceanaChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Oceana_TideSinger</defName>
+		<title>tide singer</title>
+		<titleShort>tide singer</titleShort>
+		<description>When fog rolled in, [PAWN_nameDef] stood at the end of the pier and sang the fishing boats home. Not one boat got lost while [PAWN_pronoun] was singing.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Artistic>5</Artistic>
+			<Social>4</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_OceanaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Oceana_PearlMerchant</defName>
+		<title>pearl merchant</title>
+		<titleShort>merchant</titleShort>
+		<description>[PAWN_nameDef] sold isopod pearls up and down the coast. [PAWN_pronoun] knew exactly what every pearl was worth, and exactly how much more [PAWN_pronoun] could get for it.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>5</Social>
+			<Intellectual>4</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_OceanaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Oceana_SeaFolkEnvoy</defName>
+		<title>sea folk envoy</title>
+		<titleShort>envoy</titleShort>
+		<description>[PAWN_nameDef] travelled to other factions' settlements on behalf of the sea folk, smoothing things over and keeping everyone friendly. [PAWN_pronoun] was very good at it.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>8</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_OceanaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Oceana_TavernSinger</defName>
+		<title>tavern singer</title>
+		<titleShort>singer</titleShort>
+		<description>[PAWN_nameDef] sang in rough outlander port taverns. When a fight was about to start, [PAWN_pronoun] would start a song instead, and somehow it worked every time.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Artistic>5</Artistic>
+			<Social>4</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_OceanaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Oceana_HarbourHealer</defName>
+		<title>harbour healer</title>
+		<titleShort>healer</titleShort>
+		<description>[PAWN_nameDef] patched up sailors at the docks. [PAWN_pronoun] sang to them while [PAWN_pronoun] worked, which kept them calm, and kept them from noticing the stitches.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Medicine>5</Medicine>
+			<Social>4</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_OceanaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Oceana_CourtEntertainer</defName>
+		<title>court entertainer</title>
+		<titleShort>entertainer</titleShort>
+		<description>[PAWN_nameDef] sang at the lunar court's parties. The moon rabbits threw a lot of parties.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Artistic>5</Artistic>
+			<Social>4</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_OceanaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Oceana_SilkSaleswoman</defName>
+		<title>silk saleswoman</title>
+		<titleShort>saleswoman</titleShort>
+		<description>[PAWN_nameDef] sold silk syndicate clothes at fancy shows. The spiders made beautiful things, but they scared the customers, so [PAWN_nameDef] did the talking.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>5</Social>
+			<Crafting>3</Crafting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_OceanaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Oceana_HarpyPostDispatcher</defName>
+		<title>harpy post dispatcher</title>
+		<titleShort>dispatcher</titleShort>
+		<description>[PAWN_nameDef] ran the front desk at a busy harpy post depot. Every harpy who came through loved [PAWN_objective], and the parcels went out on time.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>5</Social>
+			<Intellectual>4</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_OceanaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Oceana_CheeseBroker</defName>
+		<title>cheese broker</title>
+		<titleShort>broker</titleShort>
+		<description>[PAWN_nameDef] traded sea folk fish for cow girl cheese. Both sides always thought they got the better deal, which is how you know [PAWN_pronoun] was good.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>5</Social>
+			<Cooking>3</Cooking>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_OceanaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Oceana_HiredCompanion</defName>
+		<title>hired companion</title>
+		<titleShort>companion</titleShort>
+		<description>Rich offworlders paid [PAWN_nameDef] to keep them company. [PAWN_pronoun] listened to their stories, laughed at their jokes and made them feel like the most interesting people alive.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>6</Social>
+			<Artistic>3</Artistic>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_OceanaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Oceana_GriefCounsellor</defName>
+		<title>grief counsellor</title>
+		<titleShort>counsellor</titleShort>
+		<description>[PAWN_nameDef] used [PAWN_possessive] psychic sense to help people get through losing someone. It was heavy work, but [PAWN_pronoun] was good at it.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>5</Social>
+			<Medicine>4</Medicine>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_OceanaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Oceana_PearlSwindler</defName>
+		<title>pearl swindler</title>
+		<titleShort>swindler</titleShort>
+		<description>[PAWN_nameDef] sold "magic pearls" to tourists. They were not magic. When the tourists figured that out, [PAWN_pronoun] had to leave town very quickly.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>5</Social>
+			<Artistic>3</Artistic>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_OceanaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Oceana_DisgracedDiplomat</defName>
+		<title>disgraced diplomat</title>
+		<titleShort>diplomat</titleShort>
+		<description>[PAWN_nameDef] was sent to make peace with a wolfkin camp, and got the greeting wrong. What followed was technically a war. [PAWN_pronoun] doesn't get sent to make peace anymore.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>4</Social>
+			<Intellectual>3</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_OceanaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Oceana_SeasideRestaurateur</defName>
+		<title>seaside restaurateur</title>
+		<titleShort>restaurateur</titleShort>
+		<description>[PAWN_nameDef] ran a restaurant by the sea. The food was awful. People came anyway, just to sit there and listen to [PAWN_objective] talk.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>6</Social>
+			<Cooking>-1</Cooking>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_OceanaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Oceana_PaintersMuse</defName>
+		<title>painter's muse</title>
+		<titleShort>muse</titleShort>
+		<description>A painter staying at the lighthouse painted [PAWN_nameDef] every day for a whole summer, and they spent every evening together on the rocks. Then the summer ended, and the painter left.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Artistic>5</Artistic>
+			<Social>4</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_OceanaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Oceana_InlandKid</defName>
+		<title>inland kid</title>
+		<titleShort>inland kid</titleShort>
+		<description>[PAWN_nameDef]'s family moved inland for work when [PAWN_pronoun] was small. The nearest water was a muddy pond, so [PAWN_pronoun] sat by it every evening and sang to the frogs.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Artistic>3</Artistic>
+			<Social>2</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_OceanaChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Oceana_CaravanSongbird</defName>
+		<title>caravan songbird</title>
+		<titleShort>songbird</titleShort>
+		<description>[PAWN_nameDef] travelled with a caravan show as a kid, singing for coins in every town they stopped in. [PAWN_pronoun] usually made more than the jugglers.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Artistic>3</Artistic>
+			<Social>2</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_OceanaChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Oceana_StageBrat</defName>
+		<title>stage brat</title>
+		<titleShort>stage brat</titleShort>
+		<description>[PAWN_nameDef] was a child actor in an outlander theatre. [PAWN_pronoun] was very good, and knew it, and made sure everyone else knew it too.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Artistic>3</Artistic>
+			<Social>2</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_OceanaChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Oceana_VigilFoundling</defName>
+		<title>vigil foundling</title>
+		<titleShort>foundling</titleShort>
+		<description>A red vigil hunter carried [PAWN_nameDef] out of a burning town, and the vigil raised [PAWN_objective] for a few years after. [PAWN_pronoun] spent most of it patching up grumpy hunters.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Social>3</Social>
+			<Medicine>2</Medicine>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_OceanaChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Oceana_Schoolteacher</defName>
+		<title>schoolteacher</title>
+		<titleShort>teacher</titleShort>
+		<description>[PAWN_nameDef] taught school in a dusty desert town far from any sea. The kids loved [PAWN_objective], mostly because [PAWN_pronoun] sang the lessons.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>5</Intellectual>
+			<Social>4</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_OceanaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Oceana_Matchmaker</defName>
+		<title>matchmaker</title>
+		<titleShort>matchmaker</titleShort>
+		<description>[PAWN_nameDef] used [PAWN_possessive] psychic sense to pair people up, and [PAWN_pronoun] was almost never wrong. [PAWN_pronoun] was great at everyone's love life except [PAWN_possessive] own.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>6</Social>
+			<Intellectual>3</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_OceanaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Oceana_BondWidow</defName>
+		<title>bond widow</title>
+		<titleShort>widow</titleShort>
+		<description>[PAWN_nameDef] once shared a psychic bond with someone who died. It took [PAWN_objective] years to feel whole again. Now [PAWN_pronoun] helps other people through the same thing.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>5</Social>
+			<Medicine>4</Medicine>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_OceanaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Oceana_BondScholar</defName>
+		<title>bond scholar</title>
+		<titleShort>scholar</titleShort>
+		<description>[PAWN_nameDef] studied psychic bonding and wrote a whole book about it. Everyone read the romantic chapter and skipped the rest.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>5</Intellectual>
+			<Artistic>4</Artistic>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_OceanaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Oceana_ChildrensWardSinger</defName>
+		<title>children's ward singer</title>
+		<titleShort>ward singer</titleShort>
+		<description>[PAWN_nameDef] went to a city hospital every day to sing to the sick kids. The nurses said the kids healed faster on [PAWN_possessive] days, and [PAWN_pronoun] picked up a lot of nursing too.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Medicine>4</Medicine>
+			<Artistic>4</Artistic>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_OceanaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Oceana_PorcelainTutor</defName>
+		<title>porcelain tutor</title>
+		<titleShort>tutor</titleShort>
+		<description>[PAWN_nameDef] worked with the free porcelain militia, teaching freshly freed porcelain how to talk to people like people, not like customers. It was slow, and it was worth it.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>5</Social>
+			<Intellectual>4</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_OceanaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Oceana_PetGroomer</defName>
+		<title>pet groomer</title>
+		<titleShort>groomer</titleShort>
+		<description>[PAWN_nameDef] ran a little pet shop in town. Every animal that came in left fluffier than it arrived.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Animals>5</Animals>
+			<Social>4</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_OceanaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Oceana_FishFryCook</defName>
+		<title>fish fry cook</title>
+		<titleShort>cook</titleShort>
+		<description>[PAWN_nameDef] cooked at a big fish fry on the beach. Unlike a lot of oceana, [PAWN_possessive] food was actually good.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Cooking>5</Cooking>
+			<Social>4</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_OceanaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Oceana_Seamstress</defName>
+		<title>seamstress</title>
+		<titleShort>seamstress</titleShort>
+		<description>[PAWN_nameDef] sewed sails, nets and dresses for the whole harbour. [PAWN_pronoun] always hid a little embroidered fish somewhere on everything.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Crafting>5</Crafting>
+			<Artistic>4</Artistic>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_OceanaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Oceana_RunawayBride</defName>
+		<title>runaway bride</title>
+		<titleShort>runaway</titleShort>
+		<description>[PAWN_nameDef] ran away from [PAWN_possessive] own wedding. Three times. [PAWN_pronoun] says [PAWN_pronoun] just knows when something isn't right.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>5</Social>
+			<Artistic>3</Artistic>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_OceanaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Oceana_FishSauceActress</defName>
+		<title>fish sauce actress</title>
+		<titleShort>actress</titleShort>
+		<description>[PAWN_nameDef] moved to a glitterworld city to become a star. [PAWN_pronoun] got exactly one job, an ad for fish sauce. People still recognise [PAWN_objective] from it.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Artistic>5</Artistic>
+			<Social>4</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_OceanaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Oceana_PageantChampion</defName>
+		<title>pageant champion</title>
+		<titleShort>champion</titleShort>
+		<description>[PAWN_nameDef] won so many beauty pageants that they banned [PAWN_objective] from entering any more. [PAWN_pronoun] still has the sashes.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>5</Social>
+			<Artistic>4</Artistic>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_OceanaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Oceana_CorporateSpy</defName>
+		<title>corporate spy</title>
+		<titleShort>spy</titleShort>
+		<description>A company paid [PAWN_nameDef] to use [PAWN_possessive] psychic sense to listen in on their rivals' meetings. It worked great, right up until [PAWN_pronoun] got caught.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>5</Intellectual>
+			<Social>4</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_OceanaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Oceana_GoblinUnionNegotiator</defName>
+		<title>goblin union negotiator</title>
+		<titleShort>negotiator</titleShort>
+		<description>[PAWN_nameDef] is the only person who ever got the goblin union to sign an actual contract. It took a year and a lot of snacks.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>6</Social>
+			<Intellectual>3</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_OceanaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Oceana_KeeningMessenger</defName>
+		<title>keening messenger</title>
+		<titleShort>messenger</titleShort>
+		<description>[PAWN_nameDef] carried messages between banshee families for the Keening. Nobody ever slams the door on an oceana, even when the news is bad.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>5</Social>
+			<Intellectual>4</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_OceanaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Oceana_NetMendersHelper</defName>
+		<title>net mender's helper</title>
+		<titleShort>helper</titleShort>
+		<description>[PAWN_nameDef] spent [PAWN_possessive] childhood sitting with the isopods while they mended the nets, handing them string and listening to their very, very slow stories.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Crafting>3</Crafting>
+			<Social>2</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_OceanaChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+</Defs>
