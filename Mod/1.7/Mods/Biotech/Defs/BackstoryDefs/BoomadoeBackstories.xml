@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<BackstoryDef>
+		<defName>MGC_Boomadoe_FuelBarnKid</defName>
+		<title>fuel barn kid</title>
+		<titleShort>barn kid</titleShort>
+		<description>[PAWN_nameDef] grew up in the ranch fuel barn, where the grown boomadoes emptied their sacs into drums. [PAWN_pronoun] could count barrels long before [PAWN_pronoun] could read.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Crafting>3</Crafting>
+			<Intellectual>1</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_BoomadoeChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Boomadoe_CampfireExile</defName>
+		<title>campfire exile</title>
+		<titleShort>exile</titleShort>
+		<description>Every campfire on the ranch had a rule about [PAWN_nameDef]. [PAWN_pronoun] spent the cold nights wrapped in blankets on the far side of the yard, listening to the others sing.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Artistic>2</Artistic>
+			<Plants>2</Plants>
+		</skillGains>
+		<forcedTraits>
+			<Nerves>-1</Nerves>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_BoomadoeChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Boomadoe_SchoolyardFuseback</defName>
+		<title>schoolyard fuseback</title>
+		<titleShort>fuseback</titleShort>
+		<description>The other kids called [PAWN_nameDef] fuseback and dared each other to poke [PAWN_possessive] sac. [PAWN_pronoun] learned to kick pretty early.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Melee>3</Melee>
+		</skillGains>
+		<forcedTraits>
+			<Tough>0</Tough>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_BoomadoeChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Boomadoe_HerdRunner</defName>
+		<title>herd runner</title>
+		<titleShort>runner</titleShort>
+		<description>[PAWN_nameDef] spent so much time running with the ranch's boomalope herd that [PAWN_pronoun] half thought [PAWN_pronoun] was one. The herd didn't seem to mind.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Animals>3</Animals>
+			<Plants>1</Plants>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_BoomadoeChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Boomadoe_LampFiller</defName>
+		<title>lamp filler</title>
+		<titleShort>filler</titleShort>
+		<description>[PAWN_nameDef] helped an old tinker refill every lamp on the ranch. [PAWN_pronoun] carried the fuel, cleaned the wicks and polished the glass, but never once lit one.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Crafting>2</Crafting>
+			<Intellectual>2</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_BoomadoeChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Boomadoe_CrateStowaway</defName>
+		<title>crate stowaway</title>
+		<titleShort>stowaway</titleShort>
+		<description>On a dare, [PAWN_nameDef] climbed into a harpy post cargo crate. [PAWN_pronoun] fell asleep and woke up three towns away, with a very confused courier staring at [PAWN_objective].</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Social>2</Social>
+			<Melee>1</Melee>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_BoomadoeChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Boomadoe_FuelTapper</defName>
+		<title>fuel tapper</title>
+		<titleShort>tapper</titleShort>
+		<description>[PAWN_nameDef] drained the ranch boomadoes every few days and barreled the chemfuel. It was dull, steady work, and the whole ranch ran on it.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Crafting>4</Crafting>
+			<Medicine>2</Medicine>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_BoomadoeAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Boomadoe_GeneratorKeeper</defName>
+		<title>generator keeper</title>
+		<titleShort>keeper</titleShort>
+		<description>[PAWN_nameDef] kept the ranch generators running through every winter. When the power went out at night, everyone knew whose door to knock on.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Construction>3</Construction>
+			<Crafting>3</Crafting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_BoomadoeAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Boomadoe_RefineryHand</defName>
+		<title>refinery hand</title>
+		<titleShort>refiner</titleShort>
+		<description>[PAWN_nameDef] worked at a rancher refinery, cutting raw sac fuel with rot and kibble to stretch it further. [PAWN_pronoun] can tell a good batch by smell alone.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Crafting>4</Crafting>
+			<Intellectual>2</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_BoomadoeAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Boomadoe_CollarShellLoader</defName>
+		<title>collar shell loader</title>
+		<titleShort>loader</titleShort>
+		<description>The Iron Collar hired boomadoes to haul shells for their mortar crews. It paid well, right up until one of them took a hit near the ammo pile. The contract was cancelled the same day.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>3</Shooting>
+			<Intellectual>2</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_BoomadoeAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Boomadoe_DepotClerk</defName>
+		<title>depot clerk</title>
+		<titleShort>clerk</titleShort>
+		<description>[PAWN_nameDef] ran a harpy post fuel depot out on the road. [PAWN_pronoun] knew every courier by name and exactly how much each of them owed.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>3</Social>
+			<Intellectual>2</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_BoomadoeAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Boomadoe_MilitiaSapper</defName>
+		<title>militia sapper</title>
+		<titleShort>sapper</titleShort>
+		<description>The ranch militia sent [PAWN_nameDef] to blow up a bridge raiders kept using. [PAWN_pronoun] blew it up just fine. [PAWN_pronoun] also blew up the dam behind it.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Construction>4</Construction>
+			<Crafting>2</Crafting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_BoomadoeAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Boomadoe_FuelSkimmer</defName>
+		<title>fuel skimmer</title>
+		<titleShort>skimmer</titleShort>
+		<description>[PAWN_nameDef] sold some of [PAWN_possessive] own fuel to pirates on the side. It was easy money until the ranch noticed the numbers didn't add up.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>4</Social>
+			<Crafting>1</Crafting>
+		</skillGains>
+		<forcedTraits>
+			<Greedy>0</Greedy>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_BoomadoeAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Boomadoe_FirebreakCutter</defName>
+		<title>firebreak cutter</title>
+		<titleShort>cutter</titleShort>
+		<description>Every wildfire season, [PAWN_nameDef] cut firebreaks through the brush to keep the flames off the ranch. [PAWN_pronoun] always worked from very, very far away.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Plants>4</Plants>
+			<Construction>2</Construction>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_BoomadoeAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Boomadoe_PirateFuelTank</defName>
+		<title>pirate fuel tank</title>
+		<titleShort>fuel tank</titleShort>
+		<description>Pirates caught [PAWN_nameDef] and kept [PAWN_objective] chained up for a year as a walking fuel supply. One night [PAWN_pronoun] slipped the chain and walked out. Nothing much scares [PAWN_objective] now, except fire.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>2</Melee>
+			<Crafting>3</Crafting>
+		</skillGains>
+		<forcedTraits>
+			<Nerves>2</Nerves>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_BoomadoeAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Boomadoe_ShowPerformer</defName>
+		<title>show performer</title>
+		<titleShort>performer</titleShort>
+		<description>[PAWN_nameDef] toured with a traveling show as the girl who won't explode. The big finish was walking through a ring of torches. Nobody ever noticed they weren't lit.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Artistic>4</Artistic>
+			<Social>3</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_BoomadoeAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Boomadoe_ColdKitchenCook</defName>
+		<title>cold kitchen cook</title>
+		<titleShort>cook</titleShort>
+		<description>[PAWN_nameDef] was the ranch cook, and [PAWN_pronoun] wouldn't go anywhere near the stove. For years everyone ate salads and jerky. Nobody complained to [PAWN_possessive] face.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Cooking>2</Cooking>
+			<Plants>3</Plants>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_BoomadoeAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Boomadoe_VigilFuelRunner</defName>
+		<title>vigil fuel runner</title>
+		<titleShort>runner</titleShort>
+		<description>[PAWN_nameDef] hauled fuel out to red vigil outposts, where it went into the firebombs they throw into vampire nests. [PAWN_pronoun] never stayed to watch them used.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>3</Shooting>
+			<Melee>2</Melee>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_BoomadoeAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Boomadoe_RanchRunaway</defName>
+		<title>ranch runaway</title>
+		<titleShort>runaway</titleShort>
+		<description>[PAWN_nameDef] ran off with the head rancher's daughter one summer. By autumn [PAWN_pronoun] came back alone. The ranch took [PAWN_objective] back, but nobody ever let [PAWN_objective] forget it.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>3</Social>
+			<Animals>2</Animals>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_BoomadoeAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Boomadoe_QuarryBlaster</defName>
+		<title>quarry blaster</title>
+		<titleShort>blaster</titleShort>
+		<description>[PAWN_nameDef]'s own fuel was what the quarry used for blasting charges. [PAWN_pronoun] packed the holes and then ran. [PAWN_pronoun] never stood close enough to see one go off.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Mining>4</Mining>
+			<Construction>2</Construction>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_BoomadoeAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+</Defs>

@@ -31,6 +31,7 @@
 				<colorType>Hair</colorType>
 				<drawData>
 					<defaultData><layer>70</layer></defaultData>
+					<dataNorth><layer>10</layer></dataNorth>
 				</drawData>
 			</li>
 

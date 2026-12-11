@@ -360,4 +360,22 @@
 		</modExtensions>
 	</GeneDef>
 
+	<GeneDef>
+		<defName>MGC_RaceGene_Boomadoe</defName>
+		<label>boomadoe heritage</label>
+		<description>Makes her look like a boomadoe. Kids with mixed parents end up looking like whichever parent they got this from.</description>
+		<iconPath>UI/Icons/Xenotypes/Pigskin</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<canGenerateInGeneSet>false</canGenerateInGeneSet>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_RaceGene</li>
+		</exclusionTags>
+		<modExtensions>
+			<li Class="BigAndSmall.PawnExtension">
+				<thingDefSwap>MGC_Boomadoe</thingDefSwap>
+			</li>
+		</modExtensions>
+	</GeneDef>
 </Defs>

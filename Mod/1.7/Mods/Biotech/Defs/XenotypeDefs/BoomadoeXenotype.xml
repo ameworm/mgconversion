@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<XenotypeDef>
+		<defName>MGC_Boomadoe</defName>
+		<label>boomadoe</label>
+		<description>Boomadoes are calm antelope girls with a big sac of chemfuel on their backs. Every few days they can top up the colony's fuel, and they're handy at the workbench.\n\nThey're slow, and they're scared of fire, which is fair, since if one dies she goes up in a fireball. Raiders call them fusebacks and try not to fight them up close.</description>
+		<descriptionShort>Calm antelope girls who make chemfuel. Good crafters, slow, scared of fire, and they explode when they die.</descriptionShort>
+		<iconPath>UI/Icons/Xenotypes/Pigskin</iconPath>
+		<inheritable>true</inheritable>
+		<factionlessGenerationWeight>2</factionlessGenerationWeight>
+		<genes>
+			<li>AptitudeStrong_Crafting</li>
+			<li>Aggression_DeadCalm</li>
+			<li>FireTerror</li>
+			<li>MoveSpeed_Slow</li>
+			<li>MGC_ChemfuelSac</li>
+		</genes>
+		<modExtensions>
+			<li Class="BigAndSmall.XenotypeExtension">
+				<setRace>MGC_Boomadoe</setRace>
+				<forceRace>true</forceRace>
+			</li>
+			<li Class="MGConversion.XenotypeBackstoryExtension">
+				<filters>
+					<li>
+						<categoriesChildhood>
+							<li>MGC_BoomadoeChild</li>
+						</categoriesChildhood>
+						<categoriesAdulthood>
+							<li>MGC_BoomadoeAdult</li>
+						</categoriesAdulthood>
+						<commonality>0.8</commonality>
+					</li>
+					<li>
+						<categories>
+							<li>Outlander</li>
+						</categories>
+						<commonality>0.2</commonality>
+					</li>
+				</filters>
+			</li>
+		</modExtensions>
+	</XenotypeDef>
+</Defs>

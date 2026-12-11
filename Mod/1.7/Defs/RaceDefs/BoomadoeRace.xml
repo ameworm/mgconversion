@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<HediffDef ParentName="BS_DefaultRaceTracker">
+		<defName>MGC_Boomadoe_Race</defName>
+		<label>boomadoe</label>
+		<description>Antelope girl with a big chemfuel sac on her back. Calm, slow, and best kept away from open flames. Raiders call them fusebacks.</description>
+		<defaultLabelColor>(0.95, 0.60, 0.25)</defaultLabelColor>
+		<comps>
+			<li Class="BigAndSmall.CompProperties_Race">
+				<canSwapAwayFrom>true</canSwapAwayFrom>
+				<bodyDefOverride>Male</bodyDefOverride>
+				<bodyDefOverride_Female>Female</bodyDefOverride_Female>
+				<hairColorOverride>
+					<li>(190, 150, 100)</li>
+					<li>(210, 180, 130)</li>
+					<li>(235, 220, 190)</li>
+					<li>(130, 90, 60)</li>
+					<li>(150, 135, 120)</li>
+					<li>(150, 135, 120)</li>  <!-- dummy, b&s never picks the last one -->
+				</hairColorOverride>
+			</li>
+		</comps>
+		<renderNodeProperties>
+			<li>
+				<debugLabel>Boomadoe ears</debugLabel>
+				<nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
+				<workerClass>MGConversion.PawnRenderNodeWorker_RaceEars</workerClass>
+				<texPath>Things/Pawn/BodyParts/Boomadoe/Ears</texPath>
+				<parentTagDef>Head</parentTagDef>
+				<skipFlag>Hair</skipFlag>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<colorType>Hair</colorType>
+				<drawData>
+					<defaultData><layer>70</layer></defaultData>
+					<dataNorth><layer>10</layer></dataNorth>
+				</drawData>
+			</li>
+
+			<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
+				<debugLabel>Boomadoe sac</debugLabel>
+				<nodeClass>BigAndSmall.PawnRenderNode_Ultimate</nodeClass>
+				<parentTagDef>Body</parentTagDef>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<shader>Cutout</shader>
+				<conditionalGraphics>
+					<texturePaths><li>Things/Pawn/BodyParts/Boomadoe/Sac</li></texturePaths>
+					<colorA><color>(0.93, 0.83, 0.47)</color><useRottedColor>true</useRottedColor></colorA>
+				</conditionalGraphics>
+				<drawData>
+					<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+					<defaultData><layer>-2</layer></defaultData>
+					<dataNorth><layer>90</layer></dataNorth>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+	</HediffDef>
+
+	<ThingDef ParentName="Human" BS_Alt="ThingDef_AlienRace">
+		<defName>MGC_Boomadoe</defName>
+		<label>boomadoe</label>
+		<description>Antelope girl with a big chemfuel sac on her back. Calm, slow, and best kept away from open flames. Raiders call them fusebacks.</description>
+		<modExtensions>
+			<li Class="BigAndSmall.RaceExtension">
+				<raceHediff>MGC_Boomadoe_Race</raceHediff>
+				<femaleGenderChance>1</femaleGenderChance>
+			</li>
+		</modExtensions>
+	</ThingDef>
+</Defs>

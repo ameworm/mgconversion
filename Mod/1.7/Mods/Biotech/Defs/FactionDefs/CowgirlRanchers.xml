@@ -17,6 +17,7 @@
 		<xenotypeSet Inherit="False">
 			<xenotypeChances>
 				<MGC_Cowgirl>999</MGC_Cowgirl>
+				<MGC_Boomadoe>150</MGC_Boomadoe>
 			</xenotypeChances>
 		</xenotypeSet>
 		<backstoryFilters Inherit="False">

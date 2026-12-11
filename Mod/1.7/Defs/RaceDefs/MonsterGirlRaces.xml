@@ -25,6 +25,7 @@
 					<defaultData>
 						<layer>70</layer>
 					</defaultData>
+					<dataNorth><layer>10</layer></dataNorth>
 				</drawData>
 			</li>
 		</renderNodeProperties>
@@ -82,6 +83,7 @@
 					<defaultData>
 						<layer>70</layer>
 					</defaultData>
+					<dataNorth><layer>10</layer></dataNorth>
 				</drawData>
 			</li>
 		</renderNodeProperties>
@@ -637,6 +639,7 @@
 				<colorType>Hair</colorType>
 				<drawData>
 					<defaultData><layer>70</layer></defaultData>
+					<dataNorth><layer>10</layer></dataNorth>
 				</drawData>
 			</li>
 
@@ -762,6 +765,7 @@
 				<colorType>Hair</colorType>
 				<drawData>
 					<defaultData><layer>70</layer></defaultData>
+					<dataNorth><layer>10</layer></dataNorth>
 				</drawData>
 			</li>
 
@@ -840,6 +844,7 @@
 				<colorType>Hair</colorType>
 				<drawData>
 					<defaultData><layer>70</layer></defaultData>
+					<dataNorth><layer>10</layer></dataNorth>
 				</drawData>
 			</li>
 

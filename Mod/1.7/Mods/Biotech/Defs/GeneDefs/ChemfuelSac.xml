@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<GeneDef>
+		<defName>MGC_ChemfuelSac</defName>
+		<label>chemfuel sac</label>
+		<description>Carriers grow a sac that slowly fills with chemfuel. Every few days she can empty it out for a batch of fuel. Kids don't make any, and neither does anyone who's starving.\n\nWhen she dies, the sac goes up in a fireball.</description>
+		<iconPath>UI/Icons/Genes/Gene_FireResistant</iconPath>
+		<displayCategory>Miscellaneous</displayCategory>
+		<biostatCpx>1</biostatCpx>
+		<biostatMet>-1</biostatMet>
+		<modExtensions>
+			<li Class="BigAndSmall.PawnExtension">
+				<applyBodyHediff>
+					<li>
+						<hediff>MGC_ChemfuelSac</hediff>
+					</li>
+				</applyBodyHediff>
+			</li>
+		</modExtensions>
+	</GeneDef>
+
+	<HediffDef>
+		<defName>MGC_ChemfuelSac</defName>
+		<label>chemfuel sac</label>
+		<description>She has a sac full of chemfuel. It refills every few days, and it explodes if she dies.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(0.95, 0.60, 0.25)</defaultLabelColor>
+		<isBad>false</isBad>
+		<everCurableByItem>false</everCurableByItem>
+		<stages>
+			<li>
+				<hungerRateFactorOffset>0.1</hungerRateFactorOffset>
+			</li>
+		</stages>
+		<comps>
+			<li Class="MGConversion.HediffCompProperties_Produce">
+				<thing>Chemfuel</thing>
+				<count>10</count>
+				<intervalDays>3</intervalDays>
+			</li>
+			<li Class="HediffCompProperties_ExplodeOnDeath">
+				<explosionRadius>2.9</explosionRadius>
+				<damageDef>Flame</damageDef>
+				<damageAmount>-1</damageAmount>
+				<destroyGear>false</destroyGear>
+				<destroyBody>false</destroyBody>
+			</li>
+		</comps>
+	</HediffDef>
+</Defs>
