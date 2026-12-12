@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Combat Extended</li>
+		</mods>
+		<match Class="PatchOperationSequence">
+			<operations>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/HediffDef[defName="MGC_Megascarab_Race"]/stages/li/statOffsets/ArmorRating_Sharp</xpath>
+					<value><ArmorRating_Sharp>2.5</ArmorRating_Sharp></value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/HediffDef[defName="MGC_Megascarab_Race"]/stages/li/statOffsets/ArmorRating_Blunt</xpath>
+					<value><ArmorRating_Blunt>6</ArmorRating_Blunt></value>
+				</li>
+
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/HediffDef[defName="MGC_Spelopede_Race"]/stages/li/statOffsets/ArmorRating_Sharp</xpath>
+					<value><ArmorRating_Sharp>1.5</ArmorRating_Sharp></value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/HediffDef[defName="MGC_Spelopede_Race"]/stages/li/statOffsets/ArmorRating_Blunt</xpath>
+					<value><ArmorRating_Blunt>4</ArmorRating_Blunt></value>
+				</li>
+
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/HediffDef[defName="MGC_Megaspider_Race"]/stages/li/statOffsets/ArmorRating_Sharp</xpath>
+					<value><ArmorRating_Sharp>3.5</ArmorRating_Sharp></value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/HediffDef[defName="MGC_Megaspider_Race"]/stages/li/statOffsets/ArmorRating_Blunt</xpath>
+					<value><ArmorRating_Blunt>8</ArmorRating_Blunt></value>
+				</li>
+
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/HediffDef[defName="MGC_Gargoyle_Race"]/stages/li/statOffsets/ArmorRating_Sharp</xpath>
+					<value><ArmorRating_Sharp>2</ArmorRating_Sharp></value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/HediffDef[defName="MGC_Gargoyle_Race"]/stages/li/statOffsets/ArmorRating_Blunt</xpath>
+					<value><ArmorRating_Blunt>8</ArmorRating_Blunt></value>
+				</li>
+			</operations>
+		</match>
+	</Operation>
+</Patch>
