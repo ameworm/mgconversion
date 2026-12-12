@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<ScenPartDef>
+		<defName>MGC_StartHostile</defName>
+		<label>start hostile with faction</label>
+		<category>Misc</category>
+		<scenPartClass>MGConversion.ScenPart_StartHostile</scenPartClass>
+		<selectionWeight>0</selectionWeight>
+		<summaryPriority>300</summaryPriority>
+		<maxUses>1</maxUses>
+	</ScenPartDef>
+
+	<PawnKindDef ParentName="BasePlayerPawnKind">
+		<defName>MGC_DeserterColonist</defName>
+		<label>deserter</label>
+		<defaultFactionDef>PlayerColony</defaultFactionDef>
+		<chemicalAddictionChance>0.06</chemicalAddictionChance>
+		<apparelTags>
+			<li>IndustrialBasic</li>
+		</apparelTags>
+		<apparelAllowHeadgearChance>0</apparelAllowHeadgearChance>
+		<apparelMoney>350~600</apparelMoney>
+		<specificApparelRequirements>
+			<li>
+				<requiredTag>MGC_CollarInfantry</requiredTag>
+				<color>(68, 74, 44)</color>
+			</li>
+		</specificApparelRequirements>
+	</PawnKindDef>
+
+	<ScenarioDef ParentName="ScenarioBase">
+		<defName>MGC_CollarDeserters</defName>
+		<label>Collar Deserters</label>
+		<description>Three dog girls slipped out of an Iron Collar camp in the middle of the night with a stolen rifle and whatever they could carry. The Collar doesn't let deserters go, and they'll be coming.\n\nNote: You start at war with the Iron Collar, so expect raids early.</description>
+		<scenario>
+			<summary>Three dog girl deserters, at war with the Iron Collar from day one.</summary>
+			<parts>
+
+				<li Class="ScenPart_GameStartDialog">
+					<def>GameStartDialog</def>
+					<text>You walked out of camp in the middle of the night, still in uniform, with one stolen rifle between the three of you.\n\nBy morning someone will have noticed. The Collar keeps lists, and your names are on one now.\n\nFind somewhere to dig in.</text>
+					<closeSound>GameStartSting</closeSound>
+				</li>
+
+				<li Class="ScenPart_ConfigPage_ConfigureStartingPawns_Xenotypes">
+					<def>ConfigurePawnsXenotypes</def>
+					<pawnChoiceCount>8</pawnChoiceCount>
+					<customSummary>Start with three adult dog girls.</customSummary>
+					<overrideKinds>
+						<li>
+							<xenotype>MGC_Doggirl</xenotype>
+							<pawnKind>MGC_DeserterColonist</pawnKind>
+						</li>
+					</overrideKinds>
+					<xenotypeCounts>
+						<li>
+							<xenotype>MGC_Doggirl</xenotype>
+							<count>3</count>
+							<description>adult dog girl</description>
+							<requiredAtStart>true</requiredAtStart>
+							<allowedDevelopmentalStages>Adult</allowedDevelopmentalStages>
+						</li>
+					</xenotypeCounts>
+				</li>
+
+				<li Class="ScenPart_PlayerPawnsArriveMethod">
+					<def>PlayerPawnsArriveMethod</def>
+					<method>Standing</method>
+				</li>
+
+				<li Class="MGConversion.ScenPart_StartHostile">
+					<def>MGC_StartHostile</def>
+					<faction>MGC_IronCollar</faction>
+				</li>
+
+				<li Class="ScenPart_StartingResearch">
+					<def>StartingResearch</def>
+					<project>Electricity</project>
+				</li>
+				<li Class="ScenPart_StartingResearch">
+					<def>StartingResearch</def>
+					<project>Batteries</project>
+				</li>
+				<li Class="ScenPart_StartingResearch">
+					<def>StartingResearch</def>
+					<project>Stonecutting</project>
+				</li>
+				<li Class="ScenPart_StartingResearch">
+					<def>StartingResearch</def>
+					<project>Smithing</project>
+				</li>
+				<li Class="ScenPart_StartingResearch">
+					<def>StartingResearch</def>
+					<project>Gunsmithing</project>
+				</li>
+
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>Gun_AssaultRifle</thingDef>
+					<count>1</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>Gun_Autopistol</thingDef>
+					<count>2</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>MealSurvivalPack</thingDef>
+					<count>30</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>MedicineIndustrial</thingDef>
+					<count>15</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>Silver</thingDef>
+					<count>400</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>Steel</thingDef>
+					<count>450</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>WoodLog</thingDef>
+					<count>300</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>ComponentIndustrial</thingDef>
+					<count>20</count>
+				</li>
+
+			</parts>
+		</scenario>
+	</ScenarioDef>
+
+</Defs>

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<PawnKindDef ParentName="BasePlayerPawnKind">
+		<defName>MGC_RunawayDoll</defName>
+		<label>runaway porcelain</label>
+		<defaultFactionDef>PlayerColony</defaultFactionDef>
+		<chemicalAddictionChance>0</chemicalAddictionChance>
+		<apparelTags>
+			<li>IndustrialBasic</li>
+		</apparelTags>
+		<apparelAllowHeadgearChance>0</apparelAllowHeadgearChance>
+		<apparelMoney>100~250</apparelMoney>
+		<useFactionXenotypes>false</useFactionXenotypes>
+		<xenotypeSet Inherit="False">
+			<xenotypeChances>
+				<MGC_DollServant>0.7</MGC_DollServant>
+				<MGC_DollCombat>0.3</MGC_DollCombat>
+			</xenotypeChances>
+		</xenotypeSet>
+		<backstoryFiltersOverride>
+			<li>
+				<categoriesChildhood>
+					<li>MGC_PorcelainChild</li>
+				</categoriesChildhood>
+				<categoriesAdulthood>
+					<li>MGC_PorcelainFree</li>
+				</categoriesAdulthood>
+			</li>
+		</backstoryFiltersOverride>
+	</PawnKindDef>
+
+	<ScenarioDef ParentName="ScenarioBase">
+		<defName>MGC_RunawayDoll</defName>
+		<label>Runaway Doll</label>
+		<description>One porcelain doll got out of her owner's house with a kitchen knife and a few days of food. There's nobody else coming. She has to make it on her own.\n\nNote: This is a very hard start, especially if she rolls as a servant.</description>
+		<scenario>
+			<summary>One runaway porcelain doll, alone, with almost nothing.</summary>
+			<parts>
+
+				<li Class="ScenPart_GameStartDialog">
+					<def>GameStartDialog</def>
+					<text>The back door was unlocked for once. You didn't think about it, you just went.\n\nYou've got a kitchen knife, a few meals and the clothes you were cleaning in. Nobody is going to come looking for you to help.\n\nThis is your house now.</text>
+					<closeSound>GameStartSting</closeSound>
+				</li>
+
+				<li Class="ScenPart_ConfigPage_ConfigureStartingPawns_KindDefs">
+					<def>ConfigurePawnsKindDefs</def>
+					<pawnChoiceCount>8</pawnChoiceCount>
+					<leftBehindPawnKind>MGC_RunawayDoll</leftBehindPawnKind>
+					<kindCounts>
+						<li>
+							<kindDef>MGC_RunawayDoll</kindDef>
+							<count>1</count>
+							<requiredAtStart>true</requiredAtStart>
+						</li>
+					</kindCounts>
+				</li>
+
+				<li Class="ScenPart_PlayerPawnsArriveMethod">
+					<def>PlayerPawnsArriveMethod</def>
+					<method>Standing</method>
+				</li>
+
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>MeleeWeapon_Knife</thingDef>
+					<stuff>Steel</stuff>
+					<count>1</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>MealSimple</thingDef>
+					<count>6</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>MedicineHerbal</thingDef>
+					<count>4</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>Silver</thingDef>
+					<count>60</count>
+				</li>
+
+			</parts>
+		</scenario>
+	</ScenarioDef>
+
+</Defs>

@@ -30,4 +30,5 @@
 	<MGC_WarTaxWarLabel>War declared</MGC_WarTaxWarLabel>
 	<MGC_WarTaxWarText>{0} is done asking. They've declared war on your colony.</MGC_WarTaxWarText>
 	<MGC_BansheeWail>{0} let out a death wail as she fell.</MGC_BansheeWail>
+	<MGC_StartHostile>Start at war with {0}</MGC_StartHostile>
 </LanguageData>
