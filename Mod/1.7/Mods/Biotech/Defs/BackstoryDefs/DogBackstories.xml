@@ -1,0 +1,621 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<BackstoryDef>
+		<defName>MGC_Dog_KennelCadet</defName>
+		<title>kennel cadet</title>
+		<titleShort>cadet</titleShort>
+		<description>[PAWN_nameDef] was raised in a Collar barracks school. [PAWN_pronoun] learned to strip a rifle before [PAWN_pronoun] learned to read, and still stands up straight whenever an adult walks in.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Shooting>3</Shooting>
+			<Melee>2</Melee>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_DogChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Dog_MessHallPup</defName>
+		<title>mess hall pup</title>
+		<titleShort>pup</titleShort>
+		<description>[PAWN_nameDef] grew up under the tables of a Collar field kitchen. Every night [PAWN_pronoun] snuck scraps out to the sentries, and every sentry knew [PAWN_possessive] name.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Cooking>3</Cooking>
+			<Social>2</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_DogChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Dog_GarrisonStray</defName>
+		<title>garrison stray</title>
+		<titleShort>stray</titleShort>
+		<description>[PAWN_nameDef] lived off scraps behind a Collar garrison, digging through the trash and getting chased off by the guards. One day a sergeant stopped chasing and handed [PAWN_objective] a bowl of stew instead.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Melee>3</Melee>
+			<Mining>2</Mining>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_DogChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Dog_DrumPup</defName>
+		<title>drum pup</title>
+		<titleShort>drummer</titleShort>
+		<description>[PAWN_nameDef] beat the marching drum at Collar parades. [PAWN_pronoun] was loud, proud and physically unable to sit still for more than a minute.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Social>3</Social>
+			<Artistic>2</Artistic>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_DogChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Dog_BallChaser</defName>
+		<title>ball chaser</title>
+		<titleShort>chaser</titleShort>
+		<description>[PAWN_nameDef] chased anything anyone threw, no matter how far. The Collar figured that energy was going to waste and made [PAWN_objective] a message runner.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Animals>2</Animals>
+			<Social>2</Social>
+		</skillGains>
+		<forcedTraits>
+			<SpeedOffset>1</SpeedOffset>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_DogChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Dog_MedicsDaughter</defName>
+		<title>medic's daughter</title>
+		<titleShort>medic's kid</titleShort>
+		<description>[PAWN_nameDef]'s mother was a Collar field medic. [PAWN_pronoun] spent [PAWN_possessive] childhood holding bandages and handing over tools while wounded troopers tried very hard not to yelp in front of a kid.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Medicine>3</Medicine>
+			<Intellectual>2</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_DogChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Dog_CollarTrooper</defName>
+		<title>collar trooper</title>
+		<titleShort>trooper</titleShort>
+		<description>[PAWN_nameDef] spent years in the Collar's line infantry. Marching in step, digging trenches, marching some more. [PAWN_pronoun] can dig a foxhole faster than most people can find a shovel.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>5</Shooting>
+			<Construction>4</Construction>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_DogAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Dog_Breacher</defName>
+		<title>collar breacher</title>
+		<titleShort>breacher</titleShort>
+		<description>When the Collar needed a door kicked in, they sent [PAWN_nameDef]. [PAWN_pronoun] was first through every single time and has the scars to prove it.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>6</Melee>
+			<Shooting>3</Shooting>
+		</skillGains>
+		<forcedTraits>
+			<Tough>0</Tough>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_DogAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Dog_Marksman</defName>
+		<title>collar marksman</title>
+		<titleShort>marksman</titleShort>
+		<description>[PAWN_nameDef] was one of the Collar's best shots. [PAWN_pronoun] once lay in the same spot for two days straight, rain and all, waiting for one clean shot. [PAWN_pronoun] got it.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>8</Shooting>
+		</skillGains>
+		<forcedTraits>
+			<ShootingAccuracy>1</ShootingAccuracy>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_DogAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Dog_Quartermaster</defName>
+		<title>collar quartermaster</title>
+		<titleShort>quartermaster</titleShort>
+		<description>[PAWN_nameDef] ran a Collar supply depot and counted every bullet that went in or out. [PAWN_pronoun] still counts everything. Spoons, steps, the people in a room.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>5</Intellectual>
+			<Social>4</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_DogAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Dog_KennelMaster</defName>
+		<title>kennel master</title>
+		<titleShort>kennel master</titleShort>
+		<description>The Collar kept real war hounds, and [PAWN_nameDef] was in charge of them. The hounds loved [PAWN_objective]. The troopers made a lot of jokes about it, but never where the hounds could hear.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Animals>7</Animals>
+			<Melee>3</Melee>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_DogAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Dog_WarTaxCollector</defName>
+		<title>war tax collector</title>
+		<titleShort>tax collector</titleShort>
+		<description>[PAWN_nameDef] went door to door collecting the Collar's war tax, which is a polite name for protection money. Most people paid. [PAWN_pronoun] remembers the ones who didn't.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>5</Social>
+			<Shooting>4</Shooting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_DogAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Dog_DrillSergeant</defName>
+		<title>drill sergeant</title>
+		<titleShort>sergeant</titleShort>
+		<description>[PAWN_nameDef] trained new Collar recruits. [PAWN_pronoun] yelled at pups until they marched straight, and secretly cried at every graduation.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>6</Social>
+			<Melee>4</Melee>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_DogAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Dog_FieldMedic</defName>
+		<title>collar field medic</title>
+		<titleShort>medic</titleShort>
+		<description>[PAWN_nameDef] dragged wounded troopers out from under fire and patched them up in the mud. [PAWN_pronoun] has stitched people back together in places nobody should ever have to work.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Medicine>7</Medicine>
+			<Shooting>3</Shooting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_DogAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Dog_Deserter</defName>
+		<title>collar deserter</title>
+		<titleShort>deserter</titleShort>
+		<description>One night [PAWN_nameDef] walked off [PAWN_possessive] post and just kept walking. [PAWN_pronoun] has lived off the land ever since and doesn't like to talk about why [PAWN_pronoun] left.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Plants>5</Plants>
+			<Shooting>4</Shooting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_DogAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Dog_DisgracedSentry</defName>
+		<title>disgraced sentry</title>
+		<titleShort>sentry</titleShort>
+		<description>[PAWN_nameDef] fell asleep on watch, and that was the night a supply depot burned down. The Collar made [PAWN_objective] rebuild it by hand. [PAWN_pronoun] hasn't been allowed near a gun since.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Construction>6</Construction>
+			<Shooting>-2</Shooting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_DogAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Dog_PatrolLeader</defName>
+		<title>patrol leader</title>
+		<titleShort>patrol leader</titleShort>
+		<description>[PAWN_nameDef] led Collar border patrols for years. [PAWN_pronoun] knows every back road and every farm along the way, and which farmers will share their lunch.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>4</Shooting>
+			<Social>3</Social>
+			<Plants>3</Plants>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_DogAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Dog_Armorer</defName>
+		<title>collar armorer</title>
+		<titleShort>armorer</titleShort>
+		<description>[PAWN_nameDef] kept a whole regiment's rifles working out of a leaky tent. If it jammed, [PAWN_pronoun] fixed it. If it broke, [PAWN_pronoun] fixed it angrier.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Crafting>7</Crafting>
+			<Shooting>3</Shooting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_DogAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Dog_RegimentMascot</defName>
+		<title>regiment mascot</title>
+		<titleShort>mascot</titleShort>
+		<description>[PAWN_nameDef] was the Collar's official regiment mascot. [PAWN_pronoun] waved at crowds, marched at the front of parades and got headpats from generals. [PAWN_pronoun] never fired a single shot.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>7</Social>
+			<Shooting>-2</Shooting>
+			<Melee>-2</Melee>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_DogAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Dog_OfficersAide</defName>
+		<title>officer's aide</title>
+		<titleShort>aide</titleShort>
+		<description>[PAWN_nameDef] carried a Collar commander's papers for six years, and was in love with her the whole time. [PAWN_pronoun] never said a word about it.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>5</Social>
+			<Intellectual>4</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_DogAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Dog_LaundryGirl</defName>
+		<title>laundry girl</title>
+		<titleShort>laundry girl</titleShort>
+		<description>[PAWN_nameDef] washed the uniforms for a whole Collar company. [PAWN_pronoun] could get mud, blood and gun oil out of anything, and knew every trooper by the smell of their socks.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Crafting>3</Crafting>
+			<Social>2</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_DogChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Dog_ArmorySweeper</defName>
+		<title>armory sweeper</title>
+		<titleShort>sweeper</titleShort>
+		<description>[PAWN_nameDef] swept the floor of a Collar armory every day. By the end [PAWN_pronoun] could name every gun on the racks just from the sound it made being loaded.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Crafting>3</Crafting>
+			<Shooting>2</Shooting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_DogChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Dog_OfficersBrat</defName>
+		<title>officer's brat</title>
+		<titleShort>brat</titleShort>
+		<description>[PAWN_nameDef] was a Collar commander's daughter, and everyone in camp knew it, mostly because [PAWN_pronoun] told them. [PAWN_pronoun] was giving orders to grown troopers by age eight.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Social>4</Social>
+			<Plants>-2</Plants>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_DogChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Dog_BuglePup</defName>
+		<title>bugle pup</title>
+		<titleShort>bugler</titleShort>
+		<description>[PAWN_nameDef] played the bugle that woke the whole Collar camp at dawn, every single day. Everyone hated [PAWN_objective] a little bit. [PAWN_pronoun] loved it.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Artistic>3</Artistic>
+			<Social>2</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_DogChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Dog_WarOrphan</defName>
+		<title>war orphan</title>
+		<titleShort>orphan</titleShort>
+		<description>[PAWN_nameDef]'s town didn't pay the Collar's war tax. Afterwards, the Collar took [PAWN_objective] in and raised [PAWN_objective] as one of their own. [PAWN_pronoun] has complicated feelings about that.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Melee>3</Melee>
+			<Plants>2</Plants>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_DogChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Dog_TunnelPup</defName>
+		<title>tunnel pup</title>
+		<titleShort>tunnel pup</titleShort>
+		<description>[PAWN_nameDef] was small enough to fit through enemy tunnels, so the Collar sent [PAWN_objective] in to scout them. [PAWN_pronoun] got very good at the dark and very bad at small talk.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Mining>3</Mining>
+			<Melee>2</Melee>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_DogChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Dog_CampCook</defName>
+		<title>camp cook</title>
+		<titleShort>cook</titleShort>
+		<description>[PAWN_nameDef] fed an entire Collar regiment out of three pots, mostly beans and sausage. Nobody ever complained to [PAWN_possessive] face, and the one who did it behind [PAWN_possessive] back got smaller portions for a month.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Cooking>7</Cooking>
+			<Social>3</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_DogAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Dog_RadioOperator</defName>
+		<title>radio operator</title>
+		<titleShort>radio op</titleShort>
+		<description>[PAWN_nameDef] spent years with headphones on in a Collar command tent, passing orders down the line. [PAWN_pronoun] can still hear static when it gets too quiet.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>6</Intellectual>
+			<Social>4</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_DogAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Dog_TrenchEngineer</defName>
+		<title>trench engineer</title>
+		<titleShort>engineer</titleShort>
+		<description>[PAWN_nameDef] designed the Collar's trench lines. [PAWN_pronoun] thinks about every piece of ground in terms of where the dirt should go.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Construction>6</Construction>
+			<Mining>5</Mining>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_DogAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Dog_MortarChief</defName>
+		<title>mortar crew chief</title>
+		<titleShort>mortar chief</titleShort>
+		<description>[PAWN_nameDef] ran a Collar mortar team for years. [PAWN_pronoun] is very good at math under pressure and a little bit deaf in one ear.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>5</Shooting>
+			<Crafting>4</Crafting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_DogAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Dog_PenGuard</defName>
+		<title>slave pen guard</title>
+		<titleShort>pen guard</titleShort>
+		<description>[PAWN_nameDef] guarded the Collar's slave pens and never asked any questions. Then one day [PAWN_pronoun] did, and nobody liked the answers.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>4</Social>
+			<Melee>5</Melee>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_DogAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Dog_PrisonerOfWar</defName>
+		<title>prisoner of war</title>
+		<titleShort>POW</titleShort>
+		<description>[PAWN_nameDef] got captured fighting for the Collar and spent two years in an enemy work camp before a prisoner swap. [PAWN_pronoun] came back quieter and a lot harder to rattle.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Construction>5</Construction>
+			<Plants>4</Plants>
+		</skillGains>
+		<forcedTraits>
+			<Nerves>1</Nerves>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_DogAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Dog_BarracksBookie</defName>
+		<title>barracks bookie</title>
+		<titleShort>bookie</titleShort>
+		<description>[PAWN_nameDef] ran the betting in a Collar barracks. Races, fights, the weather, which sergeant would cry at graduation. The house always won.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>5</Social>
+			<Intellectual>4</Intellectual>
+		</skillGains>
+		<forcedTraits>
+			<Greedy>0</Greedy>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_DogAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Dog_RegimentalTailor</defName>
+		<title>regimental tailor</title>
+		<titleShort>tailor</titleShort>
+		<description>[PAWN_nameDef] kept a thousand Collar uniforms pressed, starched and mended. [PAWN_pronoun] can spot a crooked seam from across a parade ground and will tell you about it.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Crafting>7</Crafting>
+			<Artistic>3</Artistic>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_DogAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Dog_CombatEngineer</defName>
+		<title>combat engineer</title>
+		<titleShort>engineer</titleShort>
+		<description>[PAWN_nameDef] was a Collar combat engineer who blew up a bridge exactly on schedule. Unfortunately [PAWN_possessive] own regiment was running late and was still on it. Everyone lived. Nobody let [PAWN_objective] forget it.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Construction>5</Construction>
+			<Crafting>4</Crafting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_DogAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Dog_Recruiter</defName>
+		<title>collar recruiter</title>
+		<titleShort>recruiter</titleShort>
+		<description>[PAWN_nameDef] toured the Collar's territory talking pups into signing up. [PAWN_pronoun] was so good at it that half the regiment can name [PAWN_objective] as the reason they're there, and not all of them say it fondly.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>8</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_DogAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Dog_PensionedVeteran</defName>
+		<title>pensioned veteran</title>
+		<titleShort>veteran</titleShort>
+		<description>[PAWN_nameDef] retired from the Collar after twenty years with a bad knee, a small pension and a story for every occasion. The knee still tells [PAWN_objective] when it's going to rain.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>5</Shooting>
+			<Plants>4</Plants>
+		</skillGains>
+		<forcedTraits>
+			<SpeedOffset>-1</SpeedOffset>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_DogAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Dog_FailedMutineer</defName>
+		<title>failed mutineer</title>
+		<titleShort>mutineer</titleShort>
+		<description>When the Collar cut rations for the third time, [PAWN_nameDef] led a mutiny. It lasted a day and a half. [PAWN_pronoun] spent the next year digging latrines.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>5</Social>
+			<Melee>4</Melee>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_DogAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Dog_DecoratedCorporal</defName>
+		<title>decorated corporal</title>
+		<titleShort>corporal</titleShort>
+		<description>The Collar's highest honor is a headpat from the commander, in front of the whole regiment. [PAWN_nameDef] has eleven of them and remembers every single one.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>5</Shooting>
+			<Melee>5</Melee>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_DogAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Dog_MailCarrier</defName>
+		<title>collar mail carrier</title>
+		<titleShort>mail carrier</titleShort>
+		<description>[PAWN_nameDef] carried mail between Collar regiments. Every week there was one extra letter in the bag, written by [PAWN_objective], for a girl in the fourth.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>5</Social>
+			<Intellectual>3</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_DogAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+</Defs>

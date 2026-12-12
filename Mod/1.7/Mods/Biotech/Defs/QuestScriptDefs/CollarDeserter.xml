@@ -19,6 +19,16 @@
 				<color>(68, 74, 44)</color>
 			</li>
 		</specificApparelRequirements>
+		<backstoryFiltersOverride>
+			<li>
+				<categoriesChildhood>
+					<li>MGC_DogChild</li>
+				</categoriesChildhood>
+				<categoriesAdulthood>
+					<li>MGC_DogAdult</li>
+				</categoriesAdulthood>
+			</li>
+		</backstoryFiltersOverride>
 		<modExtensions>
 			<li Class="MGConversion.FactionIdeoExtension">
 				<faction>MGC_IronCollar</faction>
