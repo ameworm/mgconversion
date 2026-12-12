@@ -153,6 +153,7 @@ They buy and sell slaves like anything else, and they don't see what the fuss is
 			<tags>
 				<li>MGC_CollarOfficer</li>
 			</tags>
+			<canBeDesiredForIdeo>false</canBeDesiredForIdeo>
 			<defaultOutfitTags>
 				<li>Soldier</li>
 			</defaultOutfitTags>
@@ -205,6 +206,7 @@ They buy and sell slaves like anything else, and they don't see what the fuss is
 			<tags>
 				<li>MGC_CollarInfantry</li>
 			</tags>
+			<canBeDesiredForIdeo>false</canBeDesiredForIdeo>
 			<defaultOutfitTags>
 				<li>Soldier</li>
 			</defaultOutfitTags>
