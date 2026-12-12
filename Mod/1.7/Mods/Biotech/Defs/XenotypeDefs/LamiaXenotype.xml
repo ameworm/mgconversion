@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<XenotypeDef>
+		<defName>MGC_Lamia</defName>
+		<label>lamia</label>
+		<description>Lamias are snake girls from the deep desert. They run the dune tribes and they know it. They're pretty, smooth talkers and their coils hit hard up close.\n\nThey hate the cold, move a bit slow on land and think digging and hauling stone is beneath them.</description>
+		<descriptionShort>Proud desert snake girls. Pretty, good talkers and strong in melee, but slow, bad in the cold and bad at mining and construction.</descriptionShort>
+		<iconPath>BS_Traits/snek</iconPath>
+		<inheritable>true</inheritable>
+		<factionlessGenerationWeight>2</factionlessGenerationWeight>
+		<genes>
+			<li>MaxTemp_LargeIncrease</li>
+			<li>MinTemp_SmallIncrease</li>
+			<li>Beauty_Pretty</li>
+			<li>AptitudeStrong_Social</li>
+			<li>MeleeDamage_Strong</li>
+			<li>AptitudePoor_Mining</li>
+			<li>AptitudePoor_Construction</li>
+			<li>MGC_RaceGene_Lamia</li>
+		</genes>
+		<modExtensions>
+			<li Class="BigAndSmall.XenotypeExtension">
+				<setRace>MGC_Lamia</setRace>
+				<forceRace>true</forceRace>
+			</li>
+		</modExtensions>
+	</XenotypeDef>
+
+	<GeneDef>
+		<defName>MGC_RaceGene_Lamia</defName>
+		<label>lamia heritage</label>
+		<description>Makes her look like a lamia. Kids with mixed parents end up looking like whichever parent they got this from.</description>
+		<iconPath>BS_Traits/snek</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<canGenerateInGeneSet>false</canGenerateInGeneSet>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<exclusionTags>
+			<li>MGC_RaceGene</li>
+		</exclusionTags>
+		<modExtensions>
+			<li Class="BigAndSmall.PawnExtension">
+				<thingDefSwap>MGC_Lamia</thingDefSwap>
+			</li>
+		</modExtensions>
+	</GeneDef>
+</Defs>

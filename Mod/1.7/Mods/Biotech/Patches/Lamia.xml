@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/HediffDef[defName="MGC_Lamia_Race"]/modExtensions/li[@Class="BigAndSmall.PawnExtension"]</xpath>
+		<value>
+			<forcedEndogenes>
+				<li>Body_Standard</li>
+				<li>Body_FemaleOnly</li>
+			</forcedEndogenes>
+		</value>
+	</Operation>
+
+	<!-- dune tribe chiefs and leader are lamias, everyone else stays salamander/fennec -->
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/FactionDef[defName="TribeSavageImpid"]</xpath>
+		<value>
+			<li Class="MGConversion.RankXenotypeExtension">
+				<xenotype>MGC_Lamia</xenotype>
+				<kinds>
+					<li>Tribal_ChiefRanged</li>
+					<li>Tribal_ChiefMelee</li>
+				</kinds>
+			</li>
+		</value>
+	</Operation>
+</Patch>

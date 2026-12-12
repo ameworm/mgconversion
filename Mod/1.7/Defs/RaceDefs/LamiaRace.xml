@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<HediffDef ParentName="BS_DefaultRaceTracker">
+		<defName>MGC_Lamia_Race</defName>
+		<label>lamia</label>
+		<description>Snake girl from the deep desert. Proud, pretty and very sure she's better than you.</description>
+		<defaultLabelColor>(0.85, 0.7, 0.35)</defaultLabelColor>
+		<stages Inherit="False">
+			<li>
+				<statFactors>
+					<MaxNutrition>4.0</MaxNutrition>
+					<EatingSpeed>1.5</EatingSpeed>
+				</statFactors>
+				<statOffsets>
+					<MoveSpeed>-0.5</MoveSpeed>
+				</statOffsets>
+			</li>
+		</stages>
+		<comps>
+			<li Class="BigAndSmall.CompProperties_Race">
+				<canSwapAwayFrom>true</canSwapAwayFrom>
+				<bodyDefOverride>Male</bodyDefOverride>
+				<bodyDefOverride_Female>Female</bodyDefOverride_Female>
+				<skinColorOverride>
+					<li>(225, 190, 150)</li>
+					<li>(198, 150, 105)</li>
+					<li>(160, 110, 70)</li>
+					<li>(120, 80, 50)</li>
+					<li>(120, 80, 50)</li>  <!-- dummy, b&s never picks the last one -->
+				</skinColorOverride>
+				<hairColorOverride>
+					<li>(25, 22, 20)</li>
+					<li>(215, 170, 80)</li>
+					<li>(170, 90, 50)</li>
+					<li>(40, 80, 55)</li>
+					<li>(230, 225, 210)</li>
+					<li>(230, 225, 210)</li>  <!-- dummy, b&s never picks the last one -->
+				</hairColorOverride>
+			</li>
+		</comps>
+		<renderNodeProperties>
+			<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
+				<debugLabel>Lamia tail</debugLabel>
+				<nodeClass>BigAndSmall.PawnRenderNode_Ultimate</nodeClass>
+				<workerClass>BigAndSmall.PawnRenderNodeWorker_BodyTypeOffsets</workerClass>
+				<parentTagDef>Body</parentTagDef>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<colorType>Skin</colorType>
+				<shader>BS_TransparentThreeColor</shader>
+				<conditionalGraphics>
+					<replacementDef>BS_SnekGraphicSet</replacementDef>
+				</conditionalGraphics>
+				<drawSize>(1.625,1.625)</drawSize>
+				<drawData>
+					<scaleOffsetByBodySize>false</scaleOffsetByBodySize>
+					<dataNorth> <offset>(0, 0, -0.3067)</offset> <layer>79</layer> </dataNorth>
+					<dataSouth> <offset>(0, -0.0001, -0.3067)</offset> <layer>20</layer> </dataSouth>
+					<dataEast> <offset>(-0.3067, -0.0001, -0.3067)</offset> <layer>20</layer> </dataEast>
+					<dataWest> <offset>(0.3067, -0.0001, -0.3067)</offset> <layer>20</layer> </dataWest>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+		<modExtensions>
+			<li Class="BigAndSmall.PawnExtension">
+				<traitIcon>BS_Traits/snek</traitIcon>
+				<internalDamageDivisor>0.4</internalDamageDivisor>
+				<bodyPosOffset>0.6</bodyPosOffset>
+				<renderCacheOff>true</renderCacheOff>
+			</li>
+			<li Class="BigAndSmall.HasCustomizableGraphics">
+				<tag><TailGraphics/></tag>
+				<colorA>true</colorA>
+				<colorB>true</colorB>
+			</li>
+		</modExtensions>
+	</HediffDef>
+
+	<ThingDef ParentName="Human" BS_Alt="ThingDef_AlienRace">
+		<defName>MGC_Lamia</defName>
+		<label>lamia</label>
+		<description>Snake girl from the deep desert. Proud, pretty and very sure she's better than you.</description>
+		<race>
+			<body>BS_SnakeHuman</body>
+			<useLeatherFrom>Cobra</useLeatherFrom>
+			<makesFootprints>false</makesFootprints>
+		</race>
+		<modExtensions>
+			<li Class="BigAndSmall.RaceExtension">
+				<raceHediff>MGC_Lamia_Race</raceHediff>
+				<femaleGenderChance>1</femaleGenderChance>
+			</li>
+		</modExtensions>
+	</ThingDef>
+</Defs>
