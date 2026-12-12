@@ -1,24 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
-	<!-- editing vanilla pawnkinds bc infestations and ancient pods use them hardcoded -->
+	<!-- editing vanilla pawnkinds bc infestations and ancient pods use them hardcoded. AM_ ones are ancient urban ruins copies -->
 	<Operation Class="PatchOperationReplace">
-		<xpath>Defs/PawnKindDef[defName="Megascarab"]/race</xpath>
+		<xpath>Defs/PawnKindDef[defName="Megascarab" or defName="AM_Megascarab"]/race</xpath>
 		<value><race>MGC_Megascarab</race></value>
 	</Operation>
 
 	<Operation Class="PatchOperationReplace">
-		<xpath>Defs/PawnKindDef[defName="Spelopede"]/race</xpath>
+		<xpath>Defs/PawnKindDef[defName="Spelopede" or defName="AM_Spelopede"]/race</xpath>
 		<value><race>MGC_Spelopede</race></value>
 	</Operation>
 
 	<Operation Class="PatchOperationReplace">
-		<xpath>Defs/PawnKindDef[defName="Megaspider"]/race</xpath>
+		<xpath>Defs/PawnKindDef[defName="Megaspider" or defName="AM_Megaspider"]/race</xpath>
 		<value><race>MGC_Megaspider</race></value>
 	</Operation>
 
 	<!-- one empty li per human life stage, hives use lifeStages count to pick the spawn age -->
 	<Operation Class="PatchOperationReplace">
-		<xpath>Defs/PawnKindDef[defName="Megascarab" or defName="Spelopede" or defName="Megaspider"]/lifeStages</xpath>
+		<xpath>Defs/PawnKindDef[defName="Megascarab" or defName="Spelopede" or defName="Megaspider" or defName="AM_Megascarab" or defName="AM_Spelopede" or defName="AM_Megaspider"]/lifeStages</xpath>
 		<value>
 			<lifeStages>
 				<li />
@@ -31,7 +31,7 @@
 	</Operation>
 
 	<Operation Class="PatchOperationAdd">
-		<xpath>Defs/PawnKindDef[defName="Megascarab" or defName="Spelopede" or defName="Megaspider"]</xpath>
+		<xpath>Defs/PawnKindDef[defName="Megascarab" or defName="Spelopede" or defName="Megaspider" or defName="AM_Megascarab" or defName="AM_Spelopede" or defName="AM_Megaspider"]</xpath>
 		<value>
 			<startingHediffs>
 				<li>
