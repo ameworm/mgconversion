@@ -1,0 +1,637 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<BackstoryDef>
+		<defName>MGC_Hive_GrubTender</defName>
+		<title>grub tender</title>
+		<titleShort>tender</titleShort>
+		<description>[PAWN_nameDef] fed jelly to the newest grubs before [PAWN_pronoun] could even walk straight. The grubs didn't mind the spills.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Animals>3</Animals>
+			<Medicine>1</Medicine>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HiveChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Hive_TunnelRunt</defName>
+		<title>tunnel runt</title>
+		<titleShort>runt</titleShort>
+		<description>[PAWN_nameDef] was the smallest of [PAWN_possessive] clutch, so [PAWN_pronoun] got sent into the tunnels nobody else could fit through.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Mining>3</Mining>
+			<Melee>1</Melee>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HiveChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Hive_JellyThief</defName>
+		<title>jelly thief</title>
+		<titleShort>thief</titleShort>
+		<description>[PAWN_nameDef] kept sneaking into the jelly stores. The guards chased [PAWN_objective] out so many times that they eventually just stopped bothering.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Cooking>2</Cooking>
+			<Melee>1</Melee>
+		</skillGains>
+		<forcedTraits>
+			<Gourmand>0</Gourmand>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_HiveChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Hive_ClickTalkLearner</defName>
+		<title>click-talk learner</title>
+		<titleShort>learner</titleShort>
+		<description>Before [PAWN_nameDef] learned anything else, [PAWN_pronoun] learned the clicks and taps the hive uses to talk. [PAWN_pronoun] still clicks when [PAWN_pronoun]'s nervous.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Social>2</Social>
+			<Artistic>2</Artistic>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HiveChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Hive_RancherFoundling</defName>
+		<title>rancher foundling</title>
+		<titleShort>foundling</titleShort>
+		<description>[PAWN_nameDef]'s egg rolled away during a hive move. Some cow girl ranchers found it in the grass and raised what hatched out on their farm.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Plants>2</Plants>
+			<Animals>2</Animals>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HiveOutsideChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Hive_LabHatchling</defName>
+		<title>lab hatchling</title>
+		<titleShort>hatchling</titleShort>
+		<description>[PAWN_nameDef] hatched in a research tank with scientists watching and taking notes. [PAWN_pronoun] grew up flinching at clipboards.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Intellectual>3</Intellectual>
+		</skillGains>
+		<forcedTraits>
+			<Nerves>-1</Nerves>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_HiveOutsideChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Hive_JellyHauler</defName>
+		<title>jelly hauler</title>
+		<titleShort>hauler</titleShort>
+		<description>[PAWN_nameDef] carried jelly from the glow pods to the stores, every day, all day. It was boring, and [PAWN_pronoun] was very good at it.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Cooking>2</Cooking>
+			<Plants>2</Plants>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HiveAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Hive_TunnelDigger</defName>
+		<title>tunnel digger</title>
+		<titleShort>digger</titleShort>
+		<description>[PAWN_nameDef] dug the hive deeper and deeper into the mountain. Cave-ins happened, and [PAWN_pronoun] always dug [PAWN_objective]self back out.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Mining>6</Mining>
+			<Construction>2</Construction>
+		</skillGains>
+		<forcedTraits>
+			<Tough>0</Tough>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_HiveAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Hive_HiveGuard</defName>
+		<title>hive guard</title>
+		<titleShort>guard</titleShort>
+		<description>[PAWN_nameDef] stood at the tunnel mouth and made sure nothing got in. Nothing did.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>6</Melee>
+		</skillGains>
+		<forcedTraits>
+			<Brawler>0</Brawler>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_HiveAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Hive_BroodNurse</defName>
+		<title>brood nurse</title>
+		<titleShort>nurse</titleShort>
+		<description>[PAWN_nameDef] kept the eggs warm and the grubs fed, and checked on every single one of them before resting.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Medicine>4</Medicine>
+			<Animals>3</Animals>
+		</skillGains>
+		<forcedTraits>
+			<Kind>0</Kind>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_HiveAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Hive_QueensAttendant</defName>
+		<title>queen's attendant</title>
+		<titleShort>attendant</titleShort>
+		<description>[PAWN_nameDef] groomed the queen and carried her messages around the hive. The queen liked [PAWN_objective] best, for a while.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>5</Social>
+			<Artistic>1</Artistic>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HiveAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Hive_HiveScout</defName>
+		<title>hive scout</title>
+		<titleShort>scout</titleShort>
+		<description>[PAWN_nameDef] went out ahead of the swarm looking for new places to dig a hive. [PAWN_pronoun] got lost a lot, but always found something.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>2</Melee>
+			<Plants>2</Plants>
+			<Animals>2</Animals>
+		</skillGains>
+		<forcedTraits>
+			<SpeedOffset>1</SpeedOffset>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_HiveAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Hive_HiveDeserter</defName>
+		<title>hive deserter</title>
+		<titleShort>deserter</titleShort>
+		<description>One day [PAWN_nameDef] wandered off from the hive to look at something, and just never went back. Nobody came after [PAWN_objective].</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Plants>3</Plants>
+			<Crafting>2</Crafting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HiveOutsideAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Hive_PitFighter</defName>
+		<title>pit fighter</title>
+		<titleShort>fighter</titleShort>
+		<description>Pirates caught [PAWN_nameDef] and sold [PAWN_objective] to an arena, where the crowds paid to watch the bug girl fight. [PAWN_pronoun] won most of the time.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>7</Melee>
+			<Social>-2</Social>
+		</skillGains>
+		<forcedTraits>
+			<Bloodlust>0</Bloodlust>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_HiveOutsideAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Hive_ResearchSpecimen</defName>
+		<title>research specimen</title>
+		<titleShort>specimen</titleShort>
+		<description>[PAWN_nameDef] spent years in a lab cage being poked and measured. [PAWN_pronoun] taught [PAWN_objective]self to read the scientists' notes upside down.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>5</Intellectual>
+			<Social>-1</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HiveOutsideAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Hive_SyndicateWeaver</defName>
+		<title>syndicate weaver</title>
+		<titleShort>weaver</titleShort>
+		<description>[PAWN_nameDef] spun and wove for the silk syndicate. [PAWN_pronoun] was the only bug they ever let near the looms.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Crafting>6</Crafting>
+			<Artistic>2</Artistic>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HiveOutsideAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Hive_JellyPeddler</defName>
+		<title>jelly peddler</title>
+		<titleShort>peddler</titleShort>
+		<description>[PAWN_nameDef] sold insect jelly to the coven for their potions. The witches knew [PAWN_pronoun] was overcharging and paid anyway.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>3</Social>
+			<Cooking>3</Cooking>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HiveOutsideAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Hive_PestController</defName>
+		<title>pest controller</title>
+		<titleShort>exterminator</titleShort>
+		<description>A town hired [PAWN_nameDef] to clear out a hive in their hills. [PAWN_pronoun] did it, but it was awkward for everyone involved.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>4</Melee>
+			<Mining>2</Mining>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HiveOutsideAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Hive_RanchHand</defName>
+		<title>ranch hand</title>
+		<titleShort>ranch hand</titleShort>
+		<description>[PAWN_nameDef] worked on a cow girl ranch, mending fences and herding muffalo. Nobody there minded the extra legs.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Plants>4</Plants>
+			<Animals>3</Animals>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HiveOutsideAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Hive_WallDweller</defName>
+		<title>wall dweller</title>
+		<titleShort>dweller</titleShort>
+		<description>[PAWN_nameDef] lived inside a colony's walls for a whole year, coming out at night to eat from their pantry. They blamed it on rats.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Mining>3</Mining>
+			<Construction>2</Construction>
+		</skillGains>
+		<forcedTraits>
+			<NightOwl>0</NightOwl>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_HiveOutsideAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+	<BackstoryDef>
+		<defName>MGC_Hive_EggRoller</defName>
+		<title>egg roller</title>
+		<titleShort>roller</titleShort>
+		<description>[PAWN_nameDef] rolled the new eggs down into the warm chambers. [PAWN_pronoun] dropped one once and never really forgave [PAWN_objective]self.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Animals>2</Animals>
+			<Medicine>1</Medicine>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HiveChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Hive_GlowPodSitter</defName>
+		<title>glow pod sitter</title>
+		<titleShort>sitter</titleShort>
+		<description>[PAWN_nameDef] spent whole days sitting with the glow pods, watching them slowly swell and brighten.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Plants>3</Plants>
+			<Intellectual>1</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HiveChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Hive_ClutchBrawler</defName>
+		<title>clutch brawler</title>
+		<titleShort>brawler</titleShort>
+		<description>[PAWN_nameDef] fought [PAWN_possessive] clutch sisters every day for the best spot next to the jelly. [PAWN_pronoun] usually got it.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Melee>3</Melee>
+			<Social>-1</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HiveChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Hive_EchoListener</defName>
+		<title>echo listener</title>
+		<titleShort>listener</titleShort>
+		<description>[PAWN_nameDef] learned to tell the tunnels apart just by the way they echoed. [PAWN_pronoun] never once got lost in the dark.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Mining>2</Mining>
+			<Intellectual>2</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HiveChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Hive_LateMolter</defName>
+		<title>late molter</title>
+		<titleShort>molter</titleShort>
+		<description>[PAWN_nameDef] molted late and stayed small and soft-shelled long after the others. [PAWN_pronoun] spent a lot of that time alone, drawing in the dirt.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Artistic>2</Artistic>
+			<Social>1</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HiveChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Hive_SurfacePeeker</defName>
+		<title>surface peeker</title>
+		<titleShort>peeker</titleShort>
+		<description>[PAWN_nameDef] kept sneaking up to the tunnel mouth to look at the sky. [PAWN_pronoun] stayed too long once and got [PAWN_possessive] antennae sunburnt.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Animals>2</Animals>
+			<Plants>1</Plants>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HiveChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Hive_JellyBrewer</defName>
+		<title>jelly brewer</title>
+		<titleShort>brewer</titleShort>
+		<description>[PAWN_nameDef] mixed the hive's jelly in big batches and fussed over every one until the taste was just right.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Cooking>6</Cooking>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HiveAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Hive_HiveBuilder</defName>
+		<title>hive builder</title>
+		<titleShort>builder</titleShort>
+		<description>[PAWN_nameDef] shaped the hive walls out of packed dirt and spit. Some of [PAWN_possessive] arches were honestly kind of pretty.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Construction>6</Construction>
+			<Artistic>2</Artistic>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HiveAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Hive_WallTender</defName>
+		<title>wall tender</title>
+		<titleShort>tender</titleShort>
+		<description>[PAWN_nameDef] went around the hive patching cracks before they could turn into cave-ins.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Construction>4</Construction>
+			<Mining>3</Mining>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HiveAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Hive_GlowPodFarmer</defName>
+		<title>glow pod farmer</title>
+		<titleShort>farmer</titleShort>
+		<description>[PAWN_nameDef] grew the glow pods that all the hive's jelly comes from. Without [PAWN_objective], everyone would have gone hungry.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Plants>6</Plants>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HiveAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Hive_CorpseHauler</defName>
+		<title>corpse hauler</title>
+		<titleShort>hauler</titleShort>
+		<description>[PAWN_nameDef] dragged the dead out of the hive, bugs and intruders both. Somebody had to, and it never bothered [PAWN_objective].</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Medicine>2</Medicine>
+			<Mining>2</Mining>
+		</skillGains>
+		<forcedTraits>
+			<Nerves>1</Nerves>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_HiveAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Hive_SwarmLeader</defName>
+		<title>swarm leader</title>
+		<titleShort>leader</titleShort>
+		<description>Whenever the hive went to fight, [PAWN_nameDef] led the swarm of smaller bugs out in front.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>5</Melee>
+			<Social>3</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HiveAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Hive_NightSentry</defName>
+		<title>night sentry</title>
+		<titleShort>sentry</titleShort>
+		<description>[PAWN_nameDef] kept watch while the hive slept, always next to the same sentry from the next tunnel over. They talked about everything.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>3</Melee>
+			<Mining>2</Mining>
+		</skillGains>
+		<forcedTraits>
+			<NightOwl>0</NightOwl>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_HiveAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Hive_EggCounter</defName>
+		<title>egg counter</title>
+		<titleShort>counter</titleShort>
+		<description>[PAWN_nameDef] counted every egg in the hive. When the queen wanted numbers, she asked [PAWN_objective].</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>5</Intellectual>
+			<Social>1</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HiveAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Hive_QueensTaster</defName>
+		<title>queen's taster</title>
+		<titleShort>taster</titleShort>
+		<description>[PAWN_nameDef] tasted the queen's jelly first in case it had gone bad. It never had, and [PAWN_pronoun] kept tasting anyway.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Cooking>3</Cooking>
+			<Social>2</Social>
+		</skillGains>
+		<forcedTraits>
+			<Gourmand>0</Gourmand>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_HiveAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Hive_HeatKeeper</defName>
+		<title>heat keeper</title>
+		<titleShort>keeper</titleShort>
+		<description>[PAWN_nameDef] fussed over the brood chambers day and night to keep them exactly warm enough.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Medicine>2</Medicine>
+			<Construction>2</Construction>
+			<Plants>2</Plants>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HiveAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Hive_PassedOverHeir</defName>
+		<title>passed-over heir</title>
+		<titleShort>heir</titleShort>
+		<description>[PAWN_nameDef] was fed royal jelly to become the next queen. Then the hive picked someone else, and [PAWN_pronoun] never got over it.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>4</Social>
+			<Melee>2</Melee>
+		</skillGains>
+		<forcedTraits>
+			<Jealous>0</Jealous>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_HiveAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Hive_IdleDrone</defName>
+		<title>idle drone</title>
+		<titleShort>drone</titleShort>
+		<description>[PAWN_nameDef] found a warm corner deep in the hive and mostly slept there. Nobody noticed for a whole season.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Artistic>3</Artistic>
+		</skillGains>
+		<forcedTraits>
+			<Industriousness>-1</Industriousness>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_HiveAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Hive_ScentMixer</defName>
+		<title>scent mixer</title>
+		<titleShort>mixer</titleShort>
+		<description>[PAWN_nameDef] laid down the scent trails that tell the whole hive where to go. One wrong mix and everybody walked in circles.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>3</Intellectual>
+			<Social>3</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HiveAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Hive_BarnRaider</defName>
+		<title>barn raider</title>
+		<titleShort>raider</titleShort>
+		<description>[PAWN_nameDef] led the hive's raids on cow girl ranch hay barns. The ranchers still talk about it.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>3</Melee>
+			<Plants>2</Plants>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_HiveAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+</Defs>

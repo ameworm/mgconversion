@@ -47,6 +47,16 @@
 			<invNutrition>0</invNutrition>
 			<initialResistanceRange>10~20</initialResistanceRange>
 			<initialWillRange>2~5</initialWillRange>
+			<backstoryFiltersOverride>
+				<li>
+					<categoriesChildhood>
+						<li>MGC_HiveChild</li>
+					</categoriesChildhood>
+					<categoriesAdulthood>
+						<li>MGC_HiveAdult</li>
+					</categoriesAdulthood>
+				</li>
+			</backstoryFiltersOverride>
 		</value>
 	</Operation>
 

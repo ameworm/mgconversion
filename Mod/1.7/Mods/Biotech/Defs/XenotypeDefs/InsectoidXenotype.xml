@@ -9,5 +9,28 @@
 		<inheritable>true</inheritable>
 		<factionlessGenerationWeight>0</factionlessGenerationWeight>
 		<genes />
+		<modExtensions>
+			<li Class="MGConversion.XenotypeBackstoryExtension">
+				<filters>
+					<li>
+						<categoriesChildhood>
+							<li>MGC_HiveChild</li>
+							<li>MGC_HiveOutsideChild</li>
+						</categoriesChildhood>
+						<categoriesAdulthood>
+							<li>MGC_HiveAdult</li>
+							<li>MGC_HiveOutsideAdult</li>
+						</categoriesAdulthood>
+						<commonality>0.8</commonality>
+					</li>
+					<li>
+						<categories>
+							<li>Outlander</li>
+						</categories>
+						<commonality>0.2</commonality>
+					</li>
+				</filters>
+			</li>
+		</modExtensions>
 	</XenotypeDef>
 </Defs>

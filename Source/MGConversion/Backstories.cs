@@ -33,6 +33,9 @@ namespace MGConversion
     {
         static void Postfix(Pawn pawn, ref List<BackstoryCategoryFilter> __result)
         {
+            // pawnkind picked its own backstories (hive bugs), let that win
+            if (pawn?.kindDef?.backstoryFiltersOverride != null)
+                return;
             XenotypeDef x = Patch_XenotypeBackstories_Stash.current ?? pawn?.genes?.Xenotype;
             XenotypeBackstoryExtension ext = x?.GetModExtension<XenotypeBackstoryExtension>();
             if (ext?.filters != null && ext.filters.Count > 0)
