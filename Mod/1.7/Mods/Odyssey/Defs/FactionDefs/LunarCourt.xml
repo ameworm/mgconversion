@@ -74,7 +74,7 @@
 				<countRange>4~10</countRange>
 			</li>
 			<li Class="StockGenerator_SingleDef">
-				<thingDef>MechSerumHealer</thingDef>
+				<thingDef>MGC_MoonElixir</thingDef>
 				<countRange>0~1</countRange>
 			</li>
 			<li Class="StockGenerator_MarketValue">

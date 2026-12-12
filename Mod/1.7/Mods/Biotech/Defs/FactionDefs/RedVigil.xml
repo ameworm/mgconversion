@@ -56,6 +56,8 @@
 
 	<PawnKindDef>
 		<defName>MGC_VigilHunter</defName>
+		<initialResistanceRange>12~20</initialResistanceRange>
+		<initialWillRange>2~4</initialWillRange>
 		<label>vigil hunter</label>
 		<labelPlural>vigil hunters</labelPlural>
 		<race>Human</race>

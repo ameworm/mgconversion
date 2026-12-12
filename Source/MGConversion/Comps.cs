@@ -8,6 +8,28 @@ using Verse.AI.Group;
 
 namespace MGConversion
 {
+    public class CompProperties_UseEffectGiveGene : CompProperties_UseEffect
+    {
+        public GeneDef gene;
+
+        public CompProperties_UseEffectGiveGene()
+        {
+            compClass = typeof(CompUseEffect_GiveGene);
+        }
+    }
+
+    public class CompUseEffect_GiveGene : CompUseEffect
+    {
+        GeneDef Gene => ((CompProperties_UseEffectGiveGene)props).gene;
+
+        public override void DoEffect(Pawn usedBy)
+        {
+            base.DoEffect(usedBy);
+            if (usedBy.genes != null && !usedBy.genes.HasActiveGene(Gene))
+                usedBy.genes.AddGene(Gene, true);
+        }
+    }
+
     // on a usable item: opening it drops whatever the thing set maker rolls (parcels)
     public class CompProperties_UseEffectOpenBox : CompProperties_UseEffect
     {

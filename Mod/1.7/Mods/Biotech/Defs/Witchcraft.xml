@@ -98,6 +98,7 @@
 		</verbProperties>
 		<comps>
 			<li Class="CompProperties_AbilityGiveHediff">
+				<compClass>CompAbilityEffect_GiveHediff</compClass>
 				<hediffDef>MGC_Hexed</hediffDef>
 				<replaceExisting>true</replaceExisting>
 				<durationSecondsOverride>40~50</durationSecondsOverride>
@@ -170,6 +171,7 @@
 		</verbProperties>
 		<comps>
 			<li Class="CompProperties_AbilityGiveHediff">
+				<compClass>CompAbilityEffect_GiveHediff</compClass>
 				<hediffDef>MGC_Warded</hediffDef>
 				<replaceExisting>true</replaceExisting>
 				<durationSecondsOverride>125~125</durationSecondsOverride>
@@ -230,6 +232,7 @@
 		</verbProperties>
 		<comps>
 			<li Class="CompProperties_AbilityGiveHediff">
+				<compClass>CompAbilityEffect_GiveHediff</compClass>
 				<hediffDef>MGC_Mending</hediffDef>
 				<replaceExisting>true</replaceExisting>
 				<durationSecondsOverride>1000~1000</durationSecondsOverride>

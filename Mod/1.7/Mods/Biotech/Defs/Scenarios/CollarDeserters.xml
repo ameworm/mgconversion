@@ -13,6 +13,7 @@
 
 	<PawnKindDef ParentName="BasePlayerPawnKind">
 		<defName>MGC_DeserterColonist</defName>
+		<initialResistanceRange>10~18</initialResistanceRange>
 		<label>deserter</label>
 		<defaultFactionDef>PlayerColony</defaultFactionDef>
 		<chemicalAddictionChance>0.06</chemicalAddictionChance>

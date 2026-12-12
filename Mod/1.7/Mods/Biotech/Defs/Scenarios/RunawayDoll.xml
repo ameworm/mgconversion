@@ -3,6 +3,7 @@
 
 	<PawnKindDef ParentName="BasePlayerPawnKind">
 		<defName>MGC_RunawayDoll</defName>
+		<initialResistanceRange>6~12</initialResistanceRange>
 		<label>runaway porcelain</label>
 		<defaultFactionDef>PlayerColony</defaultFactionDef>
 		<chemicalAddictionChance>0</chemicalAddictionChance>

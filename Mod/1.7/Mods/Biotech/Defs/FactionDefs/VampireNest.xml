@@ -80,6 +80,7 @@
 
 	<PawnKindDef ParentName="MercenaryGunnerBase">
 		<defName>MGC_NestThrallGunner</defName>
+		<initialResistanceRange>6~12</initialResistanceRange>
 		<label>thrall gunner</label>
 		<labelPlural>thrall gunners</labelPlural>
 		<defaultFactionDef>MGC_VampireNest</defaultFactionDef>
@@ -104,6 +105,7 @@
 
 	<PawnKindDef ParentName="MercenaryEliteBase">
 		<defName>MGC_NestElder</defName>
+		<initialResistanceRange>25~35</initialResistanceRange>
 		<label>nest elder</label>
 		<labelPlural>nest elders</labelPlural>
 		<defaultFactionDef>MGC_VampireNest</defaultFactionDef>

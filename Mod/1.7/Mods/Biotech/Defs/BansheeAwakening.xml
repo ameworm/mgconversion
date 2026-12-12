@@ -113,7 +113,7 @@
 		<thingCategories Inherit="False">
 			<li>ItemsMisc</li>
 		</thingCategories>
-		<tradeability>Sellable</tradeability>
+		<tradeability>All</tradeability>
 		<comps>
 			<li Class="CompProperties_Usable">
 				<useJob>UseItem</useJob>

@@ -200,6 +200,7 @@
 
 	<PawnKindDef ParentName="MercenaryGunnerBase">
 		<defName>MGC_IsopodGunner</defName>
+		<initialResistanceRange>10~18</initialResistanceRange>
 		<label>isopod gunner</label>
 		<defaultFactionDef>MGC_SeaFolk</defaultFactionDef>
 		<useFactionXenotypes>false</useFactionXenotypes>
@@ -212,6 +213,7 @@
 
 	<PawnKindDef ParentName="MercenaryEliteBase">
 		<defName>MGC_IsopodElite</defName>
+		<initialResistanceRange>18~28</initialResistanceRange>
 		<label>isopod elite</label>
 		<defaultFactionDef>MGC_SeaFolk</defaultFactionDef>
 		<useFactionXenotypes>false</useFactionXenotypes>

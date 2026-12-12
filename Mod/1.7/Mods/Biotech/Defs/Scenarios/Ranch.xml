@@ -3,6 +3,7 @@
 
 	<PawnKindDef ParentName="BasePlayerPawnKind">
 		<defName>MGC_RancherColonist</defName>
+		<initialResistanceRange>6~12</initialResistanceRange>
 		<label>rancher</label>
 		<defaultFactionDef>PlayerColony</defaultFactionDef>
 		<chemicalAddictionChance>0.06</chemicalAddictionChance>

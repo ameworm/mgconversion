@@ -223,6 +223,7 @@ They buy and sell slaves like anything else, and they don't see what the fuss is
 	</PawnKindDef>
 	<PawnKindDef ParentName="MercenaryGunnerBase">
 		<defName>MGC_CollarTrooper</defName>
+		<initialResistanceRange>12~20</initialResistanceRange>
 		<label>trooper</label>
 		<labelPlural>troopers</labelPlural>
 		<combatPower>60</combatPower>
@@ -267,6 +268,7 @@ They buy and sell slaves like anything else, and they don't see what the fuss is
 	</PawnKindDef>
 	<PawnKindDef ParentName="MercenarySniperBase">
 		<defName>MGC_CollarMarksman</defName>
+		<initialResistanceRange>12~20</initialResistanceRange>
 		<label>marksman</label>
 		<labelPlural>marksmen</labelPlural>
 		<combatPower>75</combatPower>
@@ -306,6 +308,7 @@ They buy and sell slaves like anything else, and they don't see what the fuss is
 	</PawnKindDef>
 	<PawnKindDef ParentName="MercenaryEliteBase">
 		<defName>MGC_CollarSergeant</defName>
+		<initialResistanceRange>18~28</initialResistanceRange>
 		<label>sergeant</label>
 		<labelPlural>sergeants</labelPlural>
 		<combatPower>100</combatPower>
@@ -336,6 +339,7 @@ They buy and sell slaves like anything else, and they don't see what the fuss is
 	</PawnKindDef>
 	<PawnKindDef ParentName="MercenaryEliteBase">
 		<defName>MGC_CollarCommander</defName>
+		<initialResistanceRange>25~35</initialResistanceRange>
 		<label>commander</label>
 		<labelPlural>commanders</labelPlural>
 		<combatPower>130</combatPower>

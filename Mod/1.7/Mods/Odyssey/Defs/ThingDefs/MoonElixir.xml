@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<ThingDef ParentName="MechSerumBase">
+		<defName>MGC_MoonElixir</defName>
+		<label>moon elixir</label>
+		<description>A little bottle of jade-green liquid the Lunar Court sells to people they like. They say it's a watered-down batch of the elixir of life. It fixes the worst thing wrong with whoever drinks it, even things that can't normally be fixed, and it can grow back lost limbs and organs. Whoever drinks it also stops aging once they're grown.\n\nAsk what's in it and they just smile.</description>
+		<graphicData>
+			<texPath>Things/Item/MoonElixir</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<stackLimit>10</stackLimit>
+		<statBases>
+			<MarketValue>1300</MarketValue>
+		</statBases>
+		<thingCategories>
+			<li>Drugs</li>
+		</thingCategories>
+		<tradeability>All</tradeability>
+		<tradeTags Inherit="False" />
+		<comps>
+			<li Class="CompProperties_Usable">
+				<useJob>UseItem</useJob>
+				<useLabel>Drink {0_label}</useLabel>
+				<useDuration>600</useDuration>
+				<showUseGizmo>true</showUseGizmo>
+			</li>
+			<li Class="CompProperties_UseEffect">
+				<compClass>CompUseEffect_FixWorstHealthCondition</compClass>
+			</li>
+			<li Class="MGConversion.CompProperties_UseEffectGiveGene">
+				<gene>Ageless</gene>
+			</li>
+			<li Class="CompProperties_UseEffectPlaySound">
+				<soundOnUsed>MechSerumUsed</soundOnUsed>
+			</li>
+			<li Class="CompProperties_UseEffectDestroySelf" />
+		</comps>
+	</ThingDef>
+
+	<RecipeDef>
+		<defName>MGC_AdministerMoonElixir</defName>
+		<label>administer moon elixir</label>
+		<description>Give someone a moon elixir.</description>
+		<workerClass>Recipe_AdministerUsableItem</workerClass>
+		<jobString>Administering moon elixir.</jobString>
+		<targetsBodyPart>false</targetsBodyPart>
+		<anesthetize>false</anesthetize>
+		<workAmount>600</workAmount>
+		<dontShowIfAnyIngredientMissing>true</dontShowIfAnyIngredientMissing>
+		<surgeryOutcomeEffect IsNull="True"/>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>MGC_MoonElixir</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>MGC_MoonElixir</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+	</RecipeDef>
+
+</Defs>

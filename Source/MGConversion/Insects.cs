@@ -20,6 +20,19 @@ namespace MGConversion
         }
     }
 
+    // makes the game shut up about insect faction error logs
+    [HarmonyPatch(typeof(Faction), nameof(Faction.Notify_PawnJoined))]
+    public static class Patch_QuietInsectJoin
+    {
+        static bool Prefix(Faction __instance, Pawn p)
+        {
+            if (__instance.def != FactionDefOf.Insect || !p.RaceProps.Humanlike)
+                return true;
+            __instance.ideos?.Notify_MemberGainedOrLost();
+            return false;
+        }
+    }
+
     public class CompGrowIntoPawn : ThingComp
     {
         int ticksLeft = -1;
