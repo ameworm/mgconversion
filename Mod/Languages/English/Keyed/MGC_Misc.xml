@@ -31,4 +31,10 @@
 	<MGC_WarTaxWarText>{0} is done asking. They've declared war on your colony.</MGC_WarTaxWarText>
 	<MGC_BansheeWail>{0} let out a death wail as she fell.</MGC_BansheeWail>
 	<MGC_StartHostile>Start at war with {0}</MGC_StartHostile>
+	<MGC_CatVisitLabel>Visitors</MGC_CatVisitLabel>
+	<MGC_CatVisitText>A few catgirls from {0} have wandered in to visit. They'll hang around for a bit and then move on.</MGC_CatVisitText>
+	<MGC_CatThievesLabel>Thieves</MGC_CatThievesLabel>
+	<MGC_CatThievesText>The catgirls were never here to visit. They're going for your food!
+
+They'll run if anyone hurts them.</MGC_CatThievesText>
 </LanguageData>

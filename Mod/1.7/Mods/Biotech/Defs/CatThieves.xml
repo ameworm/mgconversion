@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<PawnKindDef ParentName="TribalBase">
+		<defName>MGC_CatThief</defName>
+		<label>catgirl</label>
+		<defaultFactionDef>MGC_FeralCats</defaultFactionDef>
+		<combatPower>25</combatPower>
+		<invNutrition>0</invNutrition>
+		<itemQuality>Poor</itemQuality>
+		<apparelMoney>0~0</apparelMoney>
+		<!-- most of the time this cant afford a weapon at all -->
+		<weaponMoney>0~150</weaponMoney>
+		<weaponTags>
+			<li>NeolithicMeleeBasic</li>
+		</weaponTags>
+		<chemicalAddictionChance>0</chemicalAddictionChance>
+		<initialWillRange>0~1</initialWillRange>
+		<initialResistanceRange>6~12</initialResistanceRange>
+	</PawnKindDef>
+
+	<MentalStateDef ParentName="BaseMentalState">
+		<defName>MGC_CatThief</defName>
+		<stateClass>MGConversion.MentalState_CatThief</stateClass>
+		<label>thieving</label>
+		<category>Malicious</category>
+		<blockRandomInteraction>true</blockRandomInteraction>
+		<nameColor>(0.95, 0.60, 0.25)</nameColor>
+		<minTicksBeforeRecovery>60000</minTicksBeforeRecovery>
+		<maxTicksBeforeRecovery>120000</maxTicksBeforeRecovery>
+		<recoveryMtbDays>99</recoveryMtbDays>
+		<recoverFromSleep>false</recoverFromSleep>
+		<baseInspectLine>Mental state: Thieving</baseInspectLine>
+	</MentalStateDef>
+
+	<ThinkTreeDef>
+		<defName>MGC_CatThiefBehavior</defName>
+		<insertTag>Humanlike_PostMentalState</insertTag>
+		<insertPriority>100</insertPriority>
+		<thinkRoot Class="ThinkNode_ConditionalMentalState">
+			<state>MGC_CatThief</state>
+			<subNodes>
+				<li Class="MGConversion.JobGiver_CatThief" />
+			</subNodes>
+		</thinkRoot>
+	</ThinkTreeDef>
+
+	<IncidentDef>
+		<defName>MGC_CatThieves</defName>
+		<label>cat thieves</label>
+		<category>Misc</category>
+		<targetTags>
+			<li>Map_PlayerHome</li>
+		</targetTags>
+		<workerClass>MGConversion.IncidentWorker_CatThieves</workerClass>
+		<baseChance>0.6</baseChance>
+		<minRefireDays>15</minRefireDays>
+	</IncidentDef>
+
+</Defs>
