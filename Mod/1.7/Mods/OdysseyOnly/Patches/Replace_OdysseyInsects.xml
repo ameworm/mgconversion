@@ -5,8 +5,17 @@
 		<value><race>MGC_HiveQueen</race></value>
 	</Operation>
 
-	<Operation Class="PatchOperationRemove">
-		<xpath>Defs/PawnKindDef[defName="HiveQueen"]/lifeStages</xpath>
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/PawnKindDef[defName="HiveQueen" or defName="Locust"]/lifeStages</xpath>
+		<value>
+			<lifeStages>
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+			</lifeStages>
+		</value>
 	</Operation>
 
 	<Operation Class="PatchOperationAdd">
@@ -37,7 +46,7 @@
 	<!-- the flying frames are bug sprites, a girl cant use them -->
 	<Operation Class="PatchOperationRemove">
 		<success>Always</success>
-		<xpath>Defs/PawnKindDef[defName="Locust"]/*[self::lifeStages or starts-with(name(), "flyingAnimation")]</xpath>
+		<xpath>Defs/PawnKindDef[defName="Locust"]/*[starts-with(name(), "flyingAnimation")]</xpath>
 	</Operation>
 
 	<Operation Class="PatchOperationAdd">

@@ -16,8 +16,18 @@
 		<value><race>MGC_Megaspider</race></value>
 	</Operation>
 
-	<Operation Class="PatchOperationRemove">
+	<!-- one empty li per human life stage, hives use lifeStages count to pick the spawn age -->
+	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/PawnKindDef[defName="Megascarab" or defName="Spelopede" or defName="Megaspider"]/lifeStages</xpath>
+		<value>
+			<lifeStages>
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+			</lifeStages>
+		</value>
 	</Operation>
 
 	<Operation Class="PatchOperationAdd">
