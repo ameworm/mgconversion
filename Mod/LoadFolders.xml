@@ -7,5 +7,6 @@
 		<li IfModActive="Ludeon.RimWorld.Odyssey">1.7/Mods/OdysseyOnly</li>
 		<li IfModActiveAll="Ludeon.RimWorld.Biotech,Ludeon.RimWorld.Odyssey">1.7/Mods/Odyssey</li>
 		<li IfModActiveAll="Ludeon.RimWorld.Biotech,Ludeon.RimWorld.Ideology">1.7/Mods/Ideology</li>
+		<li IfModActive="Ludeon.RimWorld.Anomaly">1.7/Mods/Anomaly</li>
 	</v1.7>
 </loadFolders>

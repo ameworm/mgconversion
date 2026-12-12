@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <HediffDef>
+    <defName>MGC_Shadow</defName>
+    <label>shadow</label>
+    <description>This thing looks exactly like someone it has watched, down to the last hair, except that it's pitch black all over. It doesn't talk. It just follows.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <everCurableByItem>false</everCurableByItem>
+    <keepOnBodyPartRestoration>True</keepOnBodyPartRestoration>
+    <duplicationAllowed>false</duplicationAllowed>
+    <skinShader>Cutout</skinShader>
+    <stages>
+      <li>
+        <painFactor>0</painFactor>
+        <statFactors>
+          <PsychicSensitivity>0</PsychicSensitivity>
+        </statFactors>
+        <statOffsets>
+          <MoveSpeed>1</MoveSpeed>
+          <MinimumContainmentStrength>20</MinimumContainmentStrength>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Talking</capacity>
+            <postFactor>0</postFactor>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+    <comps>
+      <li Class="MGConversion.HediffCompProperties_Shadow" />
+    </comps>
+  </HediffDef>
+
+  <!-- skin shader goes red in the shading on black skin, plain cutout doesnt -->
+  <HediffDef>
+    <defName>MGC_ShadowSkin</defName>
+    <label>shadow skin</label>
+    <description>Pitch black skin.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <everCurableByItem>false</everCurableByItem>
+    <keepOnBodyPartRestoration>True</keepOnBodyPartRestoration>
+    <skinShader>Cutout</skinShader>
+    <stages>
+      <li>
+        <becomeVisible>false</becomeVisible>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <MutantDef ParentName="BaseMutantEntity">
+    <defName>MGC_Shadow</defName>
+    <label>shadow</label>
+    <description>A pitch black copy of someone in your colony. It follows the person it copied around and watches them from a distance, and runs if anyone comes near.\n\nIt's not much of a fighter. It can be knocked down and kept on a holding platform like any other entity.</description>
+    <hediff>MGC_Shadow</hediff>
+    <thinkTree>MGC_Shadow</thinkTree>
+    <thinkTreeConstant>MGC_ShadowConstant</thinkTreeConstant>
+    <defaultFaction>Entities</defaultFaction>
+    <disableApparel>true</disableApparel>
+    <makesFootprints>false</makesFootprints>
+    <canBeDrafted>false</canBeDrafted>
+    <canGainXP>false</canGainXP>
+    <canTravelInCaravan>false</canTravelInCaravan>
+    <respectsAllowedArea>false</respectsAllowedArea>
+    <entitledToMedicalCare>false</entitledToMedicalCare>
+    <disableHostilityResponse>true</disableHostilityResponse>
+    <tameable>false</tameable>
+    <deathOnDownedChance>0</deathOnDownedChance>
+    <removePermanentInjuries>true</removePermanentInjuries>
+    <knowledgeCategory>Basic</knowledgeCategory>
+    <anomalyKnowledgeOffset>0.5</anomalyKnowledgeOffset>
+  </MutantDef>
+
+  <ThinkTreeDef>
+    <defName>MGC_Shadow</defName>
+    <thinkRoot Class="ThinkNode_Priority">
+      <subNodes>
+        <li Class="ThinkNode_ConditionalMustKeepLyingDown">
+          <subNodes>
+            <li Class="ThinkNode_QueuedJob">
+              <inBedOnly>true</inBedOnly>
+            </li>
+            <li Class="JobGiver_KeepLyingDown" />
+          </subNodes>
+        </li>
+        <li Class="ThinkNode_Subtree">
+          <treeDef>Downed</treeDef>
+        </li>
+        <li Class="ThinkNodeConditional_EscapingHoldingPlatform">
+          <subNodes>
+            <li Class="JobGiver_EscapingHoldingPlatform" />
+          </subNodes>
+        </li>
+        <li Class="MGConversion.JobGiver_ShadowFlee" />
+        <li Class="MGConversion.JobGiver_ShadowStalk" />
+        <li Class="JobGiver_WanderAnywhere">
+          <maxDanger>Deadly</maxDanger>
+          <ticksBetweenWandersRange>60~180</ticksBetweenWandersRange>
+        </li>
+        <li Class="JobGiver_IdleError" />
+      </subNodes>
+    </thinkRoot>
+  </ThinkTreeDef>
+
+  <ThinkTreeDef>
+    <defName>MGC_ShadowConstant</defName>
+    <thinkRoot Class="ThinkNode_Priority">
+      <subNodes>
+        <li Class="ThinkNode_Subtree">
+          <treeDef>Despawned</treeDef>
+        </li>
+      </subNodes>
+    </thinkRoot>
+  </ThinkTreeDef>
+
+  <ThoughtDef>
+    <defName>MGC_BeingWatched</defName>
+    <workerClass>MGConversion.ThoughtWorker_ShadowWatched</workerClass>
+    <validWhileDespawned>false</validWhileDespawned>
+    <stages>
+      <li>
+        <label>being watched</label>
+        <description>Something that looks just like me keeps following me around. When I stop, it stops.</description>
+        <baseMoodEffect>-8</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <IncidentDef ParentName="AnomalyIncidentBase">
+    <defName>MGC_ShadowMimic</defName>
+    <label>shadow</label>
+    <category>Misc</category>
+    <targetTags>
+      <li>Map_PlayerHome</li>
+    </targetTags>
+    <workerClass>MGConversion.IncidentWorker_ShadowMimic</workerClass>
+    <baseChance>0.5</baseChance>
+    <minAnomalyThreatLevel>1</minAnomalyThreatLevel>
+    <earliestDay>15</earliestDay>
+    <minRefireDays>20</minRefireDays>
+    <requireColonistsPresent>True</requireColonistsPresent>
+    <letterLabel>Shadow</letterLabel>
+    <letterText>Someone spotted {PAWN_nameDef} standing at the edge of the colony, staring in. {PAWN_nameDef} was somewhere else at the time.\n\nIt's pitch black from head to toe and it won't come any closer. It seems to just want to watch.</letterText>
+    <letterDef>ThreatSmall</letterDef>
+  </IncidentDef>
+
+  <CreepJoinerFormKindDef ParentName="BaseCreepJoinerKind">
+    <defName>MGC_ShadowGirl</defName>
+    <label>shadow girl</label>
+    <weight>1</weight>
+    <fixedGender>Female</fixedGender>
+    <letterLabel>A girl made of shadow is approaching your colony.</letterLabel>
+    <letterPrompt>{PAWN_pronoun} is pitch black from head to toe, but {PAWN_possessive} face is one you already know. It's the face of someone who lives here.\n\n{PAWN_pronoun} doesn't seem to mean any harm. {PAWN_pronoun} says {PAWN_pronoun} got tired of watching from the outside and wants to stay.</letterPrompt>
+    <minGenerationAge>18</minGenerationAge>
+    <maxGenerationAge>30</maxGenerationAge>
+    <apparelTags>
+      <li>IndustrialBasic</li>
+    </apparelTags>
+    <apparelColor>(30,30,34)</apparelColor>
+    <ignoreIdeoApparelColors>true</ignoreIdeoApparelColors>
+    <itemQuality>Poor</itemQuality>
+    <apparelMoney>200~400</apparelMoney>
+  </CreepJoinerFormKindDef>
+
+</Defs>
