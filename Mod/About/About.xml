@@ -28,4 +28,8 @@
 		<li>Ludeon.RimWorld.Biotech</li>
 		<li>RedMattis.BetterPrerequisites</li>
 	</loadAfter>
+
+	<incompatibleWith>
+		<li>ameworm.IronCollarDogs</li>
+	</incompatibleWith>
 </ModMetaData>

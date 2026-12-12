@@ -3,6 +3,7 @@
 
 	<PawnKindDef ParentName="SpaceRefugeeBase">
 		<defName>MGC_CollarDeserter</defName>
+		<fixedGender>Female</fixedGender>
 		<label>deserter</label>
 		<chemicalAddictionChance>0</chemicalAddictionChance>
 		<initialWillRange>1~3</initialWillRange>
