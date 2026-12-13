@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<!-- girls hit way softer than ces vanilla bugs on purpose, the spider stab there is 40mm -->
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Combat Extended</li>
+		</mods>
+		<match Class="PatchOperationSequence">
+			<operations>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/ThingDef[defName="MGC_Megascarab"]/tools</xpath>
+					<value>
+						<tools Inherit="False">
+							<li Class="CombatExtended.ToolCE">
+								<label>left claw</label>
+								<labelNoLocation>claw</labelNoLocation>
+								<capacities><li>Scratch</li></capacities>
+								<power>8</power>
+								<cooldownTime>1.8</cooldownTime>
+								<linkedBodyPartsGroup>LeftHand</linkedBodyPartsGroup>
+								<armorPenetrationSharp>0.2</armorPenetrationSharp>
+								<armorPenetrationBlunt>0.4</armorPenetrationBlunt>
+							</li>
+							<li Class="CombatExtended.ToolCE">
+								<label>right claw</label>
+								<labelNoLocation>claw</labelNoLocation>
+								<capacities><li>Scratch</li></capacities>
+								<power>8</power>
+								<cooldownTime>1.8</cooldownTime>
+								<linkedBodyPartsGroup>RightHand</linkedBodyPartsGroup>
+								<armorPenetrationSharp>0.2</armorPenetrationSharp>
+								<armorPenetrationBlunt>0.4</armorPenetrationBlunt>
+							</li>
+							<li Class="CombatExtended.ToolCE">
+								<label>mandibles</label>
+								<capacities><li>Bite</li></capacities>
+								<power>10</power>
+								<cooldownTime>2.2</cooldownTime>
+								<linkedBodyPartsGroup>Teeth</linkedBodyPartsGroup>
+								<chanceFactor>0.5</chanceFactor>
+								<armorPenetrationSharp>0.25</armorPenetrationSharp>
+								<armorPenetrationBlunt>0.5</armorPenetrationBlunt>
+							</li>
+						</tools>
+					</value>
+				</li>
+
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/ThingDef[defName="MGC_Spelopede"]/tools</xpath>
+					<value>
+						<tools Inherit="False">
+							<li Class="CombatExtended.ToolCE">
+								<label>left claw</label>
+								<labelNoLocation>claw</labelNoLocation>
+								<capacities><li>Scratch</li></capacities>
+								<power>11</power>
+								<cooldownTime>1.8</cooldownTime>
+								<linkedBodyPartsGroup>LeftHand</linkedBodyPartsGroup>
+								<armorPenetrationSharp>0.35</armorPenetrationSharp>
+								<armorPenetrationBlunt>0.8</armorPenetrationBlunt>
+							</li>
+							<li Class="CombatExtended.ToolCE">
+								<label>right claw</label>
+								<labelNoLocation>claw</labelNoLocation>
+								<capacities><li>Scratch</li></capacities>
+								<power>11</power>
+								<cooldownTime>1.8</cooldownTime>
+								<linkedBodyPartsGroup>RightHand</linkedBodyPartsGroup>
+								<armorPenetrationSharp>0.35</armorPenetrationSharp>
+								<armorPenetrationBlunt>0.8</armorPenetrationBlunt>
+							</li>
+							<li Class="CombatExtended.ToolCE">
+								<label>mandibles</label>
+								<capacities><li>Bite</li></capacities>
+								<power>12</power>
+								<cooldownTime>2.2</cooldownTime>
+								<linkedBodyPartsGroup>Teeth</linkedBodyPartsGroup>
+								<chanceFactor>0.5</chanceFactor>
+								<armorPenetrationSharp>0.4</armorPenetrationSharp>
+								<armorPenetrationBlunt>1</armorPenetrationBlunt>
+							</li>
+						</tools>
+					</value>
+				</li>
+
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/ThingDef[defName="MGC_Megaspider"]/tools</xpath>
+					<value>
+						<tools Inherit="False">
+							<li Class="CombatExtended.ToolCE">
+								<label>left claw</label>
+								<labelNoLocation>claw</labelNoLocation>
+								<capacities><li>Scratch</li></capacities>
+								<power>14</power>
+								<cooldownTime>1.8</cooldownTime>
+								<linkedBodyPartsGroup>LeftHand</linkedBodyPartsGroup>
+								<armorPenetrationSharp>1.5</armorPenetrationSharp>
+								<armorPenetrationBlunt>2</armorPenetrationBlunt>
+							</li>
+							<li Class="CombatExtended.ToolCE">
+								<label>right claw</label>
+								<labelNoLocation>claw</labelNoLocation>
+								<capacities><li>Scratch</li></capacities>
+								<power>14</power>
+								<cooldownTime>1.8</cooldownTime>
+								<linkedBodyPartsGroup>RightHand</linkedBodyPartsGroup>
+								<armorPenetrationSharp>1.5</armorPenetrationSharp>
+								<armorPenetrationBlunt>2</armorPenetrationBlunt>
+							</li>
+							<li Class="CombatExtended.ToolCE">
+								<label>mandibles</label>
+								<capacities><li>Bite</li></capacities>
+								<power>18</power>
+								<cooldownTime>2.2</cooldownTime>
+								<linkedBodyPartsGroup>Teeth</linkedBodyPartsGroup>
+								<chanceFactor>0.5</chanceFactor>
+								<armorPenetrationSharp>3</armorPenetrationSharp>
+								<armorPenetrationBlunt>4</armorPenetrationBlunt>
+							</li>
+						</tools>
+					</value>
+				</li>
+			</operations>
+		</match>
+	</Operation>
+</Patch>
