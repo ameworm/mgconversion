@@ -15,6 +15,7 @@ namespace MGConversion
         static bool looked;
         static MutantDef mutant;
         static PawnKindDef joiner;
+        static HediffDef skin;
 
         public static MutantDef Mutant { get { Look(); return mutant; } }
 
@@ -25,6 +26,7 @@ namespace MGConversion
             looked = true;
             mutant = DefDatabase<MutantDef>.GetNamedSilentFail("MGC_Shadow");
             joiner = DefDatabase<PawnKindDef>.GetNamedSilentFail("MGC_ShadowGirl");
+            skin = DefDatabase<HediffDef>.GetNamedSilentFail("MGC_ShadowSkin");
         }
 
         public static bool IsShadow(Pawn p)
@@ -34,7 +36,8 @@ namespace MGConversion
             Look();
             if (mutant == null)
                 return false;
-            return (p.kindDef == joiner) || (p.mutant != null && p.mutant.Def == mutant);
+            // joining swaps her kind to colonist, the skin hediff stays
+            return p.kindDef == joiner || (p.mutant != null && p.mutant.Def == mutant) || (skin != null && p.health?.hediffSet != null && p.health.hediffSet.HasHediff(skin));
         }
 
         public static HediffComp_Shadow CompOf(Pawn p)
