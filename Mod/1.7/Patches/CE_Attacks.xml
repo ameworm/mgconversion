@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
-	<!-- girls hit way softer than ces vanilla bugs on purpose, the spider stab there is 40mm -->
+	<!-- girls hit way softer than ces vanilla bugs on purpose, the spider stab there is 40mm. Defs/* in case b&s or har swaps the race def type -->
 	<Operation Class="PatchOperationFindMod">
 		<mods>
 			<li>Combat Extended</li>
@@ -8,7 +8,7 @@
 		<match Class="PatchOperationSequence">
 			<operations>
 				<li Class="PatchOperationReplace">
-					<xpath>Defs/ThingDef[defName="MGC_Megascarab"]/tools</xpath>
+					<xpath>Defs/*[defName="MGC_Megascarab"]/tools</xpath>
 					<value>
 						<tools Inherit="False">
 							<li Class="CombatExtended.ToolCE">
@@ -46,7 +46,7 @@
 				</li>
 
 				<li Class="PatchOperationReplace">
-					<xpath>Defs/ThingDef[defName="MGC_Spelopede"]/tools</xpath>
+					<xpath>Defs/*[defName="MGC_Spelopede"]/tools</xpath>
 					<value>
 						<tools Inherit="False">
 							<li Class="CombatExtended.ToolCE">
@@ -84,7 +84,7 @@
 				</li>
 
 				<li Class="PatchOperationReplace">
-					<xpath>Defs/ThingDef[defName="MGC_Megaspider"]/tools</xpath>
+					<xpath>Defs/*[defName="MGC_Megaspider"]/tools</xpath>
 					<value>
 						<tools Inherit="False">
 							<li Class="CombatExtended.ToolCE">
@@ -116,6 +116,29 @@
 								<chanceFactor>0.5</chanceFactor>
 								<armorPenetrationSharp>3</armorPenetrationSharp>
 								<armorPenetrationBlunt>4</armorPenetrationBlunt>
+							</li>
+						</tools>
+					</value>
+				</li>
+
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/ThingDef[defName="MGC_Sake"]/tools</xpath>
+					<value>
+						<tools>
+							<li Class="CombatExtended.ToolCE">
+								<label>bottle</label>
+								<capacities><li>Blunt</li></capacities>
+								<power>9</power>
+								<cooldownTime>2</cooldownTime>
+								<armorPenetrationBlunt>1</armorPenetrationBlunt>
+							</li>
+							<li Class="CombatExtended.ToolCE">
+								<label>neck</label>
+								<capacities><li>Poke</li></capacities>
+								<power>9</power>
+								<cooldownTime>2</cooldownTime>
+								<armorPenetrationSharp>0.2</armorPenetrationSharp>
+								<armorPenetrationBlunt>0.5</armorPenetrationBlunt>
 							</li>
 						</tools>
 					</value>

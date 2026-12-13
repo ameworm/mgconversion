@@ -7,7 +7,7 @@
 		<match Class="PatchOperationSequence">
 			<operations>
 				<li Class="PatchOperationReplace">
-					<xpath>Defs/ThingDef[defName="MGC_HiveQueen"]/tools</xpath>
+					<xpath>Defs/*[defName="MGC_HiveQueen"]/tools</xpath>
 					<value>
 						<tools Inherit="False">
 							<li Class="CombatExtended.ToolCE">
@@ -45,7 +45,7 @@
 				</li>
 
 				<li Class="PatchOperationReplace">
-					<xpath>Defs/ThingDef[defName="MGC_Locust"]/tools</xpath>
+					<xpath>Defs/*[defName="MGC_Locust"]/tools</xpath>
 					<value>
 						<tools Inherit="False">
 							<li Class="CombatExtended.ToolCE">
