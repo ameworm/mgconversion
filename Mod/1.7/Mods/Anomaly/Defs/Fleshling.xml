@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<HediffDef ParentName="BS_DefaultRaceTracker">
+		<defName>MGC_Fleshling_Race</defName>
+		<label>fleshling</label>
+		<description>Looks like a normal girl until you see her back. Fleshmass tentacles grow out of it and they move on their own sometimes.</description>
+		<defaultLabelColor>(0.75, 0.4, 0.4)</defaultLabelColor>
+		<stages Inherit="False">
+			<li>
+				<capMods>
+					<li>
+						<capacity>Manipulation</capacity>
+						<offset>0.1</offset>
+					</li>
+				</capMods>
+			</li>
+		</stages>
+		<comps>
+			<li Class="BigAndSmall.CompProperties_Race">
+				<canSwapAwayFrom>true</canSwapAwayFrom>
+				<bodyDefOverride>Male</bodyDefOverride>
+				<bodyDefOverride_Female>Female</bodyDefOverride_Female>
+			</li>
+			<li Class="HediffCompProperties_VerbGiver">
+				<tools>
+					<li>
+						<label>tentacles</label>
+						<capacities><li>Blunt</li></capacities>
+						<power>10</power>
+						<cooldownTime>2</cooldownTime>
+						<alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+						<extraMeleeDamages>
+							<li>
+								<def>Stun</def>
+								<amount>2</amount>
+								<chance>0.15</chance>
+							</li>
+						</extraMeleeDamages>
+					</li>
+				</tools>
+			</li>
+		</comps>
+		<renderNodeProperties>
+			<li>
+				<debugLabel>fleshling tentacles</debugLabel>
+				<texPath>Things/Pawn/BodyParts/Fleshling/Tentacles</texPath>
+				<parentTagDef>Body</parentTagDef>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<colorType>Custom</colorType>
+				<color>(165, 75, 80)</color>
+				<drawData>
+					<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+					<defaultData><layer>-2</layer></defaultData>
+					<dataNorth><layer>90</layer></dataNorth>
+					<dataEast><layer>75</layer></dataEast>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+	</HediffDef>
+
+	<ThingDef ParentName="Human" BS_Alt="ThingDef_AlienRace">
+		<defName>MGC_Fleshling</defName>
+		<label>fleshling</label>
+		<description>Looks like a normal girl until you see her back. Fleshmass tentacles grow out of it and they move on their own sometimes.</description>
+		<race>
+			<lifeExpectancy>100</lifeExpectancy>
+			<knowledgeCategory>Advanced</knowledgeCategory>
+			<anomalyKnowledge>2</anomalyKnowledge>
+		</race>
+		<modExtensions>
+			<li Class="BigAndSmall.RaceExtension">
+				<raceHediff>MGC_Fleshling_Race</raceHediff>
+				<femaleGenderChance>1</femaleGenderChance>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<CreepJoinerFormKindDef ParentName="BaseCreepJoinerKind">
+		<defName>MGC_FleshlingGirl</defName>
+		<label>fleshling</label>
+		<race>MGC_Fleshling</race>
+		<weight>1</weight>
+		<fixedGender>Female</fixedGender>
+		<!-- baseliner only, a b&s xenotype would swap her race away -->
+		<useFactionXenotypes>false</useFactionXenotypes>
+		<xenotypeSet Inherit="False">
+			<xenotypeChances>
+				<Baseliner>999</Baseliner>
+			</xenotypeChances>
+		</xenotypeSet>
+		<letterLabel>A girl with tentacles on her back is approaching your colony.</letterLabel>
+		<letterPrompt>Fleshy tentacles stick out of the back of {PAWN_possessive} shirt and twitch while {PAWN_pronoun} talks. {PAWN_pronoun} keeps glancing at them like {PAWN_pronoun} isn't sure what they'll do either.\n\n{PAWN_pronoun} says {PAWN_pronoun} has nowhere else to go, and asks to stay.</letterPrompt>
+		<minGenerationAge>18</minGenerationAge>
+		<maxGenerationAge>30</maxGenerationAge>
+		<apparelTags>
+			<li>IndustrialBasic</li>
+		</apparelTags>
+		<itemQuality>Poor</itemQuality>
+		<apparelMoney>200~400</apparelMoney>
+	</CreepJoinerFormKindDef>
+</Defs>
