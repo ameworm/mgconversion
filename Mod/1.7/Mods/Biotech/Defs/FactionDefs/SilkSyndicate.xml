@@ -58,7 +58,7 @@
 			<li>
 				<kindDef>Trader</kindDef>
 				<traders>
-					<MGC_SilkWeaver>1</MGC_SilkWeaver>
+					<MGC_SilkTrader>1</MGC_SilkTrader>
 				</traders>
 				<carriers>
 					<Muffalo>6</Muffalo>
@@ -80,7 +80,7 @@
 		</pawnGroupMakers>
 	</FactionDef>
 
-	<PawnKindDef ParentName="MercenaryBase">
+	<PawnKindDef ParentName="MercenaryBase" Name="MGC_SilkWeaverBase">
 		<defName>MGC_SilkWeaver</defName>
 		<label>weaver</label>
 		<combatPower>45</combatPower>
@@ -104,6 +104,12 @@
 				<range>8~15</range>
 			</li>
 		</skills>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="MGC_SilkWeaverBase">
+		<defName>MGC_SilkTrader</defName>
+		<label>silk trader</label>
+		<trader>true</trader>
 	</PawnKindDef>
 
 	<PawnKindDef ParentName="MercenaryMidTierBase">

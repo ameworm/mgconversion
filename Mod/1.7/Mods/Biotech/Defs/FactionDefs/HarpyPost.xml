@@ -69,7 +69,7 @@
 			<li>
 				<kindDef>Trader</kindDef>
 				<traders>
-					<MGC_HarpyCourier>1</MGC_HarpyCourier>
+					<MGC_HarpyTrader>1</MGC_HarpyTrader>
 				</traders>
 				<carriers>
 					<Muffalo>6</Muffalo>
@@ -91,7 +91,7 @@
 		</pawnGroupMakers>
 	</FactionDef>
 
-	<PawnKindDef ParentName="MercenaryBase">
+	<PawnKindDef ParentName="MercenaryBase" Name="MGC_HarpyCourierBase">
 		<defName>MGC_HarpyCourier</defName>
 		<label>courier</label>
 		<combatPower>45</combatPower>
@@ -107,6 +107,12 @@
 		</weaponTags>
 		<initialWillRange>1~2</initialWillRange>
 		<initialResistanceRange>8~14</initialResistanceRange>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="MGC_HarpyCourierBase">
+		<defName>MGC_HarpyTrader</defName>
+		<label>post trader</label>
+		<trader>true</trader>
 	</PawnKindDef>
 
 	<PawnKindDef ParentName="MercenaryMidTierBase">
