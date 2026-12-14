@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<BackstoryDef>
+		<defName>MGC_Scylla_NetKnotter</defName>
+		<title>net knotter</title>
+		<titleShort>net knotter</titleShort>
+		<description>[PAWN_nameDef] could tie a sea folk net with all eight tentacles before [PAWN_pronoun] could read. The old net menders let [PAWN_objective] do the boring knots, which was all of them.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Crafting>3</Crafting>
+			<Artistic>2</Artistic>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_ScyllaChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Scylla_WallDoodler</defName>
+		<title>wall doodler</title>
+		<titleShort>doodler</titleShort>
+		<description>[PAWN_nameDef] drew all over the market walls with [PAWN_possessive] own ink. Every time someone scrubbed one off, there was a new one the next morning.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Artistic>4</Artistic>
+			<Social>1</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_ScyllaChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Scylla_JarKid</defName>
+		<title>jar kid</title>
+		<titleShort>jar kid</titleShort>
+		<description>[PAWN_nameDef] kept squeezing into jars to see if [PAWN_pronoun] fit. [PAWN_pronoun] always did, and getting out taught [PAWN_objective] how to open every kind of lid there is, from the inside.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Intellectual>3</Intellectual>
+			<Crafting>2</Crafting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_ScyllaChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Scylla_WorkshopRunt</defName>
+		<title>workshop runt</title>
+		<titleShort>runt</titleShort>
+		<description>[PAWN_nameDef] fetched tools for the sea folk crafters all day. Once [PAWN_pronoun] could hold four at once, [PAWN_pronoun] stopped fetching them and started using them.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Crafting>3</Crafting>
+			<Construction>2</Construction>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_ScyllaChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Scylla_PostPenPal</defName>
+		<title>harpy post pen pal</title>
+		<titleShort>pen pal</titleShort>
+		<description>[PAWN_nameDef] wrote letters back and forth with a harpy courier kid for years. Neither of them could spell, and they wrote every week anyway.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Social>3</Social>
+			<Intellectual>2</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_ScyllaChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Scylla_RockHider</defName>
+		<title>rock hider</title>
+		<titleShort>rock hider</titleShort>
+		<description>Every time visitors came, [PAWN_nameDef] squeezed into a gap in the rocks and stayed there until they left. [PAWN_pronoun] saw everything from in there and remembers all of it.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Intellectual>3</Intellectual>
+			<Plants>2</Plants>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_ScyllaChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Scylla_GlassBlower</defName>
+		<title>sea glass blower</title>
+		<titleShort>glass blower</titleShort>
+		<description>[PAWN_nameDef] made sea glass trinkets, beads and little bottles that the oceana traders sold up and down the coast. Nobody knew who made them, and [PAWN_pronoun] liked it that way.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Crafting>5</Crafting>
+			<Artistic>3</Artistic>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_ScyllaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Scylla_NetWeaver</defName>
+		<title>net weaver</title>
+		<titleShort>net weaver</titleShort>
+		<description>[PAWN_nameDef] was the village net weaver, and [PAWN_pronoun] could knit three nets at once. When the fishing went well everyone thanked the isopods, which [PAWN_pronoun] found annoying.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Crafting>5</Crafting>
+			<Animals>2</Animals>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_ScyllaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Scylla_InkPainter</defName>
+		<title>ink painter</title>
+		<titleShort>ink painter</titleShort>
+		<description>[PAWN_nameDef] painted with [PAWN_possessive] own ink, and collectors paid a lot for it. [PAWN_pronoun] never told any of them where the ink came from.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Artistic>6</Artistic>
+			<Social>2</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_ScyllaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Scylla_CostumeMaker</defName>
+		<title>costume maker</title>
+		<titleShort>costumer</titleShort>
+		<description>[PAWN_nameDef] made the stage outfits for oceana tavern singers. Sewing with eight hands meant [PAWN_pronoun] could finish a dress during the opening act if someone tore theirs.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Crafting>4</Crafting>
+			<Artistic>3</Artistic>
+			<Social>1</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_ScyllaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Scylla_Locksmith</defName>
+		<title>locksmith</title>
+		<titleShort>locksmith</titleShort>
+		<description>[PAWN_nameDef] made the locks for half the port and could open the other half. Both halves knew it, and both kept paying [PAWN_objective].</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Crafting>5</Crafting>
+			<Intellectual>3</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_ScyllaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Scylla_ContrabandPacker</defName>
+		<title>contraband packer</title>
+		<titleShort>packer</titleShort>
+		<description>[PAWN_nameDef] packed smuggled goods for a crew of smugglers, into spaces nobody else could reach. If [PAWN_pronoun] could fit through a gap, so could the cargo.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Crafting>4</Crafting>
+			<Social>3</Social>
+		</skillGains>
+		<forcedTraits>
+			<Nimble>0</Nimble>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_ScyllaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Scylla_LoomHand</defName>
+		<title>syndicate loom hand</title>
+		<titleShort>loom hand</titleShort>
+		<description>[PAWN_nameDef] worked the silk syndicate looms and did the work of four spinners. The syndicate paid [PAWN_objective] for one and called it fair.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Crafting>7</Crafting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_ScyllaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Scylla_PorcelainMender</defName>
+		<title>porcelain mender</title>
+		<titleShort>mender</titleShort>
+		<description>[PAWN_nameDef] fixed cracked porcelain girls for the free militia. It took very steady hands and a lot of them, and [PAWN_pronoun] had both.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Medicine>4</Medicine>
+			<Crafting>4</Crafting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_ScyllaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Scylla_ReefGardener</defName>
+		<title>reef gardener</title>
+		<titleShort>gardener</titleShort>
+		<description>[PAWN_nameDef] looked after the coral gardens off the sea folk shore. [PAWN_pronoun] planted them in patterns, and only the harpies flying over ever saw them properly.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Plants>5</Plants>
+			<Artistic>3</Artistic>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_ScyllaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Scylla_CardSharp</defName>
+		<title>card sharp</title>
+		<titleShort>card sharp</titleShort>
+		<description>[PAWN_nameDef] cheated at cards with [PAWN_possessive] tentacles under the table. It worked for years, until someone flipped the table and found [PAWN_objective] holding six cards.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>4</Social>
+			<Intellectual>3</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_ScyllaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Scylla_HiddenSculptor</defName>
+		<title>hidden sculptor</title>
+		<titleShort>sculptor</titleShort>
+		<description>[PAWN_nameDef] sculpted alone for years and never showed anyone. After [PAWN_pronoun] left, the village found the whole collection in [PAWN_possessive] cave, and some of the statues were of them.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Artistic>8</Artistic>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_ScyllaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Scylla_Pickpocket</defName>
+		<title>dockside pickpocket</title>
+		<titleShort>pickpocket</titleShort>
+		<description>[PAWN_nameDef] had too many hands and not enough self control. After the third wallet turned up in [PAWN_possessive] bag, the harbour folk ran [PAWN_objective] out of town.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>3</Melee>
+			<Social>3</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_ScyllaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Scylla_LetterWriter</defName>
+		<title>love letter writer</title>
+		<titleShort>letter writer</titleShort>
+		<description>[PAWN_nameDef] wrote love letters for anyone who paid. [PAWN_pronoun] also wrote one for an oceana girl [PAWN_pronoun] liked, and it stayed in a drawer.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>3</Social>
+			<Artistic>3</Artistic>
+			<Intellectual>2</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_ScyllaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Scylla_ShoreDrifter</defName>
+		<title>shore drifter</title>
+		<titleShort>drifter</titleShort>
+		<description>[PAWN_nameDef] wanted to see what was inland, so [PAWN_pronoun] crawled across half the continent. At scylla speed it took [PAWN_objective] three years.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Plants>3</Plants>
+			<Cooking>3</Cooking>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_ScyllaAdult</li>
+		</spawnCategories>
+	</BackstoryDef>
+</Defs>

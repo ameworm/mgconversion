@@ -3,7 +3,7 @@
 	<FactionDef ParentName="OutlanderFactionBase">
 		<defName>MGC_SeaFolk</defName>
 		<label>sea folk</label>
-		<description>Oceana and giant isopods living together. The oceana do the talking, trading and singing, and the isopods guard the place. They're friendly to pretty much everyone and look out for each other.\n\nOceana can't fight, so if you end up fighting the sea folk it'll be the isopods. Good luck, they're tanky.</description>
+		<description>Oceana, scyllas and giant isopods living together. The oceana do the talking, trading and singing, the scyllas make stuff, and the isopods guard the place. They're friendly to pretty much everyone and look out for each other.\n\nOceana can't fight, so if you end up fighting the sea folk it'll mostly be the isopods. Good luck, they're tanky.</description>
 		<pawnSingular>sea dweller</pawnSingular>
 		<pawnsPlural>sea folk</pawnsPlural>
 		<leaderTitle>tide matriarch</leaderTitle>
@@ -18,8 +18,9 @@
 		<configurationListOrderPriority>801</configurationListOrderPriority>
 		<xenotypeSet Inherit="False">
 			<xenotypeChances>
-				<Highmate>0.5</Highmate>
-				<MGC_Isopod>0.5</MGC_Isopod>
+				<Highmate>0.4</Highmate>
+				<MGC_Isopod>0.4</MGC_Isopod>
+				<MGC_Scylla>0.2</MGC_Scylla>
 			</xenotypeChances>
 		</xenotypeSet>
 		<backstoryFilters Inherit="False">
