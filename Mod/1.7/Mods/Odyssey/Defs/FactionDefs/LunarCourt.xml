@@ -3,7 +3,7 @@
 	<FactionDef ParentName="TradersGuild">
 		<defName>MGC_LunarCourt</defName>
 		<label>lunar court</label>
-		<description>Moon rabbits who never came down. They live up on their orbital stations, sell the good stuff to anyone who can reach them, and think everyone down on the surface is a little sad.\n\nThey swear they still make the elixir of life up there, same as their ancestors did on the moon. Nobody's ever actually seen it. Ask about it and they just smile.\n\nThey hardly ever come down to the surface, and when they do they complain about the gravity the whole time.</description>
+		<description>Moon rabbits who never came down. They run the orbital stations, and at some point they decided that made them responsible for keeping the peace on the surface. Nobody asked them to.\n\nTheir peacekeepers drop in wearing pale blue, take a lot of notes and very rarely shoot anyone. Everything is always "under review". Everything can also be made to go away, if you know who to talk to and what she likes.\n\nThey complain about the gravity the whole time.</description>
 		<pawnSingular>courtier</pawnSingular>
 		<pawnsPlural>courtiers</pawnsPlural>
 		<leaderTitle>jade regent</leaderTitle>
@@ -26,6 +26,38 @@
 		<dialogFactionGreetingHostileAppreciative>MGC_LunarFactionGreetingHostileAppreciative</dialogFactionGreetingHostileAppreciative>
 		<dialogFactionGreetingWary>MGC_LunarFactionGreetingWary</dialogFactionGreetingWary>
 		<dialogFactionGreetingWarm>MGC_LunarFactionGreetingWarm</dialogFactionGreetingWarm>
+		<dialogMilitaryAidSent>MGC_LunarMilitaryAidSent</dialogMilitaryAidSent>
+		<fixedLeaderKinds Inherit="False">
+			<li>MGC_JadeRegent</li>
+		</fixedLeaderKinds>
+		<pawnGroupMakers Inherit="False">
+			<li>
+				<kindDef>Combat</kindDef>
+				<options>
+					<MGC_PeacekeeperCadet>8</MGC_PeacekeeperCadet>
+					<MGC_Peacekeeper>12</MGC_Peacekeeper>
+					<MGC_PeacekeeperObserver>4</MGC_PeacekeeperObserver>
+					<MGC_PeacekeeperHeavy>3</MGC_PeacekeeperHeavy>
+					<MGC_PeacekeeperEnvoy>3</MGC_PeacekeeperEnvoy>
+				</options>
+			</li>
+			<li>
+				<kindDef>Peaceful</kindDef>
+				<options>
+					<MGC_LunarClerk>20</MGC_LunarClerk>
+					<TradersGuild_Child>10</TradersGuild_Child>
+					<MGC_StationPeacekeeper>10</MGC_StationPeacekeeper>
+				</options>
+			</li>
+			<li>
+				<kindDef>Settlement</kindDef>
+				<options>
+					<MGC_LunarClerk>10</MGC_LunarClerk>
+					<MGC_StationPeacekeeper>12</MGC_StationPeacekeeper>
+					<MGC_OrbitalGuard>8</MGC_OrbitalGuard>
+				</options>
+			</li>
+		</pawnGroupMakers>
 		<orbitalTraderKinds Inherit="False">
 			<li>MGC_Orbital_LunarCourt</li>
 			<li>MGC_Orbital_LunarCourt</li>
@@ -39,8 +71,14 @@
 		<rulePack>
 			<rulesStrings>
 				<li>r_name->The Lunar Court</li>
-				<li>r_name->The [adj] Court</li>
 				<li>r_name->The Court of the [adj] Moon</li>
+				<li>r_name->The Lunar [office]</li>
+				<li>r_name->The [adj] Moon [office]</li>
+				<li>office->Peacekeeping Authority</li>
+				<li>office->Peace Commission</li>
+				<li>office->Security Bureau</li>
+				<li>office->Department of Public Order</li>
+				<li>office->Office of Surface Affairs</li>
 				<li>adj->Jade</li>
 				<li>adj->Silver</li>
 				<li>adj->Pale</li>
@@ -85,4 +123,296 @@
 			<li Class="StockGenerator_BuyExpensiveSimple" />
 		</stockGenerators>
 	</TraderKindDef>
+
+	<PawnKindDef ParentName="TradersGuildBase" Name="MGC_PeacekeeperBase" Abstract="True">
+		<defaultFactionDef>MGC_LunarCourt</defaultFactionDef>
+		<isFighter>true</isFighter>
+		<chemicalAddictionChance>0</chemicalAddictionChance>
+		<combatEnhancingDrugsChance>0</combatEnhancingDrugsChance>
+		<useFactionXenotypes>false</useFactionXenotypes>
+		<xenotypeSet Inherit="False">
+			<xenotypeChances>
+				<Starjack>999</Starjack>
+			</xenotypeChances>
+		</xenotypeSet>
+		<apparelRequired>
+			<li MayRequire="Ludeon.RimWorld.Royalty">Apparel_Beret</li>
+		</apparelRequired>
+		<!-- free winter gear swaps the beret for a tuque otherwise -->
+		<apparelIgnoreSeasons>true</apparelIgnoreSeasons>
+		<apparelColor>(0.55, 0.72, 0.90)</apparelColor>
+		<ignoreIdeoApparelColors>true</ignoreIdeoApparelColors>
+		<apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+		<gearHealthRange>1~1</gearHealthRange>
+		<disallowedTraits>
+			<li>Brawler</li>
+		</disallowedTraits>
+		<inventoryOptions>
+			<skipChance>0.8</skipChance>
+			<subOptionsChooseOne>
+				<li>
+					<thingDef>MedicineIndustrial</thingDef>
+					<countRange>1</countRange>
+				</li>
+			</subOptionsChooseOne>
+		</inventoryOptions>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="MGC_PeacekeeperBase">
+		<defName>MGC_PeacekeeperCadet</defName>
+		<label>peacekeeper cadet</label>
+		<combatPower>45</combatPower>
+		<minGenerationAge>18</minGenerationAge>
+		<maxGenerationAge>25</maxGenerationAge>
+		<itemQuality>Normal</itemQuality>
+		<apparelTags>
+			<li>IndustrialBasic</li>
+			<li>IndustrialMilitaryBasic</li>
+		</apparelTags>
+		<apparelMoney>400~700</apparelMoney>
+		<weaponTags>
+			<li>Gun</li>
+		</weaponTags>
+		<weaponMoney>200~350</weaponMoney>
+		<skills>
+			<li>
+				<skill>Shooting</skill>
+				<range>3~8</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="MGC_PeacekeeperBase">
+		<defName>MGC_Peacekeeper</defName>
+		<label>peacekeeper</label>
+		<combatPower>85</combatPower>
+		<minGenerationAge>20</minGenerationAge>
+		<itemQuality>Normal</itemQuality>
+		<apparelTags>
+			<li>IndustrialBasic</li>
+			<li>IndustrialAdvanced</li>
+			<li>IndustrialMilitaryBasic</li>
+			<li>IndustrialMilitaryAdvanced</li>
+		</apparelTags>
+		<apparelMoney>1000~1500</apparelMoney>
+		<weaponTags>
+			<li>Gun</li>
+		</weaponTags>
+		<weaponMoney>330~650</weaponMoney>
+		<skills>
+			<li>
+				<skill>Shooting</skill>
+				<range>6~13</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="MGC_PeacekeeperBase">
+		<defName>MGC_PeacekeeperObserver</defName>
+		<label>observer</label>
+		<combatPower>110</combatPower>
+		<minGenerationAge>22</minGenerationAge>
+		<itemQuality>Good</itemQuality>
+		<apparelTags>
+			<li>IndustrialBasic</li>
+			<li>IndustrialAdvanced</li>
+			<li>IndustrialMilitaryBasic</li>
+		</apparelTags>
+		<apparelMoney>900~1400</apparelMoney>
+		<weaponTags>
+			<li>SniperRifle</li>
+		</weaponTags>
+		<weaponMoney>600~1000</weaponMoney>
+		<skills>
+			<li>
+				<skill>Shooting</skill>
+				<range>12~17</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="MGC_PeacekeeperBase">
+		<defName>MGC_PeacekeeperHeavy</defName>
+		<label>heavy peacekeeper</label>
+		<combatPower>140</combatPower>
+		<minGenerationAge>22</minGenerationAge>
+		<itemQuality>Normal</itemQuality>
+		<apparelTags>
+			<li>IndustrialBasic</li>
+			<li>IndustrialAdvanced</li>
+			<li>IndustrialMilitaryBasic</li>
+			<li>IndustrialMilitaryAdvanced</li>
+		</apparelTags>
+		<apparelMoney>1000~1500</apparelMoney>
+		<weaponTags>
+			<li>GunHeavy</li>
+		</weaponTags>
+		<weaponMoney>1200~1200</weaponMoney>
+		<skills>
+			<li>
+				<skill>Shooting</skill>
+				<range>6~12</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="MGC_PeacekeeperBase">
+		<defName>MGC_PeacekeeperEnvoy</defName>
+		<label>envoy</label>
+		<combatPower>130</combatPower>
+		<minGenerationAge>30</minGenerationAge>
+		<itemQuality>Good</itemQuality>
+		<apparelTags>
+			<li>IndustrialBasic</li>
+			<li>IndustrialAdvanced</li>
+			<li>IndustrialMilitaryAdvanced</li>
+			<li>SpacerMilitary</li>
+		</apparelTags>
+		<apparelMoney>2500~3500</apparelMoney>
+		<weaponTags>
+			<li>IndustrialGunAdvanced</li>
+		</weaponTags>
+		<weaponMoney>500~1400</weaponMoney>
+		<skills>
+			<li>
+				<skill>Shooting</skill>
+				<range>8~13</range>
+			</li>
+			<li>
+				<skill>Social</skill>
+				<range>10~16</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="TradersGuildEliteTierBase">
+		<defName>MGC_JadeRegent</defName>
+		<label>jade regent</label>
+		<defaultFactionDef>MGC_LunarCourt</defaultFactionDef>
+		<factionLeader>true</factionLeader>
+		<minGenerationAge>40</minGenerationAge>
+		<maxGenerationAge>90</maxGenerationAge>
+		<useFactionXenotypes>false</useFactionXenotypes>
+		<xenotypeSet Inherit="False">
+			<xenotypeChances>
+				<Starjack>999</Starjack>
+			</xenotypeChances>
+		</xenotypeSet>
+		<apparelRequired Inherit="False" />
+		<apparelColor>(0.82, 0.86, 0.95)</apparelColor>
+		<ignoreIdeoApparelColors>true</ignoreIdeoApparelColors>
+		<initialResistanceRange>17~27</initialResistanceRange>
+	</PawnKindDef>
+
+
+	<!-- station staff, stations are vacuum so they get vacsuits instead of berets -->
+	<PawnKindDef ParentName="TradersGuildBase" Name="MGC_StationBase" Abstract="True">
+		<defaultFactionDef>MGC_LunarCourt</defaultFactionDef>
+		<chemicalAddictionChance>0</chemicalAddictionChance>
+		<combatEnhancingDrugsChance>0</combatEnhancingDrugsChance>
+		<useFactionXenotypes>false</useFactionXenotypes>
+		<xenotypeSet Inherit="False">
+			<xenotypeChances>
+				<Starjack>999</Starjack>
+			</xenotypeChances>
+		</xenotypeSet>
+		<apparelColor>(0.55, 0.72, 0.90)</apparelColor>
+		<ignoreIdeoApparelColors>true</ignoreIdeoApparelColors>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="MGC_StationBase">
+		<defName>MGC_LunarClerk</defName>
+		<label>clerk</label>
+		<isFighter>false</isFighter>
+		<gearHealthRange>0.5~1.5</gearHealthRange>
+		<apparelMoney>200~400</apparelMoney>
+		<weaponTags>
+			<li>Gun</li>
+		</weaponTags>
+		<weaponMoney>150~250</weaponMoney>
+		<apparelRequired>
+			<li>Apparel_VacsuitHelmet</li>
+		</apparelRequired>
+		<skills>
+			<li>
+				<skill>Intellectual</skill>
+				<range>4~10</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="MGC_StationBase">
+		<defName>MGC_StationPeacekeeper</defName>
+		<label>station peacekeeper</label>
+		<combatPower>85</combatPower>
+		<gearHealthRange>1~1</gearHealthRange>
+		<apparelTags>
+			<li>IndustrialBasic</li>
+			<li>IndustrialAdvanced</li>
+			<li>IndustrialMilitaryBasic</li>
+		</apparelTags>
+		<apparelMoney>1000~1500</apparelMoney>
+		<weaponTags>
+			<li>Gun</li>
+		</weaponTags>
+		<weaponMoney>330~650</weaponMoney>
+		<apparelRequired>
+			<li>Apparel_Vacsuit</li>
+			<li>Apparel_VacsuitHelmet</li>
+		</apparelRequired>
+		<skills>
+			<li>
+				<skill>Shooting</skill>
+				<range>6~13</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="TradersGuildEliteTierBase">
+		<defName>MGC_OrbitalGuard</defName>
+		<label>orbital guard</label>
+		<defaultFactionDef>MGC_LunarCourt</defaultFactionDef>
+		<combatEnhancingDrugsChance>0</combatEnhancingDrugsChance>
+		<useFactionXenotypes>false</useFactionXenotypes>
+		<xenotypeSet Inherit="False">
+			<xenotypeChances>
+				<Starjack>999</Starjack>
+			</xenotypeChances>
+		</xenotypeSet>
+		<apparelRequired Inherit="False">
+			<li>Apparel_PowerArmor</li>
+			<li>Apparel_PowerArmorHelmet</li>
+		</apparelRequired>
+		<apparelColor>(0.55, 0.72, 0.90)</apparelColor>
+		<ignoreIdeoApparelColors>true</ignoreIdeoApparelColors>
+		<skills>
+			<li>
+				<skill>Shooting</skill>
+				<range>10~15</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<IncidentDef>
+		<defName>MGC_LunarPeacekeepers</defName>
+		<label>lunar peacekeepers</label>
+		<category>Misc</category>
+		<targetTags>
+			<li>Map_PlayerHome</li>
+		</targetTags>
+		<workerClass>MGConversion.IncidentWorker_Peacekeepers</workerClass>
+		<!-- never picked by the storyteller, only queued when a raid lands -->
+		<baseChance>0</baseChance>
+		<letterLabel>Peacekeepers</letterLabel>
+		<letterText>{FACTION_name} has noticed the fighting and sent a peacekeeping squad down to observe.\n\nThey'll set up near where they land and keep an eye on things. They'll defend themselves. Don't count on much more than that.</letterText>
+		<letterDef>NeutralEvent</letterDef>
+		<modExtensions>
+			<li Class="MGConversion.PeacekeeperExtension">
+				<faction>MGC_LunarCourt</faction>
+				<reviewLabel>Incident under review</reviewLabel>
+				<reviewText>The peacekeepers from {FACTION_name} pack up and head out. Before leaving, their envoy hands over a printed notice.\n\nIt thanks you for your cooperation and says the incident is now under review. You will be contacted once the review is complete.\n\nYou will not be contacted.</reviewText>
+			</li>
+		</modExtensions>
+	</IncidentDef>
+
 </Defs>

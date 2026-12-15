@@ -287,4 +287,168 @@
 		</root>
 	</QuestScriptDef>
 
+	<QuestScriptDef>
+		<defName>MGC_LunarInspection</defName>
+		<rootSelectionWeight>0.3</rootSelectionWeight>
+		<rootMinPoints>0</rootMinPoints>
+		<rootEarliestDay>15</rootEarliestDay>
+		<autoAccept>true</autoAccept>
+		<questNameRules>
+			<rulesStrings>
+				<li>questName->Routine Inspection</li>
+				<li>questName->[envoy_nameDef] Has Some Concerns</li>
+				<li>questName->Under Review</li>
+			</rulesStrings>
+		</questNameRules>
+		<questDescriptionRules>
+			<rulesStrings>
+				<li>questDescription->An envoy from [court_name] named [envoy_nameDef] is coming to [map_definite] for a routine inspection. [envoy_pronoun]'s already heard about [findings].\n\nHear [envoy_objective] out by selecting a colonist and right-clicking on [envoy_objective]. If you hand over something nice, about [bribe] silver worth of art, gold, jade or beer from your stockpiles, [envoy_possessive] report might go missing. If not, [envoy_pronoun] files it, and [court_name] won't be the only ones who read it.\n\nIf nobody talks to [envoy_objective] before [envoy_pronoun] leaves, the report gets filed anyway.</li>
+			</rulesStrings>
+		</questDescriptionRules>
+		<root Class="QuestNode_Sequence">
+			<nodes>
+				<li Class="QuestNode_GetMap" />
+
+				<li Class="MGConversion.QuestNode_GetFactionOfDef">
+					<factionDefs>
+						<li>MGC_LunarCourt</li>
+					</factionDefs>
+					<mustNotBeHostile>true</mustNotBeHostile>
+					<required>true</required>
+					<storeAs>court</storeAs>
+				</li>
+
+				<li Class="MGConversion.QuestNode_InspectColony">
+					<storeFindingsAs>findings</storeFindingsAs>
+					<storeBribeAs>bribe</storeBribeAs>
+				</li>
+
+				<li Class="QuestNode_GeneratePawn">
+					<storeAs>envoy</storeAs>
+					<kindDef>MGC_PeacekeeperEnvoy</kindDef>
+					<faction>$court</faction>
+					<allowPregnant>false</allowPregnant>
+				</li>
+				<li Class="QuestNode_PawnsArrive">
+					<pawns>$envoy</pawns>
+					<joinPlayer>false</joinPlayer>
+					<customLetterLabel>Inspection</customLetterLabel>
+					<customLetterText>[envoy_nameDef], an envoy from [court_name], is coming to [map_definite] for a routine inspection. [envoy_pronoun] already knows about [findings].\n\nSend someone to hear [envoy_objective] out.</customLetterText>
+				</li>
+				<li Class="QuestNode_VisitColony">
+					<pawns>$envoy</pawns>
+					<faction>$court</faction>
+					<durationTicks>60000</durationTicks>
+				</li>
+				<li Class="QuestNode_LeaveOnCleanup">
+					<pawns>$envoy</pawns>
+					<sendStandardLetter>false</sendStandardLetter>
+				</li>
+
+				<li Class="MGConversion.QuestNode_HearOut">
+					<pawn>$envoy</pawn>
+					<outSignal>Heard</outSignal>
+					<text>[envoy_nameDef] clicks a pen and reads from a clipboard without looking up.\n\n"So. I've got [findings] on my list. That's a lot of paperwork for me, and a lot of trouble for you once it gets around." [envoy_pronoun] finally looks up. "Of course, reports go missing all the time. Things get lost in transit. I've always thought [bribe] silver worth of something pretty would be a very easy thing to lose a report behind."</text>
+					<options>
+						<li>
+							<label>Offer [envoy_objective] something pretty.</label>
+							<outSignal>Bribe</outSignal>
+						</li>
+						<li>
+							<label>Let [envoy_objective] file it.</label>
+							<outSignal>Filed</outSignal>
+						</li>
+					</options>
+				</li>
+
+				<li Class="MGConversion.QuestNode_Bribe">
+					<inSignal>Bribe</inSignal>
+					<outSignalPaid>BribePaid</outSignalPaid>
+					<outSignalFailed>BribeFailed</outSignalFailed>
+					<map>$map</map>
+					<value>$bribe</value>
+				</li>
+
+				<li Class="QuestNode_Leave">
+					<inSignal>BribePaid</inSignal>
+					<pawns>$envoy</pawns>
+					<sendStandardLetter>false</sendStandardLetter>
+				</li>
+				<li Class="QuestNode_ChangeFactionGoodwill">
+					<inSignal>BribePaid</inSignal>
+					<faction>$court</faction>
+					<change>5</change>
+					<reason>QuestGoodwillReward</reason>
+				</li>
+				<li Class="QuestNode_Letter">
+					<inSignal>BribePaid</inSignal>
+					<letterDef>PositiveEvent</letterDef>
+					<label>Report misplaced</label>
+					<text>[envoy_nameDef] tucks your gift under one arm and the report under the other. On the way out [envoy_pronoun] drops the report in a puddle and doesn't stop to pick it up.\n\nIt's a shame. It was very thorough.</text>
+				</li>
+				<li Class="QuestNode_End">
+					<inSignal>BribePaid</inSignal>
+					<outcome>Success</outcome>
+				</li>
+
+				<li Class="QuestNode_Letter">
+					<inSignal>BribeFailed</inSignal>
+					<letterDef>NegativeEvent</letterDef>
+					<label>Not pretty enough</label>
+					<text>[envoy_nameDef] looks over what you've got in storage and sighs. There isn't [bribe] silver worth of art, gold, jade or beer in the whole place.\n\n[envoy_pronoun] files the report.</text>
+				</li>
+				<li Class="QuestNode_Signal">
+					<inSignal>BribeFailed</inSignal>
+					<node Class="QuestNode_SendSignals">
+						<outSignals>Filed</outSignals>
+					</node>
+				</li>
+
+				<li Class="QuestNode_SignalActivable">
+					<inSignal>envoy.LeftMap</inSignal>
+					<inSignalDisable>Heard</inSignalDisable>
+					<node Class="QuestNode_SendSignals">
+						<outSignals>Filed</outSignals>
+					</node>
+				</li>
+
+				<li Class="QuestNode_Leave">
+					<inSignal>Filed</inSignal>
+					<pawns>$envoy</pawns>
+					<sendStandardLetter>false</sendStandardLetter>
+				</li>
+				<li Class="QuestNode_ChangeFactionGoodwill">
+					<inSignal>Filed</inSignal>
+					<faction>$court</faction>
+					<change>-20</change>
+					<canSendMessage>true</canSendMessage>
+				</li>
+				<li Class="MGConversion.QuestNode_GoodwillEveryone">
+					<inSignal>Filed</inSignal>
+					<except>$court</except>
+					<change>-5</change>
+				</li>
+				<li Class="QuestNode_Letter">
+					<inSignal>Filed</inSignal>
+					<letterDef>NegativeEvent</letterDef>
+					<label>Report filed</label>
+					<text>[envoy_nameDef]'s report on [map_definite] has been filed with [court_name]. It mentions [findings], in detail, with diagrams.\n\nCopies have been sent to everyone who matters. Everyone who still talks to you likes you a little less.</text>
+				</li>
+				<li Class="QuestNode_End">
+					<inSignal>Filed</inSignal>
+					<outcome>Fail</outcome>
+				</li>
+
+				<li Class="QuestNode_End">
+					<inSignal>envoy.Destroyed</inSignal>
+					<outcome>Fail</outcome>
+				</li>
+				<li Class="QuestNode_End">
+					<inSignal>envoy.Arrested</inSignal>
+					<outcome>Fail</outcome>
+				</li>
+			</nodes>
+		</root>
+	</QuestScriptDef>
+
 </Defs>

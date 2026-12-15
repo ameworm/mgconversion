@@ -41,10 +41,11 @@
 	<MGC_VigilFactionGreetingWarm>{0} grins at {NEGOTIATOR_labelShort} and asks if you've had any trouble with the bloodsucking kind lately.</MGC_VigilFactionGreetingWarm>
 	<MGC_VigilMilitaryAidSent>{0} sends a squad of vigil hunters. They brought stakes, just in case.</MGC_VigilMilitaryAidSent>
 
-	<MGC_LunarFactionGreetingHostile>{0} sniffs and cuts the line. You weren't worth the bandwidth.</MGC_LunarFactionGreetingHostile>
-	<MGC_LunarFactionGreetingHostileAppreciative>{0} looks down at you, which is easy from orbit. Until you make a gesture of goodwill, {0_pronoun} will not do business with you. You can improve relations through a number of activities, like bringing gifts to one of {0_possessive} settlements or releasing {0_possessive} faction's prisoners unharmed.\n\n{0_pronoun} cuts the line.</MGC_LunarFactionGreetingHostileAppreciative>
-	<MGC_LunarFactionGreetingWary>{0} answers like {0_pronoun}'s doing you a favor, ears perfectly still.</MGC_LunarFactionGreetingWary>
-	<MGC_LunarFactionGreetingWarm>{0} waves at {NEGOTIATOR_labelShort}, ears bouncing, and asks how the gravity's treating you down there.</MGC_LunarFactionGreetingWarm>
+	<MGC_LunarFactionGreetingHostile>{0} reads out a formal statement of concern regarding your colony and hangs up halfway through a sentence.</MGC_LunarFactionGreetingHostile>
+	<MGC_LunarFactionGreetingHostileAppreciative>{0} informs you that your file has been flagged. Until you make a gesture of goodwill, {0_pronoun} will not do business with you. You can improve relations through a number of activities, like bringing gifts to one of {0_possessive} settlements or releasing {0_possessive} faction's prisoners unharmed.\n\n{0_pronoun} stamps something and cuts the line.</MGC_LunarFactionGreetingHostileAppreciative>
+	<MGC_LunarFactionGreetingWary>{0} reminds you that this call is being recorded for your safety. {0_possessive} ears don't move once.</MGC_LunarFactionGreetingWary>
+	<MGC_LunarFactionGreetingWarm>{0} lets {NEGOTIATOR_labelShort} know that your file has been reviewed favourably, then winks.</MGC_LunarFactionGreetingWarm>
+	<MGC_LunarMilitaryAidSent>{0} sends a peacekeeping squad. They land, set up a perimeter and start taking notes.</MGC_LunarMilitaryAidSent>
 
 	<MGC_HarpyFactionGreetingHostile>{0} says "return to sender" and hangs up.</MGC_HarpyFactionGreetingHostile>
 	<MGC_HarpyFactionGreetingHostileAppreciative>{0} fluffs up {0_possessive} feathers and glares. Until you make a gesture of goodwill, {0_pronoun} will not do business with you. You can improve relations through a number of activities, like bringing gifts to one of {0_possessive} settlements or releasing {0_possessive} faction's prisoners unharmed.\n\n{0_pronoun} hangs up.</MGC_HarpyFactionGreetingHostileAppreciative>

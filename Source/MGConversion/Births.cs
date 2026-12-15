@@ -68,6 +68,25 @@ namespace MGConversion
         }
     }
 
+    // ears that poke out of hats, only a full helmet squashes them
+    public class PawnRenderNodeWorker_EarsOverHats : PawnRenderNodeWorker_RaceEars
+    {
+        public override bool CanDrawNow(PawnRenderNode node, PawnDrawParms parms)
+        {
+            if (!base.CanDrawNow(node, parms))
+                return false;
+            List<Apparel> worn = parms.pawn?.apparel?.WornApparel;
+            if (worn == null)
+                return true;
+            for (int i = 0; i < worn.Count; i++)
+            {
+                if (worn[i].def.apparel.bodyPartGroups.Contains(BodyPartGroupDefOf.FullHead))
+                    return false;
+            }
+            return true;
+        }
+    }
+
     public class PawnRenderNodeWorker_RaceHorns : PawnRenderNodeWorker_RaceEars
     {
         protected override string Tag => "MGC_HalfHorns";
