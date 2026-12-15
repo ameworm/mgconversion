@@ -169,4 +169,341 @@
 		</spawnCategories>
 	</BackstoryDef>
 
+	<BackstoryDef>
+		<defName>MGC_Witch_SparkKid</defName>
+		<title>spark kid</title>
+		<titleShort>spark kid</titleShort>
+		<description>Candles lit themselves at [PAWN_nameDef]'s birthday parties. The lights flickered when [PAWN_pronoun] got upset and the dog wouldn't sleep in [PAWN_possessive] room. [PAWN_possessive] family got very good at changing the subject.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Intellectual>3</Intellectual>
+			<Artistic>2</Artistic>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_WitchChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Witch_BarracksFoundling</defName>
+		<title>barracks foundling</title>
+		<titleShort>foundling</titleShort>
+		<description>Someone left [PAWN_nameDef] in a basket on the steps of a coven fort. The whole regiment raised [PAWN_objective] between drills. [PAWN_pronoun] could march in step before [PAWN_pronoun] could read, and [PAWN_pronoun] had about two hundred aunts.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Shooting>2</Shooting>
+			<Social>3</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_WitchChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Witch_HatThief</defName>
+		<title>hat thief</title>
+		<titleShort>hat thief</titleShort>
+		<description>[PAWN_nameDef] grew up near a coven barracks and kept stealing witch hats off the drying line. [PAWN_pronoun] got caught every single time. [PAWN_pronoun] never stopped, and [PAWN_pronoun] learned to fight off whoever came to take them back.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Melee>3</Melee>
+			<Social>-2</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_WitchChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Witch_CardTestCheater</defName>
+		<title>card test cheater</title>
+		<titleShort>test cheater</titleShort>
+		<description>Coven recruiters came to [PAWN_nameDef]'s school with a deck of cards and asked every kid to guess what was on the back. [PAWN_nameDef] guessed wrong on purpose, every time. Getting every one wrong is pretty hard to do by accident, and the recruiters wrote [PAWN_possessive] name down.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Intellectual>4</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_WitchChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Witch_CampBugler</defName>
+		<title>camp bugler</title>
+		<titleShort>bugler</titleShort>
+		<description>[PAWN_nameDef] played reveille at a coven camp every morning before the sun was up. Everyone in camp hated [PAWN_objective] a little bit for it. [PAWN_pronoun] also played at every funeral, and nobody hated [PAWN_objective] for that.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Artistic>3</Artistic>
+			<Social>2</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_WitchChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Witch_DispatchRunner</defName>
+		<title>dispatch runner</title>
+		<titleShort>runner</titleShort>
+		<description>[PAWN_nameDef] ran sealed messages between coven outposts, sometimes twenty miles in a day. [PAWN_pronoun] never read a single one. [PAWN_pronoun] says.</description>
+		<slot>Childhood</slot>
+		<forcedTraits>
+			<SpeedOffset>1</SpeedOffset>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_WitchChild</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Witch_Rifleman</defName>
+		<title>witch rifleman</title>
+		<titleShort>rifleman</titleShort>
+		<description>[PAWN_nameDef] did three tours with the coven. [PAWN_pronoun] knows all the spells, but [PAWN_pronoun] never wasted one if a rifle would do the job. [PAWN_pronoun] says a bullet doesn't give you a headache.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>7</Shooting>
+			<Melee>2</Melee>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_Witch</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Witch_CandleSignaller</defName>
+		<title>candle signaller</title>
+		<titleShort>signaller</titleShort>
+		<description>[PAWN_nameDef] sent coded messages across valleys at night with a row of candles and a hand on each flame. [PAWN_pronoun] could do it faster than most people can talk. [PAWN_pronoun] still taps out code on the table when [PAWN_pronoun]'s bored.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>4</Intellectual>
+			<Artistic>3</Artistic>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_Witch</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Witch_HexSniper</defName>
+		<title>hex sniper</title>
+		<titleShort>sniper</titleShort>
+		<description>[PAWN_nameDef] puts a hex on [PAWN_possessive] target first, then takes the shot while they're still seeing double. [PAWN_pronoun] calls it "two shots, one bullet." The coven gave [PAWN_objective] a medal for it, and [PAWN_pronoun] keeps it in a sock.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>6</Shooting>
+		</skillGains>
+		<forcedTraits>
+			<ShootingAccuracy>1</ShootingAccuracy>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_Witch</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Witch_FieldMender</defName>
+		<title>field mender</title>
+		<titleShort>mender</titleShort>
+		<description>[PAWN_nameDef] was a combat medic for the coven. [PAWN_pronoun] crawled from foxhole to foxhole, whispering mending charms over anyone who was bleeding. [PAWN_pronoun] can patch a bullet wound in the dark with one hand.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Medicine>7</Medicine>
+			<Shooting>1</Shooting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_Witch</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Witch_DrillSergeant</defName>
+		<title>drill sergeant</title>
+		<titleShort>sergeant</titleShort>
+		<description>[PAWN_nameDef] whipped coven recruits into shape for years. [PAWN_pronoun] made a lot of them cry. A few of them write to [PAWN_objective] now to say thanks, and [PAWN_pronoun] pretends not to keep the letters.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>3</Social>
+			<Melee>4</Melee>
+			<Shooting>2</Shooting>
+		</skillGains>
+		<forcedTraits>
+			<Abrasive>0</Abrasive>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_Witch</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Witch_Quartermaster</defName>
+		<title>quartermaster</title>
+		<titleShort>quartermaster</titleShort>
+		<description>[PAWN_nameDef] ran supply for a whole coven regiment and kept every single crate counted. Then four hundred hats went missing on [PAWN_possessive] watch. Nobody ever found out where they went, and [PAWN_pronoun] lost the job over it.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Crafting>4</Crafting>
+			<Intellectual>3</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_Witch</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Witch_WardEngineer</defName>
+		<title>ward-line engineer</title>
+		<titleShort>engineer</titleShort>
+		<description>[PAWN_nameDef] built the coven's bunkers and trench lines and drew a ward on every wall. A few of [PAWN_possessive] bunkers took direct artillery hits and came through without a crack. [PAWN_pronoun] says that was mostly the concrete.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Construction>7</Construction>
+			<Mining>2</Mining>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_Witch</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Witch_RecruitingOfficer</defName>
+		<title>recruiting officer</title>
+		<titleShort>recruiter</titleShort>
+		<description>[PAWN_nameDef] went door to door with a stack of draft papers and a deck of spark-test cards. [PAWN_pronoun] was good at it. [PAWN_pronoun] could talk almost anyone's family into letting their daughter go, and [PAWN_pronoun] doesn't like thinking about the few [PAWN_pronoun] couldn't.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>7</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_Witch</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Witch_Deserter</defName>
+		<title>coven deserter</title>
+		<titleShort>deserter</titleShort>
+		<description>[PAWN_nameDef] walked away from [PAWN_possessive] unit halfway through a tour and burned [PAWN_possessive] cape at the first campfire. [PAWN_pronoun] lived off the land after that. [PAWN_pronoun] won't say why [PAWN_pronoun] left, and [PAWN_pronoun] gets quiet when people ask.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>3</Shooting>
+			<Plants>3</Plants>
+			<Social>-2</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_Witch</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Witch_BroomPilot</defName>
+		<title>broom pilot</title>
+		<titleShort>broom pilot</titleShort>
+		<description>The coven tried using brooms in combat exactly once. [PAWN_nameDef] was the once. [PAWN_pronoun] still builds little brooms in [PAWN_possessive] spare time and swears the next one will work.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Crafting>4</Crafting>
+			<Shooting>-2</Shooting>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_Witch</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Witch_LetterWriter</defName>
+		<title>regimental letter writer</title>
+		<titleShort>letter writer</titleShort>
+		<description>[PAWN_nameDef] wrote letters home for half the brigade, since [PAWN_pronoun] had the nicest handwriting. [PAWN_pronoun] also wrote a lot of letters that weren't for anyone's family, to one girl in recon. [PAWN_pronoun] kept the replies for years.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>4</Social>
+			<Artistic>4</Artistic>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_Witch</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Witch_ScryingOfficer</defName>
+		<title>scrying officer</title>
+		<titleShort>scryer</titleShort>
+		<description>[PAWN_nameDef] tracked enemy movements by staring into a bowl of water. The officers laughed at first. They stopped laughing when [PAWN_pronoun] kept being right, and after a while they wouldn't plan an attack without [PAWN_objective].</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Intellectual>7</Intellectual>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_Witch</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Witch_ReturnedVeteran</defName>
+		<title>returned veteran</title>
+		<titleShort>veteran</titleShort>
+		<description>[PAWN_nameDef] did [PAWN_possessive] tour with the coven and came home in one piece. [PAWN_pronoun] took up gardening because it's quiet. [PAWN_pronoun] still flinches when a candle goes out.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>4</Shooting>
+			<Plants>4</Plants>
+		</skillGains>
+		<forcedTraits>
+			<Nerves>-1</Nerves>
+		</forcedTraits>
+		<spawnCategories>
+			<li>MGC_Witch</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Witch_MessWitch</defName>
+		<title>mess witch</title>
+		<titleShort>cook</titleShort>
+		<description>[PAWN_nameDef] cooked for a whole brigade out of one enormous cauldron. [PAWN_pronoun] has heard every joke there is about witches and cauldrons, and [PAWN_pronoun] will not laugh at yours.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Cooking>7</Cooking>
+			<Social>1</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_Witch</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Witch_Milliner</defName>
+		<title>regimental milliner</title>
+		<titleShort>milliner</titleShort>
+		<description>[PAWN_nameDef] made hats for the coven, the pointy ones with steel sewn into the brim. Before [PAWN_pronoun] came along they were just for looks. [PAWN_pronoun] will tell you this, often.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Crafting>5</Crafting>
+			<Artistic>3</Artistic>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_Witch</li>
+		</spawnCategories>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>MGC_Witch_CourtMartialled</defName>
+		<title>court-martialled hexer</title>
+		<titleShort>hexer</titleShort>
+		<description>[PAWN_nameDef] put a hex on [PAWN_possessive] own commanding officer in the middle of a parade. The court martial didn't take long. [PAWN_pronoun] still says the officer deserved it, and a surprising number of people agree.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>4</Shooting>
+			<Melee>3</Melee>
+			<Social>-3</Social>
+		</skillGains>
+		<spawnCategories>
+			<li>MGC_Witch</li>
+		</spawnCategories>
+	</BackstoryDef>
+
 </Defs>

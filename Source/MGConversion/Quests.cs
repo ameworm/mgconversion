@@ -224,4 +224,137 @@ namespace MGConversion
             Scribe_Values.Look(ref inSignal, "inSignal");
         }
     }
+
+    public class QuestNode_TourOfDuty : QuestNode
+    {
+        [NoTranslate]
+        public SlateRef<string> inSignalLeave;
+        [NoTranslate]
+        public SlateRef<string> inSignalReturn;
+        [NoTranslate]
+        public SlateRef<string> outSignalReturned;
+        [NoTranslate]
+        public SlateRef<string> outSignalDied;
+        public SlateRef<Pawn> pawn;
+        public SlateRef<Map> map;
+        public SlateRef<PawnKindDef> uniformKind;
+        public SlateRef<XenotypeDef> xenotype;
+        public SlateRef<HediffDef> swapHediff;
+        public SlateRef<float> deathChance;
+
+        protected override bool TestRunInt(Slate slate)
+        {
+            return true;
+        }
+
+        protected override void RunInt()
+        {
+            Slate slate = QuestGen.slate;
+            QuestPart_TourOfDuty part = new QuestPart_TourOfDuty();
+            part.inSignalLeave = QuestGenUtility.HardcodedSignalWithQuestID(inSignalLeave.GetValue(slate));
+            part.inSignalReturn = QuestGenUtility.HardcodedSignalWithQuestID(inSignalReturn.GetValue(slate));
+            part.outSignalReturned = QuestGenUtility.HardcodedSignalWithQuestID(outSignalReturned.GetValue(slate));
+            part.outSignalDied = QuestGenUtility.HardcodedSignalWithQuestID(outSignalDied.GetValue(slate));
+            part.pawn = pawn.GetValue(slate);
+            part.mapParent = map.GetValue(slate)?.Parent;
+            part.uniformKind = uniformKind.GetValue(slate);
+            part.xenotype = xenotype.GetValue(slate);
+            part.swapHediff = swapHediff.GetValue(slate);
+            part.deathChance = deathChance.GetValue(slate);
+            QuestGen.quest.AddPart(part);
+        }
+    }
+
+    public class QuestPart_TourOfDuty : QuestPart
+    {
+        public string inSignalLeave;
+        public string inSignalReturn;
+        public string outSignalReturned;
+        public string outSignalDied;
+        public Pawn pawn;
+        public MapParent mapParent;
+        public PawnKindDef uniformKind;
+        public XenotypeDef xenotype;
+        public HediffDef swapHediff;
+        public float deathChance;
+        public bool away;
+
+        public override bool QuestPartReserves(Pawn p)
+        {
+            return away && p == pawn;
+        }
+
+        public override void Notify_QuestSignalReceived(Signal signal)
+        {
+            base.Notify_QuestSignalReceived(signal);
+            if (signal.tag == inSignalLeave)
+                away = true;
+            else if (signal.tag == inSignalReturn && away)
+            {
+                away = false;
+                if (pawn == null || pawn.Destroyed || pawn.Dead || pawn.Discarded || Rand.Chance(deathChance))
+                {
+                    if (pawn != null && !pawn.Dead && !pawn.Discarded)
+                        pawn.Kill(null);
+                    Find.SignalManager.SendSignal(new Signal(outSignalDied));
+                    return;
+                }
+                Map map = mapParent?.Map ?? Find.AnyPlayerHomeMap;
+                if (map == null || !Return(map))
+                    Find.SignalManager.SendSignal(new Signal(outSignalDied));
+                else
+                    Find.SignalManager.SendSignal(new Signal(outSignalReturned, pawn.Named("SUBJECT")));
+            }
+        }
+
+        bool Return(Map map)
+        {
+            if (!CellFinder.TryFindRandomEdgeCellWith(c => c.Standable(map) && map.reachability.CanReachColony(c), map, CellFinder.EdgeRoadChance_Neutral, out IntVec3 cell))
+                return false;
+            if (pawn.IsWorldPawn())
+                Find.WorldPawns.RemovePawn(pawn);
+            pawn.SetFaction(Faction.OfPlayer);
+
+            // she comes back in coven kit, so redo her gear like a fresh coven pawn
+            if (uniformKind != null)
+            {
+                pawn.apparel?.DestroyAll();
+                pawn.equipment?.DestroyAllEquipment();
+                PawnKindDef old = pawn.kindDef;
+                pawn.kindDef = uniformKind;
+                PawnGenerationRequest req = new PawnGenerationRequest(uniformKind, Faction.OfPlayer);
+                PawnApparelGenerator.GenerateStartingApparelFor(pawn, req);
+                PawnWeaponGenerator.TryGenerateWeaponFor(pawn, req);
+                pawn.kindDef = old;
+            }
+            pawn.skills?.Learn(SkillDefOf.Shooting, 25000, true);
+            pawn.skills?.Learn(SkillDefOf.Melee, 8000, true);
+
+            GenSpawn.Spawn(pawn, cell, map);
+
+            // add and remove so b&s does the race swap same as a normal initiation
+            if (swapHediff != null && xenotype != null && pawn.genes?.Xenotype != xenotype)
+            {
+                Hediff h = pawn.health.AddHediff(swapHediff);
+                pawn.health.RemoveHediff(h);
+            }
+            return true;
+        }
+
+        public override void ExposeData()
+        {
+            base.ExposeData();
+            Scribe_Values.Look(ref inSignalLeave, "inSignalLeave");
+            Scribe_Values.Look(ref inSignalReturn, "inSignalReturn");
+            Scribe_Values.Look(ref outSignalReturned, "outSignalReturned");
+            Scribe_Values.Look(ref outSignalDied, "outSignalDied");
+            Scribe_References.Look(ref pawn, "pawn", true);
+            Scribe_References.Look(ref mapParent, "mapParent");
+            Scribe_Defs.Look(ref uniformKind, "uniformKind");
+            Scribe_Defs.Look(ref xenotype, "xenotype");
+            Scribe_Defs.Look(ref swapHediff, "swapHediff");
+            Scribe_Values.Look(ref deathChance, "deathChance");
+            Scribe_Values.Look(ref away, "away");
+        }
+    }
 }

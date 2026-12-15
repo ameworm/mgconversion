@@ -20,12 +20,22 @@
 		<backstoryFilters Inherit="False">
 			<li>
 				<categoriesChildhood>
+					<li>MGC_WitchChild</li>
+				</categoriesChildhood>
+				<categoriesAdulthood>
+					<li>MGC_Witch</li>
+				</categoriesAdulthood>
+				<commonality>0.5</commonality>
+			</li>
+			<li>
+				<categoriesChildhood>
 					<li>Offworld</li>
 					<li>Outlander</li>
 				</categoriesChildhood>
 				<categoriesAdulthood>
 					<li>MGC_Witch</li>
 				</categoriesAdulthood>
+				<commonality>0.5</commonality>
 			</li>
 		</backstoryFilters>
 		<xenotypeSet Inherit="False">
@@ -146,12 +156,22 @@
 		<backstoryFiltersOverride>
 			<li>
 				<categoriesChildhood>
+					<li>MGC_WitchChild</li>
+				</categoriesChildhood>
+				<categoriesAdulthood>
+					<li>MGC_Witch</li>
+				</categoriesAdulthood>
+				<commonality>0.5</commonality>
+			</li>
+			<li>
+				<categoriesChildhood>
 					<li>Offworld</li>
 					<li>Outlander</li>
 				</categoriesChildhood>
 				<categoriesAdulthood>
 					<li>MGC_Witch</li>
 				</categoriesAdulthood>
+				<commonality>0.5</commonality>
 			</li>
 		</backstoryFiltersOverride>
 		<useFactionXenotypes>false</useFactionXenotypes>

@@ -126,7 +126,7 @@
 		</questNameRules>
 		<questDescriptionRules>
 			<rulesStrings>
-				<li>questDescription->An officer from [coven_name] named [officer_nameDef] is coming to [map_definite]. The coven says [target_nameDef] has the spark, and as far as they're concerned that means [target_pronoun]'s been drafted.\n\nHear [officer_objective] out by selecting a colonist and right-clicking on [officer_objective]. You can let [target_nameDef] go, and [target_pronoun] will join the coven for good. Or you can say no.\n\nThe coven doesn't take no very well. If you refuse, or if nobody talks to [officer_objective] before [officer_pronoun] leaves, [coven_name] will turn hostile and come for [target_objective] by force.</li>
+				<li>questDescription->An officer from [coven_name] named [officer_nameDef] is coming to [map_definite]. The coven says [target_nameDef] has the spark, and as far as they're concerned that means [target_pronoun]'s been drafted.\n\nHear [officer_objective] out by selecting a colonist and right-clicking on [officer_objective]. You can let [target_nameDef] go. [target_pronoun] will serve a tour with the coven and come back a month or two later as a witch, if [target_pronoun] makes it back at all. Or you can say no.\n\nThe coven doesn't take no very well. If you refuse, or if nobody talks to [officer_objective] before [officer_pronoun] leaves, [coven_name] will turn hostile and come for [target_objective] by force.</li>
 			</rulesStrings>
 		</questDescriptionRules>
 		<root Class="QuestNode_Sequence">
@@ -213,11 +213,48 @@
 				<li Class="QuestNode_Letter">
 					<inSignal>HandOver</inSignal>
 					<label>[target_nameDef] enlisted</label>
-					<text>[target_nameDef] packs a bag and leaves with [officer_nameDef]. By the time you see [target_objective] again, [target_pronoun]'ll have a hat, a cape and a rifle.</text>
+					<text>[target_nameDef] packs a bag and leaves with [officer_nameDef]. By the time you see [target_objective] again, [target_pronoun]'ll have a hat, a cape and a rifle.\n\nA tour with the coven lasts a month or two. Most of them come back.</text>
+				</li>
+
+				<li Class="MGConversion.QuestNode_TourOfDuty">
+					<inSignalLeave>HandOver</inSignalLeave>
+					<inSignalReturn>TourOver</inSignalReturn>
+					<outSignalReturned>Returned</outSignalReturned>
+					<outSignalDied>DiedInService</outSignalDied>
+					<pawn>$target</pawn>
+					<map>$map</map>
+					<uniformKind>MGC_CovenWitch</uniformKind>
+					<xenotype>MGC_Witch</xenotype>
+					<swapHediff>MGC_WitchInitiation</swapHediff>
+					<deathChance>0.15</deathChance>
+				</li>
+				<li Class="QuestNode_Delay">
+					<inSignalEnable>HandOver</inSignalEnable>
+					<delayTicks>$(randInt(30,60)*60000)</delayTicks>
+					<expiryInfoPart>[target_nameDef]'s tour ends in {0}</expiryInfoPart>
+					<expiryInfoPartTip>[target_nameDef]'s tour ends on {0}</expiryInfoPartTip>
+					<outSignalComplete>TourOver</outSignalComplete>
+				</li>
+				<li Class="QuestNode_Letter">
+					<inSignal>Returned</inSignal>
+					<letterDef>PositiveEvent</letterDef>
+					<lookTargets>$target</lookTargets>
+					<label>[target_nameDef] is back</label>
+					<text>[target_nameDef] walks back into [map_definite] in a hat, a cape and full kit. [target_pronoun] salutes out of habit, then looks a bit embarrassed about it.\n\nThe coven woke up [target_possessive] spark while [target_pronoun] was away. [target_nameDef] is a witch now, and a better shot than when [target_pronoun] left.</text>
 				</li>
 				<li Class="QuestNode_End">
-					<inSignal>HandOver</inSignal>
+					<inSignal>Returned</inSignal>
 					<outcome>Success</outcome>
+				</li>
+				<li Class="QuestNode_Letter">
+					<inSignal>DiedInService</inSignal>
+					<letterDef>Death</letterDef>
+					<label>[target_nameDef] died in service</label>
+					<text>A letter comes from [coven_name], sealed with purple wax. [target_nameDef] died on duty. They don't say where or how, just that [target_pronoun] was brave and the coven won't forget [target_objective].\n\nThere's a pressed flower tucked in with it.</text>
+				</li>
+				<li Class="QuestNode_End">
+					<inSignal>DiedInService</inSignal>
+					<outcome>Unknown</outcome>
 				</li>
 
 				<li Class="QuestNode_Leave">
@@ -231,8 +268,9 @@
 					<text>[officer_nameDef] folds the paper back up very carefully and walks off without another word.\n\nOnce [officer_pronoun] reports back, [coven_name] will be coming for [target_nameDef].</text>
 				</li>
 
-				<li Class="QuestNode_Signal">
+				<li Class="QuestNode_SignalActivable">
 					<inSignal>officer.LeftMap</inSignal>
+					<inSignalDisable>HandOver</inSignalDisable>
 					<node Class="QuestNode_Sequence">
 						<nodes>
 							<li Class="QuestNode_ChangeFactionGoodwill">
@@ -269,17 +307,26 @@
 					</node>
 				</li>
 
-				<li Class="QuestNode_End">
+				<li Class="QuestNode_SignalActivable">
 					<inSignal>officer.Destroyed</inSignal>
-					<outcome>Fail</outcome>
+					<inSignalDisable>HandOver</inSignalDisable>
+					<node Class="QuestNode_End">
+						<outcome>Fail</outcome>
+					</node>
 				</li>
-				<li Class="QuestNode_End">
+				<li Class="QuestNode_SignalActivable">
 					<inSignal>officer.Arrested</inSignal>
-					<outcome>Fail</outcome>
+					<inSignalDisable>HandOver</inSignalDisable>
+					<node Class="QuestNode_End">
+						<outcome>Fail</outcome>
+					</node>
 				</li>
-				<li Class="QuestNode_End">
+				<li Class="QuestNode_SignalActivable">
 					<inSignal>target.Destroyed</inSignal>
-					<outcome>Unknown</outcome>
+					<inSignalDisable>HandOver</inSignalDisable>
+					<node Class="QuestNode_End">
+						<outcome>Unknown</outcome>
+					</node>
 				</li>
 			</nodes>
 		</root>
