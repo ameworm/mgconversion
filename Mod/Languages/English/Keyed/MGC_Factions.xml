@@ -57,11 +57,11 @@
 	<MGC_SilkFactionGreetingWary>{0} says hi and is already looking at what {NEGOTIATOR_labelShort} is wearing. {0_pronoun} doesn't comment. Out loud.</MGC_SilkFactionGreetingWary>
 	<MGC_SilkFactionGreetingWarm>{0} greets {NEGOTIATOR_labelShort} warmly and asks if you've thought about getting some real clothes, as a friend.</MGC_SilkFactionGreetingWarm>
 	<MGC_SilkMilitaryAidSent>{0} sends a squad of syndicate enforcers. The invoice comes later.</MGC_SilkMilitaryAidSent>
-	<MGC_CovenFactionGreetingHostile>{0} blows out a candle and the line goes dead.</MGC_CovenFactionGreetingHostile>
-	<MGC_CovenFactionGreetingHostileAppreciative>{0} looks at you like {0_pronoun}'s deciding which hex to use. Until you make a gesture of goodwill, {0_pronoun} will not do business with you. You can improve relations through a number of activities, like bringing gifts to one of {0_possessive} settlements or releasing {0_possessive} faction's prisoners unharmed.\n\n{0_pronoun} blows out a candle and hangs up.</MGC_CovenFactionGreetingHostileAppreciative>
-	<MGC_CovenFactionGreetingWary>{0} answers before the call even connects, which is a little unsettling.</MGC_CovenFactionGreetingWary>
-	<MGC_CovenFactionGreetingWarm>{0} says {0_pronoun} knew {NEGOTIATOR_labelShort} would call today and already made tea.</MGC_CovenFactionGreetingWarm>
-	<MGC_CovenMilitaryAidSent>{0} sends a few witches. The air gets very quiet around them.</MGC_CovenMilitaryAidSent>
+	<MGC_CovenFactionGreetingHostile>{0} blows out a candle, says "transmission over" and the line goes dead.</MGC_CovenFactionGreetingHostile>
+	<MGC_CovenFactionGreetingHostileAppreciative>{0} reads out your colony's position like {0_pronoun}'s marking it on a map. Until you make a gesture of goodwill, {0_pronoun} will not do business with you. You can improve relations through a number of activities, like bringing gifts to one of {0_possessive} settlements or releasing {0_possessive} faction's prisoners unharmed.\n\n{0_pronoun} blows out a candle and hangs up.</MGC_CovenFactionGreetingHostileAppreciative>
+	<MGC_CovenFactionGreetingWary>{0} answers before the call even connects, gives {0_possessive} rank and unit, and waits.</MGC_CovenFactionGreetingWary>
+	<MGC_CovenFactionGreetingWarm>{0} says {0_pronoun} knew {NEGOTIATOR_labelShort} would call today and already made tea. {0_pronoun} also asks if anyone over there has been having strange dreams lately.</MGC_CovenFactionGreetingWarm>
+	<MGC_CovenMilitaryAidSent>{0} sends a squad of witches. They march in, hats and all, and the air gets very quiet around them.</MGC_CovenMilitaryAidSent>
 
 	<MGC_FeralCatFactionGreetingHostile>{0} hisses and hangs up.</MGC_FeralCatFactionGreetingHostile>
 	<MGC_FeralCatFactionGreetingHostileAppreciative>{0} glares at you with {0_possessive} ears pinned back. Until you make a gesture of goodwill, {0_pronoun} will not do business with you. You can improve relations through a number of activities, like bringing gifts to one of {0_possessive} settlements or releasing {0_possessive} faction's prisoners unharmed.\n\n{0_pronoun} hisses and hangs up.</MGC_FeralCatFactionGreetingHostileAppreciative>

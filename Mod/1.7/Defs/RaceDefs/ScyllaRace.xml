@@ -50,7 +50,7 @@
 				<drawData>
 					<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
 					<defaultData>
-						<layer>20</layer>
+						<layer>48</layer>
 					</defaultData>
 					<dataNorth>
 						<layer>79</layer>

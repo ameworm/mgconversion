@@ -110,4 +110,178 @@
 			</nodes>
 		</root>
 	</QuestScriptDef>
+
+	<QuestScriptDef>
+		<defName>MGC_CovenDraft</defName>
+		<rootSelectionWeight>0.1</rootSelectionWeight>
+		<rootMinPoints>0</rootMinPoints>
+		<rootEarliestDay>30</rootEarliestDay>
+		<autoAccept>true</autoAccept>
+		<questNameRules>
+			<rulesStrings>
+				<li>questName->Draft Notice</li>
+				<li>questName->[target_nameDef] Has Been Drafted</li>
+				<li>questName->The Coven Wants [target_nameDef]</li>
+			</rulesStrings>
+		</questNameRules>
+		<questDescriptionRules>
+			<rulesStrings>
+				<li>questDescription->An officer from [coven_name] named [officer_nameDef] is coming to [map_definite]. The coven says [target_nameDef] has the spark, and as far as they're concerned that means [target_pronoun]'s been drafted.\n\nHear [officer_objective] out by selecting a colonist and right-clicking on [officer_objective]. You can let [target_nameDef] go, and [target_pronoun] will join the coven for good. Or you can say no.\n\nThe coven doesn't take no very well. If you refuse, or if nobody talks to [officer_objective] before [officer_pronoun] leaves, [coven_name] will turn hostile and come for [target_objective] by force.</li>
+			</rulesStrings>
+		</questDescriptionRules>
+		<root Class="QuestNode_Sequence">
+			<nodes>
+				<li Class="QuestNode_GetMap" />
+
+				<li Class="MGConversion.QuestNode_GetFactionOfDef">
+					<factionDefs>
+						<li>MGC_Coven</li>
+					</factionDefs>
+					<mustNotBeHostile>true</mustNotBeHostile>
+					<required>true</required>
+					<storeAs>coven</storeAs>
+				</li>
+				<li Class="QuestNode_Set">
+					<name>enemyFaction</name>
+					<value>$coven</value>
+				</li>
+
+				<li Class="MGConversion.QuestNode_GetSparkColonist">
+					<storeAs>target</storeAs>
+					<excludeRace>MGC_Witch</excludeRace>
+					<excludeHediff>MGC_WitchInitiation</excludeHediff>
+				</li>
+
+				<li Class="QuestNode_GeneratePawn">
+					<storeAs>officer</storeAs>
+					<kindDef>MGC_CovenOfficer</kindDef>
+					<faction>$coven</faction>
+					<allowPregnant>false</allowPregnant>
+				</li>
+				<li Class="QuestNode_PawnsArrive">
+					<pawns>$officer</pawns>
+					<joinPlayer>false</joinPlayer>
+					<customLetterLabel>Draft notice</customLetterLabel>
+					<customLetterText>[officer_nameDef], an officer from [coven_name], is coming to [map_definite]. [officer_pronoun] says [target_nameDef] has the spark and has been drafted.\n\nSend someone to hear [officer_objective] out.</customLetterText>
+				</li>
+				<li Class="QuestNode_VisitColony">
+					<pawns>$officer</pawns>
+					<faction>$coven</faction>
+					<durationTicks>60000</durationTicks>
+				</li>
+				<li Class="QuestNode_LeaveOnCleanup">
+					<pawns>$officer</pawns>
+					<sendStandardLetter>false</sendStandardLetter>
+				</li>
+
+				<li Class="MGConversion.QuestNode_HearOut">
+					<pawn>$officer</pawn>
+					<text>[officer_nameDef] salutes, then unfolds a sheet of paper with [target_nameDef]'s name on it.\n\n"The coven felt [target_objective] from a long way off. [target_pronoun] has the spark, so [target_pronoun] belongs with us now. Hat, cape, rifle, the dreams, all of it. I'm here to bring [target_objective] in. I'd rather do this the easy way."</text>
+					<options>
+						<li>
+							<label>Fine. [target_nameDef] can go.</label>
+							<outSignal>HandOver</outSignal>
+						</li>
+						<li>
+							<label>[target_nameDef] is staying here.</label>
+							<outSignal>Refused</outSignal>
+						</li>
+					</options>
+				</li>
+
+				<li Class="MGConversion.QuestNode_JoinFaction">
+					<inSignal>HandOver</inSignal>
+					<pawn>$target</pawn>
+					<faction>$coven</faction>
+				</li>
+				<li Class="QuestNode_Leave">
+					<inSignal>HandOver</inSignal>
+					<pawns>$target</pawns>
+					<sendStandardLetter>false</sendStandardLetter>
+				</li>
+				<li Class="QuestNode_Leave">
+					<inSignal>HandOver</inSignal>
+					<pawns>$officer</pawns>
+					<sendStandardLetter>false</sendStandardLetter>
+				</li>
+				<li Class="QuestNode_ChangeFactionGoodwill">
+					<inSignal>HandOver</inSignal>
+					<faction>$coven</faction>
+					<change>25</change>
+					<reason>QuestGoodwillReward</reason>
+				</li>
+				<li Class="QuestNode_Letter">
+					<inSignal>HandOver</inSignal>
+					<label>[target_nameDef] enlisted</label>
+					<text>[target_nameDef] packs a bag and leaves with [officer_nameDef]. By the time you see [target_objective] again, [target_pronoun]'ll have a hat, a cape and a rifle.</text>
+				</li>
+				<li Class="QuestNode_End">
+					<inSignal>HandOver</inSignal>
+					<outcome>Success</outcome>
+				</li>
+
+				<li Class="QuestNode_Leave">
+					<inSignal>Refused</inSignal>
+					<pawns>$officer</pawns>
+					<sendStandardLetter>false</sendStandardLetter>
+				</li>
+				<li Class="QuestNode_Letter">
+					<inSignal>Refused</inSignal>
+					<label>Draft refused</label>
+					<text>[officer_nameDef] folds the paper back up very carefully and walks off without another word.\n\nOnce [officer_pronoun] reports back, [coven_name] will be coming for [target_nameDef].</text>
+				</li>
+
+				<li Class="QuestNode_Signal">
+					<inSignal>officer.LeftMap</inSignal>
+					<node Class="QuestNode_Sequence">
+						<nodes>
+							<li Class="QuestNode_ChangeFactionGoodwill">
+								<faction>$coven</faction>
+								<change>-200</change>
+								<canSendMessage>true</canSendMessage>
+							</li>
+							<li Class="QuestNode_Set">
+								<name>raidDelayTicks</name>
+								<value>$(roundToTicksRough(randInt(60000, 120000)))</value>
+							</li>
+							<li Class="QuestNode_Delay">
+								<delayTicks>$raidDelayTicks</delayTicks>
+								<node Class="QuestNode_SubScript">
+									<def>Util_Raid</def>
+									<prefix>raid</prefix>
+									<parms>
+										<inSignal>$inSignal</inSignal>
+										<map>$map</map>
+										<points>$points</points>
+										<enemyFaction>$enemyFaction</enemyFaction>
+										<customLetterLabel>{BASELABEL} for [../target_nameDef]</customLetterLabel>
+										<customLetterText>{BASETEXT}\n\nThe coven is here to collect [../target_nameDef].</customLetterText>
+									</parms>
+								</node>
+							</li>
+							<li Class="QuestNode_Delay">
+								<delayTicks>$($raidDelayTicks+600)</delayTicks>
+								<node Class="QuestNode_End">
+									<outcome>Fail</outcome>
+								</node>
+							</li>
+						</nodes>
+					</node>
+				</li>
+
+				<li Class="QuestNode_End">
+					<inSignal>officer.Destroyed</inSignal>
+					<outcome>Fail</outcome>
+				</li>
+				<li Class="QuestNode_End">
+					<inSignal>officer.Arrested</inSignal>
+					<outcome>Fail</outcome>
+				</li>
+				<li Class="QuestNode_End">
+					<inSignal>target.Destroyed</inSignal>
+					<outcome>Unknown</outcome>
+				</li>
+			</nodes>
+		</root>
+	</QuestScriptDef>
 </Defs>

@@ -3,7 +3,7 @@
 	<FactionDef ParentName="OutlanderFactionBase">
 		<defName>MGC_Coven</defName>
 		<label>coven</label>
-		<description>A coven of witches. Nobody's born one. Some woman has the spark, the coven finds her, and after a few nights of strange dreams she wakes up able to do things nobody else can.\n\nThey live out in the quiet places and trade in psychic odds and ends. They also carry guns, which surprises people. As far as a witch is concerned, a gun is just a wand that's easier to aim. Every so often one of them turns up at a colony because she can tell someone there has the spark too. They get along with the Keening, mostly. Both of them know what it's like to wake up different.</description>
+		<description>A coven of witches, run like an army. Nobody's born a witch. Some woman has the spark, the coven finds her, and after a few nights of strange dreams she wakes up able to do things nobody else can. Then someone hands her a hat, a cape and a rifle.\n\nThe coven keeps proper ranks, from fresh recruits all the way up to the eldest, and they take their drills as seriously as their dreams. As far as a witch is concerned, a gun is just a wand that's easier to aim. Every so often they turn up at a colony because someone there has the spark, and they'd like her to enlist. They get along with the Keening, mostly. Both of them know what it's like to wake up different.</description>
 		<pawnSingular>witch</pawnSingular>
 		<pawnsPlural>witches</pawnsPlural>
 		<leaderTitle>eldest</leaderTitle>
@@ -42,6 +42,55 @@
 			<li>MGC_Caravan_Coven</li>
 			<li>Caravan_Outlander_BulkGoods</li>
 		</caravanTraderKinds>
+		<fixedLeaderKinds>
+			<li>MGC_CovenEldest</li>
+		</fixedLeaderKinds>
+		<pawnGroupMakers Inherit="False">
+			<li>
+				<kindDef>Combat</kindDef>
+				<options>
+					<MGC_CovenRecruit>10</MGC_CovenRecruit>
+					<MGC_CovenWitch>15</MGC_CovenWitch>
+					<MGC_CovenRecon>6</MGC_CovenRecon>
+					<MGC_CovenSupport>4</MGC_CovenSupport>
+					<MGC_CovenOfficer>5</MGC_CovenOfficer>
+				</options>
+			</li>
+			<li>
+				<kindDef>Peaceful</kindDef>
+				<options>
+					<MGC_CovenRecruit>10</MGC_CovenRecruit>
+					<MGC_CovenWitch>15</MGC_CovenWitch>
+					<MGC_CovenOfficer>5</MGC_CovenOfficer>
+				</options>
+			</li>
+			<li>
+				<kindDef>Trader</kindDef>
+				<traders>
+					<Town_Trader>1</Town_Trader>
+				</traders>
+				<carriers>
+					<Muffalo>6</Muffalo>
+					<Dromedary>5</Dromedary>
+					<Alpaca>2</Alpaca>
+				</carriers>
+				<guards>
+					<MGC_CovenRecruit>10</MGC_CovenRecruit>
+					<MGC_CovenWitch>10</MGC_CovenWitch>
+					<MGC_CovenRecon>3</MGC_CovenRecon>
+				</guards>
+			</li>
+			<li>
+				<kindDef>Settlement</kindDef>
+				<options>
+					<MGC_CovenRecruit>10</MGC_CovenRecruit>
+					<MGC_CovenWitch>15</MGC_CovenWitch>
+					<MGC_CovenRecon>6</MGC_CovenRecon>
+					<MGC_CovenSupport>4</MGC_CovenSupport>
+					<MGC_CovenOfficer>5</MGC_CovenOfficer>
+				</options>
+			</li>
+		</pawnGroupMakers>
 	</FactionDef>
 
 	<RulePackDef>
@@ -49,13 +98,36 @@
 		<rulePack>
 			<rulesStrings>
 				<li>r_name->The [adj] Coven</li>
-				<li>r_name->The Coven of [place]</li>
+				<li>r_name->The [ordinal] Coven of [place]</li>
+				<li>r_name->The [ordinal] [adj] [unit]</li>
+				<li>r_name->The [ordinal] [adj] [unit]</li>
+				<li>r_name->The [town] Witch [unit]</li>
+				<li>r_name->The [town] Witch [unit]</li>
+				<li>r_name->The [adj] Hats</li>
+				<li>ordinal->First</li>
+				<li>ordinal->Third</li>
+				<li>ordinal->Seventh</li>
+				<li>ordinal->Ninth</li>
+				<li>ordinal->Thirteenth</li>
 				<li>adj->Hollow</li>
-				<li>adj->Ninth</li>
 				<li>adj->Ashen</li>
 				<li>adj->Thorn</li>
 				<li>adj->Candle</li>
 				<li>adj->Moth</li>
+				<li>adj->Raven</li>
+				<li>adj->Nightshade</li>
+				<li>unit->Rifles</li>
+				<li>unit->Brigade</li>
+				<li>unit->Regiment</li>
+				<li>unit->Battalion</li>
+				<li>unit->Light Infantry</li>
+				<li>unit->Recon Corps</li>
+				<li>town->Thornwood</li>
+				<li>town->Greymere</li>
+				<li>town->Hollowell</li>
+				<li>town->Blackmoor</li>
+				<li>town->Saltmarsh</li>
+				<li>town->Ravenford</li>
 				<li>place->the Thornwood</li>
 				<li>place->Greymere</li>
 				<li>place->the Long Dark</li>
@@ -65,16 +137,9 @@
 		</rulePack>
 	</RulePackDef>
 
-	<PawnKindDef>
-		<defName>MGC_CovenWitch</defName>
-		<label>witch</label>
-		<labelFemale>witch</labelFemale>
-		<labelPlural>witches</labelPlural>
+	<PawnKindDef Name="MGC_CovenBase" Abstract="True">
 		<race>Human</race>
 		<defaultFactionDef>MGC_Coven</defaultFactionDef>
-		<combatPower>50</combatPower>
-		<minGenerationAge>25</minGenerationAge>
-		<maxGenerationAge>80</maxGenerationAge>
 		<isFighter>true</isFighter>
 		<chemicalAddictionChance>0</chemicalAddictionChance>
 		<backstoryCryptosleepCommonality>0</backstoryCryptosleepCommonality>
@@ -97,7 +162,50 @@
 		</xenotypeSet>
 		<invNutrition>10.0</invNutrition>
 		<gearHealthRange>1~1</gearHealthRange>
+		<apparelTags>
+			<li>IndustrialBasic</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>MGC_WitchHat</li>
+			<li>MGC_TacticalCape</li>
+		</apparelRequired>
+		<apparelColor>(0.36, 0.38, 0.26)</apparelColor>
+		<ignoreIdeoApparelColors>true</ignoreIdeoApparelColors>
+		<initialWillRange>2~4</initialWillRange>
+		<initialResistanceRange>8~14</initialResistanceRange>
+		<humanPregnancyChance>0</humanPregnancyChance>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="MGC_CovenBase">
+		<defName>MGC_CovenRecruit</defName>
+		<label>witch recruit</label>
+		<labelPlural>witch recruits</labelPlural>
+		<combatPower>40</combatPower>
+		<minGenerationAge>18</minGenerationAge>
+		<maxGenerationAge>30</maxGenerationAge>
+		<itemQuality>Normal</itemQuality>
+		<apparelMoney>300~500</apparelMoney>
+		<weaponMoney>150~300</weaponMoney>
+		<weaponTags>
+			<li>SimpleGun</li>
+		</weaponTags>
+		<skills>
+			<li>
+				<skill>Shooting</skill>
+				<range>4~8</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="MGC_CovenBase">
+		<defName>MGC_CovenWitch</defName>
+		<label>witch</label>
+		<labelPlural>witches</labelPlural>
+		<combatPower>55</combatPower>
+		<minGenerationAge>22</minGenerationAge>
+		<maxGenerationAge>60</maxGenerationAge>
 		<itemQuality>Good</itemQuality>
+		<apparelMoney>400~800</apparelMoney>
 		<weaponMoney>300~600</weaponMoney>
 		<weaponTags>
 			<li>SimpleGun</li>
@@ -109,18 +217,103 @@
 				<range>8~15</range>
 			</li>
 		</skills>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="MGC_CovenBase">
+		<defName>MGC_CovenRecon</defName>
+		<label>recon witch</label>
+		<labelPlural>recon witches</labelPlural>
+		<combatPower>75</combatPower>
+		<minGenerationAge>22</minGenerationAge>
+		<maxGenerationAge>60</maxGenerationAge>
+		<itemQuality>Good</itemQuality>
+		<apparelMoney>500~900</apparelMoney>
+		<weaponMoney>500~900</weaponMoney>
+		<weaponTags>
+			<li>SniperRifle</li>
+		</weaponTags>
+		<skills>
+			<li>
+				<skill>Shooting</skill>
+				<range>12~17</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="MGC_CovenBase">
+		<defName>MGC_CovenSupport</defName>
+		<label>support witch</label>
+		<labelPlural>support witches</labelPlural>
+		<combatPower>90</combatPower>
+		<minGenerationAge>25</minGenerationAge>
+		<maxGenerationAge>60</maxGenerationAge>
+		<itemQuality>Good</itemQuality>
+		<apparelMoney>800~1400</apparelMoney>
+		<weaponMoney>600~1200</weaponMoney>
+		<weaponTags>
+			<li>GunHeavy</li>
+		</weaponTags>
+		<skills>
+			<li>
+				<skill>Shooting</skill>
+				<range>8~14</range>
+			</li>
+		</skills>
 		<apparelTags>
 			<li>IndustrialBasic</li>
+			<li>IndustrialMilitaryBasic</li>
 		</apparelTags>
-		<apparelRequired>
-			<li>MGC_WitchHat</li>
-			<li MayRequire="Ludeon.RimWorld.Royalty">Apparel_PsyfocusRobe</li>
-		</apparelRequired>
-		<apparelColor>(0.30, 0.15, 0.36)</apparelColor>
-		<ignoreIdeoApparelColors>true</ignoreIdeoApparelColors>
-		<initialWillRange>2~4</initialWillRange>
-		<initialResistanceRange>8~14</initialResistanceRange>
-		<humanPregnancyChance>0</humanPregnancyChance>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="MGC_CovenBase">
+		<defName>MGC_CovenOfficer</defName>
+		<label>coven officer</label>
+		<labelPlural>coven officers</labelPlural>
+		<combatPower>100</combatPower>
+		<minGenerationAge>35</minGenerationAge>
+		<maxGenerationAge>80</maxGenerationAge>
+		<itemQuality>Good</itemQuality>
+		<apparelMoney>1000~1800</apparelMoney>
+		<weaponMoney>700~1200</weaponMoney>
+		<weaponTags>
+			<li>Gun</li>
+		</weaponTags>
+		<skills>
+			<li>
+				<skill>Shooting</skill>
+				<range>10~16</range>
+			</li>
+		</skills>
+		<apparelTags>
+			<li>IndustrialBasic</li>
+			<li>IndustrialMilitaryBasic</li>
+		</apparelTags>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="MGC_CovenBase">
+		<defName>MGC_CovenEldest</defName>
+		<label>eldest</label>
+		<labelPlural>eldests</labelPlural>
+		<combatPower>120</combatPower>
+		<minGenerationAge>50</minGenerationAge>
+		<maxGenerationAge>90</maxGenerationAge>
+		<itemQuality>Excellent</itemQuality>
+		<apparelMoney>1200~2000</apparelMoney>
+		<weaponMoney>700~1200</weaponMoney>
+		<weaponTags>
+			<li>Gun</li>
+		</weaponTags>
+		<skills>
+			<li>
+				<skill>Shooting</skill>
+				<range>10~16</range>
+			</li>
+		</skills>
+		<apparelTags>
+			<li>IndustrialBasic</li>
+			<li>IndustrialMilitaryBasic</li>
+		</apparelTags>
+		<factionLeader>true</factionLeader>
 	</PawnKindDef>
 
 	<TraderKindDef>
@@ -151,6 +344,10 @@
 			<li Class="StockGenerator_SingleDef">
 				<thingDef>MGC_WitchHat</thingDef>
 				<countRange>1~3</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>MGC_TacticalCape</thingDef>
+				<countRange>0~2</countRange>
 			</li>
 			<li Class="StockGenerator_MarketValue">
 				<tradeTag>BasicClothing</tradeTag>

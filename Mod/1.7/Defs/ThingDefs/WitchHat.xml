@@ -23,7 +23,7 @@
 			<MaxHitPoints>80</MaxHitPoints>
 			<WorkToMake>2000</WorkToMake>
 			<Mass>0.15</Mass>
-			<StuffEffectMultiplierArmor>0.2</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierArmor>0.35</StuffEffectMultiplierArmor>
 			<StuffEffectMultiplierInsulation_Cold>0.10</StuffEffectMultiplierInsulation_Cold>
 			<StuffEffectMultiplierInsulation_Heat>0.50</StuffEffectMultiplierInsulation_Heat>
 			<EquipDelay>0.8</EquipDelay>

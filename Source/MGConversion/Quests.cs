@@ -142,4 +142,86 @@ namespace MGConversion
             Scribe_Values.Look(ref inSignal, "inSignal");
         }
     }
+
+    public class QuestNode_GetSparkColonist : QuestNode
+    {
+        [NoTranslate]
+        public SlateRef<string> storeAs;
+        public ThingDef excludeRace;
+        public HediffDef excludeHediff;
+
+        protected override bool TestRunInt(Slate slate)
+        {
+            return Store(slate);
+        }
+
+        protected override void RunInt()
+        {
+            Store(QuestGen.slate);
+        }
+
+        private bool Store(Slate slate)
+        {
+            Map map = slate.Get<Map>("map");
+            if (map == null)
+                return false;
+            List<Pawn> options = map.mapPawns.FreeColonistsSpawned
+                .Where(p => p.gender == Gender.Female && p.ageTracker.Adult && !p.IsQuestLodger()
+                    && (excludeRace == null || p.def != excludeRace)
+                    && (excludeHediff == null || !p.health.hediffSet.HasHediff(excludeHediff))
+                    && p.GetStatValue(StatDefOf.PsychicSensitivity) > 0f)
+                .ToList();
+            // need someone left at home after she goes
+            if (options.Count == 0 || map.mapPawns.FreeColonistsSpawnedCount < 2)
+                return false;
+            Pawn found = options.RandomElementByWeight(p => p.GetStatValue(StatDefOf.PsychicSensitivity));
+            slate.Set(storeAs.GetValue(slate), found);
+            return true;
+        }
+    }
+
+    public class QuestNode_JoinFaction : QuestNode
+    {
+        [NoTranslate]
+        public SlateRef<string> inSignal;
+        public SlateRef<Pawn> pawn;
+        public SlateRef<Faction> faction;
+
+        protected override bool TestRunInt(Slate slate)
+        {
+            return true;
+        }
+
+        protected override void RunInt()
+        {
+            Slate slate = QuestGen.slate;
+            QuestPart_JoinFaction part = new QuestPart_JoinFaction();
+            part.pawn = pawn.GetValue(slate);
+            part.faction = faction.GetValue(slate);
+            part.inSignal = QuestGenUtility.HardcodedSignalWithQuestID(inSignal.GetValue(slate)) ?? slate.Get<string>("inSignal");
+            QuestGen.quest.AddPart(part);
+        }
+    }
+
+    public class QuestPart_JoinFaction : QuestPart
+    {
+        public Pawn pawn;
+        public Faction faction;
+        public string inSignal;
+
+        public override void Notify_QuestSignalReceived(Signal signal)
+        {
+            base.Notify_QuestSignalReceived(signal);
+            if (signal.tag == inSignal && pawn != null && !pawn.Dead && faction != null && pawn.Faction != faction)
+                pawn.SetFaction(faction);
+        }
+
+        public override void ExposeData()
+        {
+            base.ExposeData();
+            Scribe_References.Look(ref pawn, "pawn");
+            Scribe_References.Look(ref faction, "faction");
+            Scribe_Values.Look(ref inSignal, "inSignal");
+        }
+    }
 }
