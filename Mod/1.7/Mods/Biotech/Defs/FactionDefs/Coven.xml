@@ -169,6 +169,8 @@
 			<li>MGC_WitchHat</li>
 			<li>MGC_TacticalCape</li>
 		</apparelRequired>
+		<!-- free winter gear swaps the hat for a tuque otherwise -->
+		<apparelIgnoreSeasons>true</apparelIgnoreSeasons>
 		<apparelColor>(0.36, 0.38, 0.26)</apparelColor>
 		<ignoreIdeoApparelColors>true</ignoreIdeoApparelColors>
 		<initialWillRange>2~4</initialWillRange>
