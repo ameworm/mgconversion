@@ -45,12 +45,12 @@
 
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/FactionDef[defName="PirateWaster"]/label</xpath>
-		<value><label>slime pirates</label></value>
+		<value><label>slime salvagers</label></value>
 	</Operation>
 
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/FactionDef[defName="PirateWaster"]/description</xpath>
-		<value><description>A bunch of violent slime pirate gangs. They don't build or farm, they just take stuff from other people.\n\nTheir tech depends on who they robbed last. Mostly guns, some knives.</description></value>
+		<value><description>Slime gangs that follow the fighting around the rim. They don't build or farm, and they don't even raid that much. They wait for someone else to do the shooting, then show up and take whatever nobody's using anymore.\n\nTheir gear is whatever the last losers dropped. Sometimes that's yours.</description></value>
 	</Operation>
 
 	<Operation Class="PatchOperationReplace">
@@ -61,5 +61,47 @@
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/FactionDef[defName="PirateWaster"]/pawnsPlural</xpath>
 		<value><pawnsPlural>slimes</pawnsPlural></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/FactionDef[defName="PirateWaster"]/factionNameMaker</xpath>
+		<value><factionNameMaker>MGC_NamerFactionSalvage</factionNameMaker></value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/FactionDef[defName="PirateWaster"]</xpath>
+		<value>
+			<leaderTitle>crew boss</leaderTitle>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/FactionDef[defName="PirateWaster"]/pawnGroupMakers</xpath>
+		<value>
+			<li>
+				<kindDef>MGC_Salvage</kindDef>
+				<options>
+					<MGC_SalvagePicker>10</MGC_SalvagePicker>
+					<MGC_SalvageScrapper>6</MGC_SalvageScrapper>
+					<MGC_SalvageHauler>3</MGC_SalvageHauler>
+					<MGC_SalvageBoss>1</MGC_SalvageBoss>
+				</options>
+			</li>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/FactionDef[defName="PirateWaster"]</xpath>
+		<value>
+			<li Class="MGConversion.SalvageExtension">
+				<incident>MGC_Salvagers</incident>
+				<groupKind>MGC_Salvage</groupKind>
+				<chance>0.4</chance>
+				<maxStored>8</maxStored>
+				<returnLetterLabel>Familiar guns</returnLetterLabel>
+				<returnLetterText>Some of the slimes from {0} are carrying gear they picked up after one of your fights.</returnLetterText>
+				<returnLetterLine>{0} has the {1} that used to be {2}'s</returnLetterLine>
+			</li>
+		</value>
 	</Operation>
 </Patch>

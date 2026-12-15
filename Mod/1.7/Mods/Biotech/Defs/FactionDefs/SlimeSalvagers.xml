@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<PawnGroupKindDef>
+		<defName>MGC_Salvage</defName>
+		<workerClass>PawnGroupKindWorker_Normal</workerClass>
+	</PawnGroupKindDef>
+
+	<PawnKindDef ParentName="DrifterBase">
+		<defName>MGC_SalvagePicker</defName>
+		<label>picker</label>
+		<defaultFactionDef>PirateWaster</defaultFactionDef>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="ScavengerBase">
+		<defName>MGC_SalvageScrapper</defName>
+		<label>scrapper</label>
+		<defaultFactionDef>PirateWaster</defaultFactionDef>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="ThrasherBase">
+		<defName>MGC_SalvageHauler</defName>
+		<label>hauler</label>
+		<defaultFactionDef>PirateWaster</defaultFactionDef>
+		<apparelRequired>
+			<li>Apparel_FlakVest</li>
+		</apparelRequired>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="MercenaryGunnerBase">
+		<defName>MGC_SalvageBoss</defName>
+		<label>crew boss</label>
+		<defaultFactionDef>PirateWaster</defaultFactionDef>
+	</PawnKindDef>
+
+	<DutyDef>
+		<defName>MGC_Salvage</defName>
+		<alwaysShowWeapon>true</alwaysShowWeapon>
+		<thinkNode Class="ThinkNode_Priority">
+			<subNodes>
+				<li Class="MGConversion.JobGiver_Salvage" />
+				<li Class="JobGiver_ExitMapBest">
+					<defaultLocomotion>Jog</defaultLocomotion>
+				</li>
+			</subNodes>
+		</thinkNode>
+	</DutyDef>
+
+	<IncidentDef>
+		<defName>MGC_Salvagers</defName>
+		<label>salvage crew</label>
+		<category>Misc</category>
+		<targetTags>
+			<li>Map_PlayerHome</li>
+		</targetTags>
+		<workerClass>MGConversion.IncidentWorker_Salvagers</workerClass>
+		<!-- never picked by the storyteller, only queued after a raid ends -->
+		<baseChance>0</baseChance>
+		<letterLabel>Salvage crew</letterLabel>
+		<letterText>A salvage crew from {FACTION_name} heard about the fighting and came to pick through what's left.\n\nThey're after corpses and anything lying on the ground. They'll leave once they've got what they want. They won't start anything, but they'll fight if you do.</letterText>
+		<letterDef>NeutralEvent</letterDef>
+	</IncidentDef>
+
+	<RulePackDef>
+		<defName>MGC_NamerFactionSalvage</defName>
+		<rulePack>
+			<rulesStrings>
+				<li>r_name->The [adj] Salvage Co.</li>
+				<li>r_name->[adj] Scrap &amp; Salvage</li>
+				<li>r_name->Finders Keepers</li>
+				<li>r_name->The Leftovers</li>
+				<li>adj->Sticky</li>
+				<li>adj->Green</li>
+				<li>adj->Bright</li>
+				<li>adj->Early</li>
+				<li>adj->Lucky</li>
+				<li>adj->Second Hand</li>
+			</rulesStrings>
+		</rulePack>
+	</RulePackDef>
+
+</Defs>
