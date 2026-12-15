@@ -46,6 +46,7 @@
 				<li>Arms</li>
 			</bodyPartGroups>
 			<wornGraphicPath>Things/Pawn/Humanlike/Apparel/TacticalCape/TacticalCape</wornGraphicPath>
+			<gender>Female</gender>
 			<layers>
 				<li>Shell</li>
 			</layers>
