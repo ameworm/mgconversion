@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
+	<!-- goblins draw their own ears -->
+	<Operation Class="PatchOperationRemove">
+		<xpath>Defs/XenotypeDef[defName="Pigskin"]/genes/li[text()="Ears_Pig"]</xpath>
+	</Operation>
+
 	<Operation Class="PatchOperationAddModExtension">
 		<xpath>Defs/XenotypeDef[defName="Pigskin"]</xpath>
 		<value>

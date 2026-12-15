@@ -44,10 +44,11 @@ namespace MGConversion
     public class PawnRenderNodeWorker_RaceEars : PawnRenderNodeWorker_FlipWhenCrawling
     {
         protected virtual string Tag => "MGC_HalfEars";
+        protected virtual string VanillaTag => "Ears";
 
         public override bool CanDrawNow(PawnRenderNode node, PawnDrawParms parms)
         {
-            return base.CanDrawNow(node, parms) && !HasHalf(parms.pawn, Tag);
+            return base.CanDrawNow(node, parms) && !HasHalf(parms.pawn, Tag) && (VanillaTag == null || !HasHalf(parms.pawn, VanillaTag));
         }
 
         public static bool HasHalf(Pawn pawn, string tag)
@@ -57,6 +58,9 @@ namespace MGConversion
             List<Gene> genes = pawn.genes.GenesListForReading;
             for (int i = 0; i < genes.Count; i++)
             {
+                // old goblin saves still carry pigskin ears, dont let those eat the goblin ones
+                if (genes[i].def.defName == "Ears_Pig")
+                    continue;
                 if (genes[i].Active && genes[i].def.exclusionTags != null && genes[i].def.exclusionTags.Contains(tag))
                     return true;
             }
@@ -67,6 +71,7 @@ namespace MGConversion
     public class PawnRenderNodeWorker_RaceHorns : PawnRenderNodeWorker_RaceEars
     {
         protected override string Tag => "MGC_HalfHorns";
+        protected override string VanillaTag => null;
     }
 
     // a vampire parent always gives a dhampir, other special pairs come from HybridExtension

@@ -10,6 +10,7 @@
 		<biostatMet>0</biostatMet>
 		<exclusionTags>
 			<li>MGC_HalfTail</li>
+			<li>Tail</li>
 		</exclusionTags>
 		<renderNodeProperties>
 			<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
@@ -45,6 +46,7 @@
 		<biostatMet>0</biostatMet>
 		<exclusionTags>
 			<li>MGC_HalfTail</li>
+			<li>Tail</li>
 		</exclusionTags>
 		<renderNodeProperties>
 			<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
@@ -80,6 +82,7 @@
 		<biostatMet>0</biostatMet>
 		<exclusionTags>
 			<li>MGC_HalfTail</li>
+			<li>Tail</li>
 		</exclusionTags>
 		<renderNodeProperties>
 			<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
@@ -115,6 +118,7 @@
 		<biostatMet>0</biostatMet>
 		<exclusionTags>
 			<li>MGC_HalfTail</li>
+			<li>Tail</li>
 		</exclusionTags>
 		<renderNodeProperties>
 			<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
@@ -150,6 +154,7 @@
 		<biostatMet>0</biostatMet>
 		<exclusionTags>
 			<li>MGC_HalfTail</li>
+			<li>Tail</li>
 		</exclusionTags>
 		<renderNodeProperties>
 			<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
@@ -185,6 +190,7 @@
 		<biostatMet>0</biostatMet>
 		<exclusionTags>
 			<li>MGC_HalfTail</li>
+			<li>Tail</li>
 		</exclusionTags>
 		<renderNodeProperties>
 			<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
@@ -220,6 +226,7 @@
 		<biostatMet>0</biostatMet>
 		<exclusionTags>
 			<li>MGC_HalfTail</li>
+			<li>Tail</li>
 		</exclusionTags>
 		<renderNodeProperties>
 			<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
@@ -255,6 +262,7 @@
 		<biostatMet>0</biostatMet>
 		<exclusionTags>
 			<li>MGC_HalfTail</li>
+			<li>Tail</li>
 		</exclusionTags>
 		<renderNodeProperties>
 			<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
@@ -291,6 +299,7 @@
 		<biostatMet>0</biostatMet>
 		<exclusionTags>
 			<li>MGC_HalfTail</li>
+			<li>Tail</li>
 		</exclusionTags>
 		<renderNodeProperties>
 			<li Class="BigAndSmall.PawnRenderingProps_Ultimate">
@@ -326,6 +335,7 @@
 		<biostatMet>0</biostatMet>
 		<exclusionTags>
 			<li>MGC_HalfEars</li>
+			<li>Ears</li>
 		</exclusionTags>
 		<renderNodeProperties>
 			<li>
@@ -359,6 +369,7 @@
 		<biostatMet>0</biostatMet>
 		<exclusionTags>
 			<li>MGC_HalfEars</li>
+			<li>Ears</li>
 		</exclusionTags>
 		<renderNodeProperties>
 			<li>
@@ -393,6 +404,7 @@
 		<biostatMet>0</biostatMet>
 		<exclusionTags>
 			<li>MGC_HalfEars</li>
+			<li>Ears</li>
 		</exclusionTags>
 		<renderNodeProperties>
 			<li>
@@ -426,6 +438,7 @@
 		<biostatMet>0</biostatMet>
 		<exclusionTags>
 			<li>MGC_HalfEars</li>
+			<li>Ears</li>
 		</exclusionTags>
 		<renderNodeProperties>
 			<li>
@@ -459,6 +472,7 @@
 		<biostatMet>0</biostatMet>
 		<exclusionTags>
 			<li>MGC_HalfEars</li>
+			<li>Ears</li>
 		</exclusionTags>
 		<renderNodeProperties>
 			<li>
@@ -492,6 +506,7 @@
 		<biostatMet>0</biostatMet>
 		<exclusionTags>
 			<li>MGC_HalfEars</li>
+			<li>Ears</li>
 		</exclusionTags>
 		<renderNodeProperties>
 			<li>
@@ -525,6 +540,7 @@
 		<biostatMet>0</biostatMet>
 		<exclusionTags>
 			<li>MGC_HalfEars</li>
+			<li>Ears</li>
 		</exclusionTags>
 		<renderNodeProperties>
 			<li>
@@ -559,6 +575,7 @@
 		<biostatMet>0</biostatMet>
 		<exclusionTags>
 			<li>MGC_HalfEars</li>
+			<li>Ears</li>
 		</exclusionTags>
 		<renderNodeProperties>
 			<li>
@@ -595,6 +612,7 @@
 		<biostatMet>0</biostatMet>
 		<exclusionTags>
 			<li>MGC_HalfEars</li>
+			<li>Ears</li>
 		</exclusionTags>
 		<renderNodeProperties>
 			<li>
@@ -731,6 +749,7 @@
 		<biostatMet>0</biostatMet>
 		<exclusionTags>
 			<li>MGC_HalfEars</li>
+			<li>Ears</li>
 		</exclusionTags>
 		<renderNodeProperties>
 			<li>
