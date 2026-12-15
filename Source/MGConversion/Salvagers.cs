@@ -7,6 +7,7 @@ using UnityEngine;
 using Verse;
 using Verse.AI;
 using Verse.AI.Group;
+using LudeonTK;
 
 namespace MGConversion
 {
@@ -319,6 +320,22 @@ namespace MGConversion
         {
             return GenClosest.ClosestThingReachable(pawn.Position, pawn.Map, ThingRequest.ForGroup(group), PathEndMode.ClosestTouch, tp, 9999f,
                 t => t.Spawned && !t.IsInAnyStorage() && pawn.CanReserve(t));
+        }
+    }
+
+    public static class SalvageDebug
+    {
+        [DebugAction("MGC", "Slimes take this gun", actionType = DebugActionType.ToolMapForPawns, allowedGameStates = AllowedGameStates.PlayingOnMap)]
+        static void TakeGun(Pawn p)
+        {
+            ThingWithComps w = p.equipment?.Primary;
+            Faction slimes = SalvageExtension.FindFaction(out SalvageExtension ext);
+            if (w == null || slimes == null)
+                return;
+            GameComponent_Salvage.NoteHolder(w, p);
+            p.equipment.Remove(w);
+            Current.Game.GetComponent<GameComponent_Salvage>()?.Store(w, ext);
+            Messages.Message("stored " + w.LabelCap, MessageTypeDefOf.NeutralEvent, false);
         }
     }
 }

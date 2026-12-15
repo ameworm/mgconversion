@@ -104,4 +104,21 @@
 			</li>
 		</value>
 	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/FactionDef[defName="PirateWaster"]/xenotypeSet/xenotypeChances</xpath>
+		<value>
+			<xenotypeChances>
+				<Waster>0.9</Waster>
+				<Hussar>0.0125</Hussar>
+				<Neanderthal>0.0125</Neanderthal>
+				<Dirtmole>0.0125</Dirtmole>
+				<Genie>0.0125</Genie>
+				<Pigskin>0.0125</Pigskin>
+				<Yttakin>0.0125</Yttakin>
+				<Impid>0.0125</Impid>
+				<MGC_Fennec>0.0125</MGC_Fennec>
+			</xenotypeChances>
+		</value>
+	</Operation>
 </Patch>
