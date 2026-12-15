@@ -123,22 +123,8 @@ namespace MGConversion
         }
     }
 
-    public class IncidentWorker_RestorationCrew : IncidentWorker_RaidEnemy
+    public class IncidentWorker_RestorationCrew : IncidentWorker_GrudgeRaid
     {
-        protected override bool TryResolveRaidFaction(IncidentParms parms)
-        {
-            return parms.faction != null && !parms.faction.defeated && parms.faction.HostileTo(Faction.OfPlayer);
-        }
-
-        protected override string GetLetterLabel(IncidentParms parms)
-        {
-            return def.letterLabel;
-        }
-
-        protected override string GetLetterText(IncidentParms parms, List<Pawn> pawns)
-        {
-            return def.letterText.Formatted(parms.faction.NameColored) + "\n\n" + base.GetLetterText(parms, pawns);
-        }
     }
 
     [HarmonyPatch(typeof(Tradeable), nameof(Tradeable.GetPriceFor))]

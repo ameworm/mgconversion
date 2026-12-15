@@ -62,12 +62,12 @@
 
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/FactionDef[defName="TribeSavageImpid"]/label</xpath>
-		<value><label>savage dune tribe</label></value>
+		<value><label>dune tribe</label></value>
 	</Operation>
 
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/FactionDef[defName="TribeSavageImpid"]/description</xpath>
-		<value><description>A nasty tribe of salamanders and fennecs who don't want to get along with anyone. The salamanders burn everything down and the fennecs shoot whoever runs.\n\nThey've been here forever and nobody remembers where they came from.</description></value>
+		<value><description>The dune tribe believe every desert on the rim belongs to them. Not by conquest, by inheritance. Their families have been passing the sand down for longer than anyone can count, and anyone else living on it is a squatter, no matter how long they've been there.\n\nThe salamanders do most of the burning and the fennecs do most of the shooting. Settle in their deserts and expect a claim notice.</description></value>
 	</Operation>
 
 	<Operation Class="PatchOperationReplace">
@@ -78,5 +78,38 @@
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/FactionDef[defName="TribeSavageImpid"]/pawnsPlural</xpath>
 		<value><pawnsPlural>dune girls</pawnsPlural></value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/FactionDef[defName="TribeSavageImpid"]</xpath>
+		<value>
+			<permanentEnemy>false</permanentEnemy>
+			<naturalEnemy>true</naturalEnemy>
+			<leaderTitle>matriarch</leaderTitle>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/FactionDef[defName="TribeSavageImpid"]</xpath>
+		<value>
+			<li Class="MGConversion.DuneClaimExtension">
+				<biomes>
+					<li>Desert</li>
+					<li>ExtremeDesert</li>
+				</biomes>
+				<maxDistance>25</maxDistance>
+				<payEvent>MGC_DuneClaimPaid</payEvent>
+				<recognizeEvent>MGC_DuneClaimRecognized</recognizeEvent>
+				<refuseEvent>MGC_DuneClaimRefused</refuseEvent>
+				<raidIncident>MGC_DuneReclamation</raidIncident>
+				<noticeLabel>Claim notice</noticeLabel>
+				<noticeText>A runner from {0} dropped off a claim notice. It says this stretch of desert has belonged to their families since long before you got here, and you're living on it.\n\nThey want {1} worth of food or textiles as what's owed. Or you can recognize their claim: you pay nothing, but their hunters get to come and go on this land and keep whatever they catch. Or you can tell them to leave.\n\nIf you don't answer within {2} day, they'll take that as a no.</noticeText>
+				<huntLabel>Dune hunters</huntLabel>
+				<huntText>Hunters from {0} are here. You recognized their claim, so this is their land to hunt on.\n\nThey'll go after wild animals and carry off what they catch. They won't bother you.</huntText>
+				<paidText>{0} took what's owed.</paidText>
+				<recognizedText>{0} will be sending hunters.</recognizedText>
+				<refusedText>{0} won't forget this.</refusedText>
+			</li>
+		</value>
 	</Operation>
 </Patch>

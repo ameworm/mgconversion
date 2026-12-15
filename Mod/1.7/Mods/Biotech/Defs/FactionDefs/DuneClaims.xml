@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<LetterDef ParentName="CustomChoiceLetterBase">
+		<defName>MGC_DuneClaimLetter</defName>
+		<letterClass>MGConversion.ChoiceLetter_DuneClaim</letterClass>
+	</LetterDef>
+
+	<HistoryEventDef>
+		<defName>MGC_DuneClaimPaid</defName>
+		<label>paid what's owed</label>
+	</HistoryEventDef>
+
+	<HistoryEventDef>
+		<defName>MGC_DuneClaimRecognized</defName>
+		<label>recognized their claim</label>
+	</HistoryEventDef>
+
+	<HistoryEventDef>
+		<defName>MGC_DuneClaimRefused</defName>
+		<label>refused their claim</label>
+	</HistoryEventDef>
+
+	<DutyDef>
+		<defName>MGC_DuneHunt</defName>
+		<alwaysShowWeapon>true</alwaysShowWeapon>
+		<thinkNode Class="ThinkNode_Priority">
+			<subNodes>
+				<li Class="MGConversion.JobGiver_DuneHunt" />
+				<li Class="JobGiver_ExitMapBest">
+					<defaultLocomotion>Walk</defaultLocomotion>
+				</li>
+			</subNodes>
+		</thinkNode>
+	</DutyDef>
+
+	<IncidentDef>
+		<defName>MGC_DuneReclamation</defName>
+		<label>reclamation</label>
+		<category>ThreatBig</category>
+		<targetTags>
+			<li>Map_PlayerHome</li>
+		</targetTags>
+		<workerClass>MGConversion.IncidentWorker_GrudgeRaid</workerClass>
+		<!-- never picked by the storyteller, only queued when you turn down a claim -->
+		<baseChance>0</baseChance>
+		<letterLabel>Reclamation</letterLabel>
+		<letterText>{0} came to take their land back.</letterText>
+		<letterDef>ThreatBig</letterDef>
+		<pointsScaleable>true</pointsScaleable>
+	</IncidentDef>
+
+</Defs>
