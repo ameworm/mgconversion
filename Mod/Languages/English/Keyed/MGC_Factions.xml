@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-	<MGC_GargoyleFactionGreetingHostile>{0} growls and hangs up.</MGC_GargoyleFactionGreetingHostile>
-	<MGC_GargoyleFactionGreetingHostileAppreciative>{0} glares at you. Until you make a gesture of goodwill, {0_pronoun} will not do business with you. You can improve relations through a number of activities, like bringing gifts to one of {0_possessive} settlements or releasing {0_possessive} faction's prisoners unharmed.\n\n{0_pronoun} growls and hangs up.</MGC_GargoyleFactionGreetingHostileAppreciative>
-	<MGC_GargoyleFactionGreetingWary>{0} gives you a slow, gravelly hello.</MGC_GargoyleFactionGreetingWary>
-	<MGC_GargoyleFactionGreetingWarm>{0} rumbles a friendly hello to {NEGOTIATOR_labelShort}.</MGC_GargoyleFactionGreetingWarm>
+	<MGC_GargoyleFactionGreetingHostile>{0} doesn't say anything. {0_pronoun} doesn't move either. {0_pronoun} just stares at the screen, perfectly still, until you give up and hang up.</MGC_GargoyleFactionGreetingHostile>
+	<MGC_GargoyleFactionGreetingHostileAppreciative>{0} stares at you without moving. Until you make a gesture of goodwill, {0_pronoun} will not do business with you. You can improve relations through a number of activities, like bringing gifts to one of {0_possessive} settlements or releasing {0_possessive} faction's prisoners unharmed.
+
+{0_pronoun} keeps staring until you hang up.</MGC_GargoyleFactionGreetingHostileAppreciative>
+	<MGC_GargoyleFactionGreetingWary>{0} asks if you've disturbed anything old lately. Then {0_pronoun} waits. For a long time.</MGC_GargoyleFactionGreetingWary>
+	<MGC_GargoyleFactionGreetingWarm>{0} lights up and tells {NEGOTIATOR_labelShort} all about a ruin {0_pronoun} has been looking after. It takes about an hour. There are a lot of details about the drainage.</MGC_GargoyleFactionGreetingWarm>
 
 	<MGC_CowgirlFactionGreetingHostile>{0} snorts and hangs up.</MGC_CowgirlFactionGreetingHostile>
 	<MGC_CowgirlFactionGreetingHostileAppreciative>{0} crosses {0_possessive} arms and stares at you. Until you make a gesture of goodwill, {0_pronoun} will not do business with you. You can improve relations through a number of activities, like bringing gifts to one of {0_possessive} settlements or releasing {0_possessive} faction's prisoners unharmed.\n\n{0_pronoun} flicks an ear and hangs up.</MGC_CowgirlFactionGreetingHostileAppreciative>

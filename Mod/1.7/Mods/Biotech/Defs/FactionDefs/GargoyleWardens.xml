@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<PawnKindDef ParentName="TribalBase" Name="MGC_WardenBase" Abstract="True">
+		<defaultFactionDef>TribeRoughNeanderthal</defaultFactionDef>
+		<apparelIgnoreSeasons>true</apparelIgnoreSeasons>
+		<requiredWorkTags>
+			<li>Violent</li>
+		</requiredWorkTags>
+		<initialWillRange>2~4</initialWillRange>
+		<initialResistanceRange>12~20</initialResistanceRange>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="MGC_WardenBase">
+		<defName>MGC_WardenSentinel</defName>
+		<label>sentinel</label>
+		<combatPower>50</combatPower>
+		<itemQuality>Poor</itemQuality>
+		<canBeSapper>true</canBeSapper>
+		<gearHealthRange>0.5~1.8</gearHealthRange>
+		<apparelMoney>200~300</apparelMoney>
+		<weaponMoney>150~300</weaponMoney>
+		<weaponTags>
+			<li>MGC_WardenSpear</li>
+		</weaponTags>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="MGC_WardenBase">
+		<defName>MGC_WardenRestorer</defName>
+		<label>restorer</label>
+		<combatPower>60</combatPower>
+		<itemQuality>Poor</itemQuality>
+		<canBeSapper>true</canBeSapper>
+		<gearHealthRange>0.5~1.8</gearHealthRange>
+		<apparelMoney>200~400</apparelMoney>
+		<weaponMoney>150~300</weaponMoney>
+		<weaponTags>
+			<li>MGC_WardenMace</li>
+		</weaponTags>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="MGC_WardenBase" Name="MGC_WardenDocentBase">
+		<defName>MGC_WardenDocent</defName>
+		<label>docent</label>
+		<combatPower>60</combatPower>
+		<gearHealthRange>0.8~1.8</gearHealthRange>
+		<apparelMoney>250~450</apparelMoney>
+		<apparelRequired>
+			<li>Apparel_Robe</li>
+		</apparelRequired>
+		<weaponMoney>100~250</weaponMoney>
+		<weaponTags>
+			<li>NeolithicRangedDecent</li>
+		</weaponTags>
+		<disallowedTraits>
+			<li>Brawler</li>
+		</disallowedTraits>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="MGC_WardenDocentBase">
+		<defName>MGC_WardenAppraiser</defName>
+		<label>appraiser</label>
+		<trader>true</trader>
+		<requiredWorkTags Inherit="False" />
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="MGC_WardenBase">
+		<defName>MGC_Warden</defName>
+		<label>warden</label>
+		<combatPower>90</combatPower>
+		<itemQuality>Normal</itemQuality>
+		<gearHealthRange>0.8~1.8</gearHealthRange>
+		<apparelMoney>400~700</apparelMoney>
+		<apparelRequired>
+			<li>Apparel_PlateArmor</li>
+		</apparelRequired>
+		<weaponMoney>300~600</weaponMoney>
+		<weaponTags>
+			<li>MGC_WardenSword</li>
+			<li>MGC_WardenMace</li>
+		</weaponTags>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="MGC_WardenBase">
+		<defName>MGC_HighCurator</defName>
+		<label>high curator</label>
+		<combatPower>120</combatPower>
+		<minGenerationAge>30</minGenerationAge>
+		<maxGenerationAge>999</maxGenerationAge>
+		<itemQuality>Good</itemQuality>
+		<factionLeader>true</factionLeader>
+		<apparelMoney>600~1000</apparelMoney>
+		<apparelRequired>
+			<li>Apparel_PlateArmor</li>
+		</apparelRequired>
+		<weaponMoney>600~1200</weaponMoney>
+		<weaponTags>
+			<li>MGC_WardenSword</li>
+		</weaponTags>
+		<initialWillRange>3~5</initialWillRange>
+		<initialResistanceRange>20~30</initialResistanceRange>
+	</PawnKindDef>
+
+	<RulePackDef>
+		<defName>MGC_NamerFactionGargoyle</defName>
+		<rulePack>
+			<rulesStrings>
+				<li>r_name->The Old Stone Wardens</li>
+				<li>r_name->The [adj] Preservation Society</li>
+				<li>r_name->Keepers of the [place]</li>
+				<li>r_name->The Ruin Trust</li>
+				<li>r_name->The [adj] Watch</li>
+				<li>adj->Granite</li>
+				<li>adj->Marble</li>
+				<li>adj->Basalt</li>
+				<li>adj->Mossy</li>
+				<li>adj->Silent</li>
+				<li>adj->Old Stone</li>
+				<li>place->Broken Wall</li>
+				<li>place->Sunken Tomb</li>
+				<li>place->Long Hall</li>
+				<li>place->Fallen Arch</li>
+				<li>place->First Ruin</li>
+			</rulesStrings>
+		</rulePack>
+	</RulePackDef>
+
+	<HistoryEventDef>
+		<defName>MGC_RuinDesecrated</defName>
+		<label>tore down ruins</label>
+	</HistoryEventDef>
+
+	<IncidentDef>
+		<defName>MGC_RestorationCrew</defName>
+		<label>restoration crew</label>
+		<category>ThreatBig</category>
+		<targetTags>
+			<li>Map_PlayerHome</li>
+		</targetTags>
+		<workerClass>MGConversion.IncidentWorker_RestorationCrew</workerClass>
+		<!-- never picked by the storyteller, only queued when you wreck ruins -->
+		<baseChance>0</baseChance>
+		<letterLabel>Restoration crew</letterLabel>
+		<letterText>{0} sent a restoration crew. They're not here to fix anything of yours.</letterText>
+		<letterDef>ThreatBig</letterDef>
+		<pointsScaleable>true</pointsScaleable>
+	</IncidentDef>
+
+</Defs>

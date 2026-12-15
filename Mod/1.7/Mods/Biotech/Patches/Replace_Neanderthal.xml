@@ -17,11 +17,31 @@
 		</value>
 	</Operation>
 
-	<Operation Class="PatchOperationConditional">
-		<xpath>Defs/FactionDef[defName="TribeRoughNeanderthal"]/pawnGroupMakers/li/options/Tribal_Child</xpath>
-		<match Class="PatchOperationRemove">
-			<xpath>Defs/FactionDef[defName="TribeRoughNeanderthal"]/pawnGroupMakers/li/options/Tribal_Child</xpath>
-		</match>
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/FactionDef[defName="TribeRoughNeanderthal"]</xpath>
+		<value>
+			<li Class="MGConversion.WardenExtension">
+				<sacred>
+					<li>Wall</li>
+					<li>Door</li>
+					<li>Column</li>
+					<li MayRequire="Ludeon.RimWorld.Odyssey">AncientFortifiedWall</li>
+					<li>AncientCryptosleepCasket</li>
+				</sacred>
+				<goodwillPerPiece>-1</goodwillPerPiece>
+				<maxGoodwillHit>-15</maxGoodwillHit>
+				<artPriceFactor>1.5</artPriceFactor>
+				<crewChance>0.5</crewChance>
+				<crewIncident>MGC_RestorationCrew</crewIncident>
+				<desecrationEvent>MGC_RuinDesecrated</desecrationEvent>
+				<firstLetterLabel>The gargoyles noticed</firstLetterLabel>
+				<firstLetterText>Word got back to {0} that you've been tearing down old walls and tombs.
+
+The gargoyles treat every ruin on the rim as theirs to look after. Every piece of a ruin you deconstruct costs you a little goodwill with them. If they end up hostile over it, they might send a restoration crew.
+
+They do pay well for sculptures, if you want to make it up to them.</firstLetterText>
+			</li>
+		</value>
 	</Operation>
 
 	<Operation Class="PatchOperationReplace">
@@ -41,12 +61,138 @@
 
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/FactionDef[defName="TribeRoughNeanderthal"]/label</xpath>
-		<value><label>fierce gargoyle tribe</label></value>
+		<value><label>gargoyle wardens</label></value>
 	</Operation>
 
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/FactionDef[defName="TribeRoughNeanderthal"]/description</xpath>
-		<value><description>A territorial gargoyle tribe. They'll trade, but that's about it, and they'll cave your skull in if they think you're a threat. They don't have much tech, but they take a ridiculous amount of damage before they go down.\n\nNobody knows who carved their first ancestors. Not even them.</description></value>
+		<value><description>Gargoyles were carved to guard old places, and they never stopped. Every ruin, tomb and crumbling wall on the rim is under their protection, whether anyone asked or not. They can't read the inscriptions and they're not sure who built any of it. That doesn't matter. It's old, so it's theirs to keep.\n\nThey'll trade with you, and they're happy to buy sculptures. Tear down anything ancient though, and expect a visit from a restoration crew.</description></value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/FactionDef[defName="TribeRoughNeanderthal"]</xpath>
+		<value>
+			<techLevel>Medieval</techLevel>
+			<leaderTitle>high curator</leaderTitle>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/FactionDef[defName="TribeRoughNeanderthal"]/factionNameMaker</xpath>
+		<value><factionNameMaker>MGC_NamerFactionGargoyle</factionNameMaker></value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/FactionDef[defName="TribeRoughNeanderthal"]/pawnGroupMakers</xpath>
+		<value>
+			<pawnGroupMakers Inherit="False">
+				<li>
+					<kindDef>Combat</kindDef>
+					<commonality>100</commonality>
+					<options>
+						<MGC_WardenSentinel>10</MGC_WardenSentinel>
+						<MGC_WardenRestorer>4</MGC_WardenRestorer>
+						<MGC_WardenDocent>3</MGC_WardenDocent>
+						<MGC_Warden>5</MGC_Warden>
+						<MGC_HighCurator>1</MGC_HighCurator>
+					</options>
+				</li>
+				<li>
+					<kindDef>Combat</kindDef>
+					<commonality>60</commonality>
+					<options>
+						<MGC_WardenSentinel>10</MGC_WardenSentinel>
+						<MGC_Warden>8</MGC_Warden>
+						<MGC_HighCurator>2</MGC_HighCurator>
+					</options>
+				</li>
+				<li>
+					<kindDef>Peaceful</kindDef>
+					<options>
+						<MGC_WardenSentinel>15</MGC_WardenSentinel>
+						<MGC_WardenDocent>8</MGC_WardenDocent>
+						<MGC_WardenRestorer>5</MGC_WardenRestorer>
+						<MGC_Warden>3</MGC_Warden>
+					</options>
+				</li>
+				<li>
+					<kindDef>Trader</kindDef>
+					<traders>
+						<MGC_WardenAppraiser>1</MGC_WardenAppraiser>
+					</traders>
+					<carriers>
+						<Muffalo>6</Muffalo>
+						<Dromedary>5</Dromedary>
+						<Alpaca>2.5</Alpaca>
+						<Elephant>2</Elephant>
+					</carriers>
+					<guards>
+						<MGC_WardenSentinel>8</MGC_WardenSentinel>
+						<MGC_WardenDocent>3</MGC_WardenDocent>
+						<MGC_Warden>3</MGC_Warden>
+					</guards>
+				</li>
+				<li>
+					<kindDef>Settlement</kindDef>
+					<options>
+						<MGC_WardenSentinel>8</MGC_WardenSentinel>
+						<MGC_WardenRestorer>3</MGC_WardenRestorer>
+						<MGC_WardenDocent>3</MGC_WardenDocent>
+						<MGC_Warden>5</MGC_Warden>
+						<MGC_HighCurator>1</MGC_HighCurator>
+					</options>
+				</li>
+				<li>
+					<kindDef>Settlement_RangedOnly</kindDef>
+					<options>
+						<MGC_WardenDocent>10</MGC_WardenDocent>
+					</options>
+				</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">
+					<kindDef>Miners</kindDef>
+					<commonality>1</commonality>
+					<options>
+						<Tribal_Miner>1</Tribal_Miner>
+					</options>
+				</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">
+					<kindDef>Hunters</kindDef>
+					<commonality>1</commonality>
+					<options>
+						<Tribal_Hunter>1</Tribal_Hunter>
+					</options>
+				</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">
+					<kindDef>Loggers</kindDef>
+					<commonality>1</commonality>
+					<options>
+						<Tribal_Logger>1</Tribal_Logger>
+					</options>
+				</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">
+					<kindDef>Farmers</kindDef>
+					<commonality>1</commonality>
+					<options>
+						<Tribal_Farmer>1</Tribal_Farmer>
+					</options>
+				</li>
+			</pawnGroupMakers>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="MeleeWeapon_Spear"]/weaponTags</xpath>
+		<value><li>MGC_WardenSpear</li></value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="MeleeWeapon_LongSword"]/weaponTags</xpath>
+		<value><li>MGC_WardenSword</li></value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="MeleeWeapon_Mace"]/weaponTags</xpath>
+		<value><li>MGC_WardenMace</li></value>
 	</Operation>
 
 	<Operation Class="PatchOperationReplace">
