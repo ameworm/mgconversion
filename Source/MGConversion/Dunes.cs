@@ -369,10 +369,37 @@ namespace MGConversion
             if (prey == null)
                 return null;
             Verb verb = pawn.TryGetAttackVerb(prey);
-            Job job = JobMaker.MakeJob(verb != null && !verb.IsMeleeAttack ? JobDefOf.AttackStatic : JobDefOf.AttackMelee, prey);
-            job.killIncappedTarget = true;
-            job.expiryInterval = 2000;
-            return job;
+            if (verb == null || verb.IsMeleeAttack)
+            {
+                Job melee = JobMaker.MakeJob(JobDefOf.AttackMelee, prey);
+                melee.killIncappedTarget = true;
+                melee.expiryInterval = 2000;
+                return melee;
+            }
+
+            // attackstatic doesnt walk anywhere, so get in range first
+            CastPositionRequest req = new CastPositionRequest
+            {
+                caster = pawn,
+                target = prey,
+                verb = verb,
+                maxRangeFromTarget = verb.verbProps.range,
+                wantCoverFromTarget = false
+            };
+            if (!CastPositionFinder.TryFindCastPosition(req, out IntVec3 spot))
+                return null;
+            if (spot != pawn.Position)
+            {
+                Job walk = JobMaker.MakeJob(JobDefOf.Goto, spot);
+                walk.expiryInterval = 600;
+                walk.checkOverrideOnExpire = true;
+                return walk;
+            }
+            Job shoot = JobMaker.MakeJob(JobDefOf.AttackStatic, prey);
+            shoot.killIncappedTarget = true;
+            shoot.expiryInterval = 2000;
+            shoot.endIfCantShootTargetFromCurPos = true;
+            return shoot;
         }
     }
 
