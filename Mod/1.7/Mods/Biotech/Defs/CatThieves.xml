@@ -10,7 +10,7 @@
 		<itemQuality>Poor</itemQuality>
 		<apparelMoney>0~0</apparelMoney>
 		<!-- most of the time this cant afford a weapon at all -->
-		<weaponMoney>0~150</weaponMoney>
+		<weaponMoney>40~150</weaponMoney>
 		<weaponTags>
 			<li>NeolithicMeleeBasic</li>
 		</weaponTags>

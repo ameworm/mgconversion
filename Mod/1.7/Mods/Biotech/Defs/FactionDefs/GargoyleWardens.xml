@@ -19,7 +19,7 @@
 		<canBeSapper>true</canBeSapper>
 		<gearHealthRange>0.5~1.8</gearHealthRange>
 		<apparelMoney>200~300</apparelMoney>
-		<weaponMoney>150~300</weaponMoney>
+		<weaponMoney>170~300</weaponMoney>
 		<weaponTags>
 			<li>MGC_WardenSpear</li>
 		</weaponTags>

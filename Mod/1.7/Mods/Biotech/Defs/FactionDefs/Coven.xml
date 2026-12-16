@@ -250,7 +250,7 @@
 		<maxGenerationAge>60</maxGenerationAge>
 		<itemQuality>Good</itemQuality>
 		<apparelMoney>500~900</apparelMoney>
-		<weaponMoney>500~900</weaponMoney>
+		<weaponMoney>550~900</weaponMoney>
 		<weaponTags>
 			<li>SniperRifle</li>
 		</weaponTags>
@@ -271,7 +271,7 @@
 		<maxGenerationAge>60</maxGenerationAge>
 		<itemQuality>Good</itemQuality>
 		<apparelMoney>800~1400</apparelMoney>
-		<weaponMoney>600~1200</weaponMoney>
+		<weaponMoney>1200~1600</weaponMoney>
 		<weaponTags>
 			<li>GunHeavy</li>
 		</weaponTags>

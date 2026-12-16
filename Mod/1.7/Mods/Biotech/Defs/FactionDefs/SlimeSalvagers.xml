@@ -10,6 +10,8 @@
 		<defName>MGC_SalvagePicker</defName>
 		<label>picker</label>
 		<defaultFactionDef>PirateWaster</defaultFactionDef>
+		<initialResistanceRange>15~24</initialResistanceRange>
+		<initialWillRange>1~3</initialWillRange>
 	</PawnKindDef>
 
 	<PawnKindDef ParentName="ScavengerBase">
@@ -31,6 +33,8 @@
 		<defName>MGC_SalvageBoss</defName>
 		<label>crew boss</label>
 		<defaultFactionDef>PirateWaster</defaultFactionDef>
+		<initialResistanceRange>15~24</initialResistanceRange>
+		<initialWillRange>1~3</initialWillRange>
 	</PawnKindDef>
 
 	<DutyDef>
