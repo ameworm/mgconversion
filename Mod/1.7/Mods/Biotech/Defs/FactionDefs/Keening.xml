@@ -8,6 +8,8 @@
 		<pawnsPlural>banshees</pawnsPlural>
 		<leaderTitle>first mourner</leaderTitle>
 		<factionNameMaker>MGC_NamerFactionKeening</factionNameMaker>
+		<factionIconPath>World/WorldObjects/Expanding/MGC_Keening</factionIconPath>
+		<settlementTexturePath>World/WorldObjects/Expanding/MGC_Keening</settlementTexturePath>
 		<colorSpectrum>
 			<li>(0.15, 0.15, 0.18)</li>
 			<li>(0.45, 0.45, 0.52)</li>

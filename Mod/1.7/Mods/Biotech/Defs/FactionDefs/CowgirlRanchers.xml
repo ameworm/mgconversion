@@ -8,6 +8,8 @@
 		<pawnsPlural>cow girls</pawnsPlural>
 		<leaderTitle>head rancher</leaderTitle>
 		<factionNameMaker>MGC_NamerFactionCowgirl</factionNameMaker>
+		<factionIconPath>World/WorldObjects/Expanding/MGC_CowGirl</factionIconPath>
+		<settlementTexturePath>World/WorldObjects/Expanding/MGC_CowGirl</settlementTexturePath>
 		<colorSpectrum>
 			<li>(0.55, 0.35, 0.20)</li>
 			<li>(0.90, 0.80, 0.60)</li>

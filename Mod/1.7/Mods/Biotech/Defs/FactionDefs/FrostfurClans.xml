@@ -8,6 +8,8 @@
 		<pawnsPlural>frostfurs</pawnsPlural>
 		<leaderTitle>elder</leaderTitle>
 		<factionNameMaker>MGC_NamerFactionFrostfur</factionNameMaker>
+		<factionIconPath>World/WorldObjects/Expanding/MGC_Frost</factionIconPath>
+		<settlementTexturePath>World/WorldObjects/Expanding/MGC_Frost</settlementTexturePath>
 		<colorSpectrum>
 			<li>(0.80, 0.88, 0.95)</li>
 			<li>(0.55, 0.65, 0.78)</li>

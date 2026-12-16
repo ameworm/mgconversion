@@ -8,6 +8,8 @@
 		<pawnsPlural>vigil hunters</pawnsPlural>
 		<leaderTitle>high hunter</leaderTitle>
 		<factionNameMaker>MGC_NamerFactionVigil</factionNameMaker>
+		<factionIconPath>World/WorldObjects/Expanding/MGC_Vigil</factionIconPath>
+		<settlementTexturePath>World/WorldObjects/Expanding/MGC_Vigil</settlementTexturePath>
 		<colorSpectrum>
 			<li>(0.55, 0.08, 0.10)</li>
 			<li>(0.80, 0.25, 0.22)</li>

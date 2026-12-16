@@ -8,6 +8,8 @@
 		<pawnsPlural>catgirls</pawnsPlural>
 		<leaderTitle>top cat</leaderTitle>
 		<factionNameMaker>MGC_NamerFactionFeralCats</factionNameMaker>
+		<factionIconPath>World/WorldObjects/Expanding/MGC_FeralCat</factionIconPath>
+		<settlementTexturePath>World/WorldObjects/Expanding/MGC_FeralCat</settlementTexturePath>
 		<colorSpectrum>
 			<li>(0.95, 0.60, 0.25)</li>
 			<li>(0.85, 0.75, 0.55)</li>

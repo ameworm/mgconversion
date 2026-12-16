@@ -9,6 +9,8 @@
 		<leaderTitle>grand weaver</leaderTitle>
 		<techLevel>Spacer</techLevel>
 		<factionNameMaker>MGC_NamerFactionSilk</factionNameMaker>
+		<factionIconPath>World/WorldObjects/Expanding/MGC_Silk</factionIconPath>
+		<settlementTexturePath>World/WorldObjects/Expanding/MGC_Silk</settlementTexturePath>
 		<colorSpectrum>
 			<li>(0.55, 0.20, 0.55)</li>
 			<li>(0.90, 0.85, 0.92)</li>
