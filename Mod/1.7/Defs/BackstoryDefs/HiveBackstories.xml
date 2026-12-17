@@ -101,6 +101,7 @@
 		<titleShort>hauler</titleShort>
 		<description>[PAWN_nameDef] carried jelly from the glow pods to the stores, every day, all day. It was boring, and [PAWN_pronoun] was very good at it.</description>
 		<slot>Adulthood</slot>
+		<bodyTypeGlobal>Female</bodyTypeGlobal>
 		<skillGains>
 			<Cooking>2</Cooking>
 			<Plants>2</Plants>
@@ -116,6 +117,7 @@
 		<titleShort>digger</titleShort>
 		<description>[PAWN_nameDef] dug the hive deeper and deeper into the mountain. Cave-ins happened, and [PAWN_pronoun] always dug [PAWN_objective]self back out.</description>
 		<slot>Adulthood</slot>
+		<bodyTypeGlobal>Female</bodyTypeGlobal>
 		<skillGains>
 			<Mining>6</Mining>
 			<Construction>2</Construction>
@@ -134,6 +136,7 @@
 		<titleShort>guard</titleShort>
 		<description>[PAWN_nameDef] stood at the tunnel mouth and made sure nothing got in. Nothing did.</description>
 		<slot>Adulthood</slot>
+		<bodyTypeGlobal>Female</bodyTypeGlobal>
 		<skillGains>
 			<Melee>6</Melee>
 		</skillGains>
@@ -151,6 +154,7 @@
 		<titleShort>nurse</titleShort>
 		<description>[PAWN_nameDef] kept the eggs warm and the grubs fed, and checked on every single one of them before resting.</description>
 		<slot>Adulthood</slot>
+		<bodyTypeGlobal>Female</bodyTypeGlobal>
 		<skillGains>
 			<Medicine>4</Medicine>
 			<Animals>3</Animals>
@@ -169,6 +173,7 @@
 		<titleShort>attendant</titleShort>
 		<description>[PAWN_nameDef] groomed the queen and carried her messages around the hive. The queen liked [PAWN_objective] best, for a while.</description>
 		<slot>Adulthood</slot>
+		<bodyTypeGlobal>Female</bodyTypeGlobal>
 		<skillGains>
 			<Social>5</Social>
 			<Artistic>1</Artistic>
@@ -184,6 +189,7 @@
 		<titleShort>scout</titleShort>
 		<description>[PAWN_nameDef] went out ahead of the swarm looking for new places to dig a hive. [PAWN_pronoun] got lost a lot, but always found something.</description>
 		<slot>Adulthood</slot>
+		<bodyTypeGlobal>Female</bodyTypeGlobal>
 		<skillGains>
 			<Melee>2</Melee>
 			<Plants>2</Plants>
@@ -203,6 +209,7 @@
 		<titleShort>deserter</titleShort>
 		<description>One day [PAWN_nameDef] wandered off from the hive to look at something, and just never went back. Nobody came after [PAWN_objective].</description>
 		<slot>Adulthood</slot>
+		<bodyTypeGlobal>Female</bodyTypeGlobal>
 		<skillGains>
 			<Plants>3</Plants>
 			<Crafting>2</Crafting>
@@ -218,6 +225,7 @@
 		<titleShort>fighter</titleShort>
 		<description>Pirates caught [PAWN_nameDef] and sold [PAWN_objective] to an arena, where the crowds paid to watch the bug girl fight. [PAWN_pronoun] won most of the time.</description>
 		<slot>Adulthood</slot>
+		<bodyTypeGlobal>Female</bodyTypeGlobal>
 		<skillGains>
 			<Melee>7</Melee>
 			<Social>-2</Social>
@@ -236,6 +244,7 @@
 		<titleShort>specimen</titleShort>
 		<description>[PAWN_nameDef] spent years in a lab cage being poked and measured. [PAWN_pronoun] taught [PAWN_objective]self to read the scientists' notes upside down.</description>
 		<slot>Adulthood</slot>
+		<bodyTypeGlobal>Female</bodyTypeGlobal>
 		<skillGains>
 			<Intellectual>5</Intellectual>
 			<Social>-1</Social>
@@ -251,6 +260,7 @@
 		<titleShort>weaver</titleShort>
 		<description>[PAWN_nameDef] spun and wove for the silk syndicate. [PAWN_pronoun] was the only bug they ever let near the looms.</description>
 		<slot>Adulthood</slot>
+		<bodyTypeGlobal>Female</bodyTypeGlobal>
 		<skillGains>
 			<Crafting>6</Crafting>
 			<Artistic>2</Artistic>
@@ -266,6 +276,7 @@
 		<titleShort>peddler</titleShort>
 		<description>[PAWN_nameDef] sold insect jelly to the coven for their potions. The witches knew [PAWN_pronoun] was overcharging and paid anyway.</description>
 		<slot>Adulthood</slot>
+		<bodyTypeGlobal>Female</bodyTypeGlobal>
 		<skillGains>
 			<Social>3</Social>
 			<Cooking>3</Cooking>
@@ -281,6 +292,7 @@
 		<titleShort>exterminator</titleShort>
 		<description>A town hired [PAWN_nameDef] to clear out a hive in their hills. [PAWN_pronoun] did it, but it was awkward for everyone involved.</description>
 		<slot>Adulthood</slot>
+		<bodyTypeGlobal>Female</bodyTypeGlobal>
 		<skillGains>
 			<Melee>4</Melee>
 			<Mining>2</Mining>
@@ -296,6 +308,7 @@
 		<titleShort>ranch hand</titleShort>
 		<description>[PAWN_nameDef] worked on a cow girl ranch, mending fences and herding muffalo. Nobody there minded the extra legs.</description>
 		<slot>Adulthood</slot>
+		<bodyTypeGlobal>Female</bodyTypeGlobal>
 		<skillGains>
 			<Plants>4</Plants>
 			<Animals>3</Animals>
@@ -311,6 +324,7 @@
 		<titleShort>dweller</titleShort>
 		<description>[PAWN_nameDef] lived inside a colony's walls for a whole year, coming out at night to eat from their pantry. They blamed it on rats.</description>
 		<slot>Adulthood</slot>
+		<bodyTypeGlobal>Female</bodyTypeGlobal>
 		<skillGains>
 			<Mining>3</Mining>
 			<Construction>2</Construction>
@@ -418,6 +432,7 @@
 		<titleShort>brewer</titleShort>
 		<description>[PAWN_nameDef] mixed the hive's jelly in big batches and fussed over every one until the taste was just right.</description>
 		<slot>Adulthood</slot>
+		<bodyTypeGlobal>Female</bodyTypeGlobal>
 		<skillGains>
 			<Cooking>6</Cooking>
 		</skillGains>
@@ -432,6 +447,7 @@
 		<titleShort>builder</titleShort>
 		<description>[PAWN_nameDef] shaped the hive walls out of packed dirt and spit. Some of [PAWN_possessive] arches were honestly kind of pretty.</description>
 		<slot>Adulthood</slot>
+		<bodyTypeGlobal>Female</bodyTypeGlobal>
 		<skillGains>
 			<Construction>6</Construction>
 			<Artistic>2</Artistic>
@@ -447,6 +463,7 @@
 		<titleShort>tender</titleShort>
 		<description>[PAWN_nameDef] went around the hive patching cracks before they could turn into cave-ins.</description>
 		<slot>Adulthood</slot>
+		<bodyTypeGlobal>Female</bodyTypeGlobal>
 		<skillGains>
 			<Construction>4</Construction>
 			<Mining>3</Mining>
@@ -462,6 +479,7 @@
 		<titleShort>farmer</titleShort>
 		<description>[PAWN_nameDef] grew the glow pods that all the hive's jelly comes from. Without [PAWN_objective], everyone would have gone hungry.</description>
 		<slot>Adulthood</slot>
+		<bodyTypeGlobal>Female</bodyTypeGlobal>
 		<skillGains>
 			<Plants>6</Plants>
 		</skillGains>
@@ -476,6 +494,7 @@
 		<titleShort>hauler</titleShort>
 		<description>[PAWN_nameDef] dragged the dead out of the hive, bugs and intruders both. Somebody had to, and it never bothered [PAWN_objective].</description>
 		<slot>Adulthood</slot>
+		<bodyTypeGlobal>Female</bodyTypeGlobal>
 		<skillGains>
 			<Medicine>2</Medicine>
 			<Mining>2</Mining>
@@ -494,6 +513,7 @@
 		<titleShort>leader</titleShort>
 		<description>Whenever the hive went to fight, [PAWN_nameDef] led the swarm of smaller bugs out in front.</description>
 		<slot>Adulthood</slot>
+		<bodyTypeGlobal>Female</bodyTypeGlobal>
 		<skillGains>
 			<Melee>5</Melee>
 			<Social>3</Social>
@@ -509,6 +529,7 @@
 		<titleShort>sentry</titleShort>
 		<description>[PAWN_nameDef] kept watch while the hive slept, always next to the same sentry from the next tunnel over. They talked about everything.</description>
 		<slot>Adulthood</slot>
+		<bodyTypeGlobal>Female</bodyTypeGlobal>
 		<skillGains>
 			<Melee>3</Melee>
 			<Mining>2</Mining>
@@ -527,6 +548,7 @@
 		<titleShort>counter</titleShort>
 		<description>[PAWN_nameDef] counted every egg in the hive. When the queen wanted numbers, she asked [PAWN_objective].</description>
 		<slot>Adulthood</slot>
+		<bodyTypeGlobal>Female</bodyTypeGlobal>
 		<skillGains>
 			<Intellectual>5</Intellectual>
 			<Social>1</Social>
@@ -542,6 +564,7 @@
 		<titleShort>taster</titleShort>
 		<description>[PAWN_nameDef] tasted the queen's jelly first in case it had gone bad. It never had, and [PAWN_pronoun] kept tasting anyway.</description>
 		<slot>Adulthood</slot>
+		<bodyTypeGlobal>Female</bodyTypeGlobal>
 		<skillGains>
 			<Cooking>3</Cooking>
 			<Social>2</Social>
@@ -560,6 +583,7 @@
 		<titleShort>keeper</titleShort>
 		<description>[PAWN_nameDef] fussed over the brood chambers day and night to keep them exactly warm enough.</description>
 		<slot>Adulthood</slot>
+		<bodyTypeGlobal>Female</bodyTypeGlobal>
 		<skillGains>
 			<Medicine>2</Medicine>
 			<Construction>2</Construction>
@@ -576,6 +600,7 @@
 		<titleShort>heir</titleShort>
 		<description>[PAWN_nameDef] was fed royal jelly to become the next queen. Then the hive picked someone else, and [PAWN_pronoun] never got over it.</description>
 		<slot>Adulthood</slot>
+		<bodyTypeGlobal>Female</bodyTypeGlobal>
 		<skillGains>
 			<Social>4</Social>
 			<Melee>2</Melee>
@@ -594,6 +619,7 @@
 		<titleShort>drone</titleShort>
 		<description>[PAWN_nameDef] found a warm corner deep in the hive and mostly slept there. Nobody noticed for a whole season.</description>
 		<slot>Adulthood</slot>
+		<bodyTypeGlobal>Female</bodyTypeGlobal>
 		<skillGains>
 			<Artistic>3</Artistic>
 		</skillGains>
@@ -611,6 +637,7 @@
 		<titleShort>mixer</titleShort>
 		<description>[PAWN_nameDef] laid down the scent trails that tell the whole hive where to go. One wrong mix and everybody walked in circles.</description>
 		<slot>Adulthood</slot>
+		<bodyTypeGlobal>Female</bodyTypeGlobal>
 		<skillGains>
 			<Intellectual>3</Intellectual>
 			<Social>3</Social>
@@ -626,6 +653,7 @@
 		<titleShort>raider</titleShort>
 		<description>[PAWN_nameDef] led the hive's raids on cow girl ranch hay barns. The ranchers still talk about it.</description>
 		<slot>Adulthood</slot>
+		<bodyTypeGlobal>Female</bodyTypeGlobal>
 		<skillGains>
 			<Melee>3</Melee>
 			<Plants>2</Plants>

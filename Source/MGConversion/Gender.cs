@@ -33,6 +33,16 @@ namespace MGConversion
         }
     }
 
+    // the made up dad can still roll a girls only xenotype and turn female, then vanilla crashes on the missing dad. just skip the sibling
+    [HarmonyPatch(typeof(PawnRelationWorker_Sibling), nameof(PawnRelationWorker_Sibling.CreateRelation))]
+    public static class Patch_SiblingNoDadCrash
+    {
+        static System.Exception Finalizer(System.Exception __exception)
+        {
+            return __exception is System.NullReferenceException ? null : __exception;
+        }
+    }
+
     public static class GirlsOnly
     {
         public static bool Race(ThingDef race)
