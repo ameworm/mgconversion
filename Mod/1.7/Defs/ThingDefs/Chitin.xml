@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ThingDef ParentName="ResourceBase">
+		<defName>MGC_Chitin</defName>
+		<label>chitin</label>
+		<description>Shell plates pulled off dead bug girls. Hard, light and a bit springy. Good for armor if you don't mind wearing someone else's skin.</description>
+		<graphicData>
+			<texPath>Things/Item/Resource/Chitin</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>0.5</drawSize>
+		</graphicData>
+		<stackLimit>75</stackLimit>
+		<statBases>
+			<MaxHitPoints>100</MaxHitPoints>
+			<MarketValue>2.2</MarketValue>
+			<Mass>0.04</Mass>
+			<Flammability>0.4</Flammability>
+			<DeteriorationRate>1</DeteriorationRate>
+		</statBases>
+		<healthAffectsPrice>false</healthAffectsPrice>
+		<thingCategories>
+			<li>ResourcesRaw</li>
+		</thingCategories>
+		<tradeTags>
+			<li>ExoticMisc</li>
+		</tradeTags>
+	</ThingDef>
+
+	<ThingDef ParentName="ApparelMakeableBase">
+		<defName>MGC_ChitinPlate</defName>
+		<label>chitin plate</label>
+		<description>Overlapping shell plates laced together into a chest piece. Hive girls grow into them, everyone else has to make one. It takes the edge off claws and knives but a bullet goes right through.</description>
+		<techLevel>Neolithic</techLevel>
+		<recipeMaker>
+			<displayPriority>205</displayPriority>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Things/Pawn/Humanlike/Apparel/ChitinPlate/ChitinPlate</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<costList>
+			<MGC_Chitin>50</MGC_Chitin>
+		</costList>
+		<thingCategories>
+			<li>ApparelArmor</li>
+		</thingCategories>
+		<statBases>
+			<MaxHitPoints>120</MaxHitPoints>
+			<WorkToMake>4000</WorkToMake>
+			<Mass>2</Mass>
+			<Flammability>0.4</Flammability>
+			<ArmorRating_Sharp>0.25</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.1</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.05</ArmorRating_Heat>
+			<Insulation_Cold>2</Insulation_Cold>
+			<EquipDelay>2</EquipDelay>
+		</statBases>
+		<apparel>
+			<bodyPartGroups>
+				<li>Torso</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Things/Pawn/Humanlike/Apparel/ChitinPlate/ChitinPlate</wornGraphicPath>
+			<layers>
+				<li>Middle</li>
+			</layers>
+			<tags>
+				<li>MGC_Chitin</li>
+			</tags>
+			<canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+		</apparel>
+		<colorGenerator Class="ColorGenerator_Options">
+			<options>
+				<li><only>(110, 100, 78)</only></li>
+				<li><only>(70, 92, 66)</only></li>
+				<li><only>(120, 78, 52)</only></li>
+				<li><only>(58, 54, 62)</only></li>
+			</options>
+		</colorGenerator>
+		<tradeTags>
+			<li>Armor</li>
+		</tradeTags>
+	</ThingDef>
+</Defs>

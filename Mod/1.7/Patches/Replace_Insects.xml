@@ -60,6 +60,15 @@
 		</value>
 	</Operation>
 
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/PawnKindDef[defName="Megascarab" or defName="Spelopede" or defName="Megaspider" or defName="AM_Megascarab" or defName="AM_Spelopede" or defName="AM_Megaspider"]</xpath>
+		<value>
+			<apparelRequired>
+				<li>MGC_ChitinPlate</li>
+			</apparelRequired>
+		</value>
+	</Operation>
+
 	<Operation Class="PatchOperationRemove">
 		<success>Always</success>
 		<xpath>Defs/BiomeDef/*/Megascarab</xpath>

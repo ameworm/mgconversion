@@ -22,6 +22,22 @@
 				<li Class="PatchOperationRemove">
 					<xpath>Defs/ThingDef[defName="MGC_TacticalCape"]/statBases/ArmorRating_Heat</xpath>
 				</li>
+				<!-- light on purpose, hive girls spawn in it -->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/ThingDef[defName="MGC_ChitinPlate"]/statBases/ArmorRating_Sharp</xpath>
+					<value>
+						<Bulk>3</Bulk>
+						<WornBulk>1.5</WornBulk>
+						<ArmorRating_Sharp>1</ArmorRating_Sharp>
+					</value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/ThingDef[defName="MGC_ChitinPlate"]/statBases/ArmorRating_Blunt</xpath>
+					<value><ArmorRating_Blunt>1.5</ArmorRating_Blunt></value>
+				</li>
+				<li Class="PatchOperationRemove">
+					<xpath>Defs/ThingDef[defName="MGC_ChitinPlate"]/statBases/ArmorRating_Heat</xpath>
+				</li>
 			</operations>
 		</match>
 	</Operation>

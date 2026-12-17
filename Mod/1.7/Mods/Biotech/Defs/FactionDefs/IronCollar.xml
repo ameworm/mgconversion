@@ -217,6 +217,61 @@ They buy and sell slaves like anything else, and they don't see what the fuss is
 		</tradeTags>
 	</ThingDef>
 
+	<ThingDef ParentName="ArmorMachineableBase">
+		<defName>MGC_CollarVest</defName>
+		<label>tactical vest</label>
+		<description>A plated vest with pouches for ammo and rations, handed out to Iron Collar troops who are expected to get shot at. It only covers the chest, but it's light and fits over the uniform.</description>
+		<techLevel>Industrial</techLevel>
+		<recipeMaker>
+			<researchPrerequisite>FlakArmor</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>3</Crafting>
+			</skillRequirements>
+			<displayPriority>227</displayPriority>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Things/Pawn/Humanlike/Apparel/CollarVest/CollarVest</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<costList>
+			<Cloth>20</Cloth>
+			<Steel>40</Steel>
+		</costList>
+		<thingCategories>
+			<li>ApparelArmor</li>
+		</thingCategories>
+		<statBases>
+			<MaxHitPoints>150</MaxHitPoints>
+			<WorkToMake>6000</WorkToMake>
+			<Mass>3.5</Mass>
+			<Flammability>0.6</Flammability>
+			<ArmorRating_Sharp>0.6</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.15</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.1</ArmorRating_Heat>
+			<Insulation_Cold>4</Insulation_Cold>
+			<EquipDelay>2</EquipDelay>
+		</statBases>
+		<apparel>
+			<bodyPartGroups>
+				<li>Torso</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Things/Pawn/Humanlike/Apparel/CollarVest/CollarVest</wornGraphicPath>
+			<layers>
+				<li>Shell</li>
+			</layers>
+			<tags>
+				<li>MGC_CollarVest</li>
+			</tags>
+			<canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+		</apparel>
+		<tradeTags>
+			<li>Armor</li>
+		</tradeTags>
+	</ThingDef>
+
 	<PawnKindDef ParentName="GuardBase">
 		<defName>MGC_CollarPup</defName>
 		<label>pup</label>
@@ -261,6 +316,7 @@ They buy and sell slaves like anything else, and they don't see what the fuss is
 			<li>MGC_CollarInfantry</li>
 		</apparelTags>
 		<apparelRequired Inherit="False">
+			<li>MGC_CollarVest</li>
 			<li>Apparel_SimpleHelmet</li>
 		</apparelRequired>
 		<apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
@@ -281,6 +337,7 @@ They buy and sell slaves like anything else, and they don't see what the fuss is
 			<li>MGC_CollarInfantry</li>
 		</apparelTags>
 		<apparelRequired Inherit="False">
+			<li>MGC_CollarVest</li>
 			<li>Apparel_SimpleHelmet</li>
 		</apparelRequired>
 		<apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
@@ -321,6 +378,7 @@ They buy and sell slaves like anything else, and they don't see what the fuss is
 			<li>MGC_CollarInfantry</li>
 		</apparelTags>
 		<apparelRequired Inherit="False">
+			<li>MGC_CollarVest</li>
 			<li>Apparel_AdvancedHelmet</li>
 		</apparelRequired>
 		<apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>

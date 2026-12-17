@@ -41,6 +41,10 @@
 			</li>
 		</stages>
 		<comps>
+			<li Class="MGConversion.HediffCompProperties_DropOnDeath">
+				<thing>MGC_Chitin</thing>
+				<count>10~20</count>
+			</li>
 			<li Class="BigAndSmall.CompProperties_Race">
 				<canSwapAwayFrom>true</canSwapAwayFrom>
 				<bodyDefOverride>Male</bodyDefOverride>
@@ -152,6 +156,10 @@
 			</li>
 		</stages>
 		<comps>
+			<li Class="MGConversion.HediffCompProperties_DropOnDeath">
+				<thing>MGC_Chitin</thing>
+				<count>10~20</count>
+			</li>
 			<li Class="BigAndSmall.CompProperties_Race">
 				<canSwapAwayFrom>true</canSwapAwayFrom>
 				<bodyDefOverride>Male</bodyDefOverride>
@@ -272,6 +280,10 @@
 			</li>
 		</stages>
 		<comps>
+			<li Class="MGConversion.HediffCompProperties_DropOnDeath">
+				<thing>MGC_Chitin</thing>
+				<count>10~20</count>
+			</li>
 			<li Class="BigAndSmall.CompProperties_Race">
 				<canSwapAwayFrom>true</canSwapAwayFrom>
 				<bodyDefOverride>Male</bodyDefOverride>

@@ -33,6 +33,9 @@
 			<chemicalAddictionChance>0</chemicalAddictionChance>
 			<combatEnhancingDrugsChance>0</combatEnhancingDrugsChance>
 			<invNutrition>0</invNutrition>
+			<apparelRequired>
+				<li>MGC_ChitinPlate</li>
+			</apparelRequired>
 			<initialResistanceRange>40~60</initialResistanceRange>
 			<initialWillRange>6~10</initialWillRange>
 			<backstoryFiltersOverride>
