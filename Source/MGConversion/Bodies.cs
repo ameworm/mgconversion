@@ -27,4 +27,15 @@ namespace MGConversion
                 pawn.story.bodyType = pawn.gender == Gender.Male ? BodyTypeDefOf.Male : BodyTypeDefOf.Female;
         }
     }
+
+    // gene-less girls (bugs) under 20 have no adult backstory, vanilla then rolls thin. standard body only
+    [HarmonyPatch(typeof(PawnGenerator), "GetBodyTypeFor")]
+    public static class Patch_GirlsStandardBody
+    {
+        static void Postfix(Pawn pawn, ref BodyTypeDef __result)
+        {
+            if (pawn.DevelopmentalStage.Adult() && GirlsOnly.Race(pawn.def))
+                __result = BodyTypeDefOf.Female;
+        }
+    }
 }

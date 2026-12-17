@@ -36,6 +36,12 @@
 			<apparelRequired>
 				<li>MGC_ChitinPlate</li>
 			</apparelRequired>
+			<apparelTags>
+				<li>MGC_ChitinOnly</li>
+			</apparelTags>
+			<apparelIgnoreSeasons>true</apparelIgnoreSeasons>
+			<apparelIgnorePollution>true</apparelIgnorePollution>
+			<apparelAllowHeadgearChance>0</apparelAllowHeadgearChance>
 			<initialResistanceRange>40~60</initialResistanceRange>
 			<initialWillRange>6~10</initialWillRange>
 			<backstoryFiltersOverride>
