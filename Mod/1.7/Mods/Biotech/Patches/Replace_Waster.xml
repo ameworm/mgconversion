@@ -96,7 +96,7 @@
 			<li Class="MGConversion.SalvageExtension">
 				<incident>MGC_Salvagers</incident>
 				<groupKind>MGC_Salvage</groupKind>
-				<chance>0.4</chance>
+				<chance>0.2</chance>
 				<maxStored>8</maxStored>
 				<returnLetterLabel>Familiar guns</returnLetterLabel>
 				<returnLetterText>Some of the slimes from {0} are carrying gear they picked up after one of your fights.</returnLetterText>
