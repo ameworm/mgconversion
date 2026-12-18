@@ -198,6 +198,7 @@
 					<inSignal>HandOver</inSignal>
 					<pawns>$target</pawns>
 					<sendStandardLetter>false</sendStandardLetter>
+					<leaveOnCleanup>false</leaveOnCleanup>
 				</li>
 				<li Class="QuestNode_Leave">
 					<inSignal>HandOver</inSignal>

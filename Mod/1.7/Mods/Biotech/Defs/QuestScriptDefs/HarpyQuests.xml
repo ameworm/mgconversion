@@ -690,6 +690,7 @@
 							<li Class="QuestNode_Leave">
 								<pawns>$parcel</pawns>
 								<sendStandardLetter>false</sendStandardLetter>
+								<leaveOnCleanup>false</leaveOnCleanup>
 							</li>
 							<li Class="QuestNode_DropPods">
 								<contents>$pay</contents>
