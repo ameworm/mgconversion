@@ -138,10 +138,14 @@
 					<customLetterLabel>Courtier crash-landing</customLetterLabel>
 					<customLetterText>An escape pod from [court_name] is coming down near [map_definite]. The courtier inside, [courtier_nameDef], is already complaining about the gravity.</customLetterText>
 				</li>
-				<li Class="QuestNode_VisitColony">
-					<pawns>$courtier</pawns>
-					<faction>$court</faction>
-					<durationTicks>$visitTicks</durationTicks>
+				<!-- shes still in the pod when this fires, no map yet so vanilla crashes making the lord -->
+				<li Class="QuestNode_Delay">
+					<delayTicks>600</delayTicks>
+					<node Class="QuestNode_VisitColony">
+						<pawns>$courtier</pawns>
+						<faction>$court</faction>
+						<durationTicks>$visitTicks</durationTicks>
+					</node>
 				</li>
 				<li Class="QuestNode_ExtraFaction">
 					<faction>$court</faction>

@@ -601,10 +601,14 @@
 					<customLetterLabel>The parcel arrived</customLetterLabel>
 					<customLetterText>The harpy post's parcel comes down in a pod. When it opens, a porcelain girl named [parcel_nameDef] climbs out and asks if this is the safe place.\n\nSelect a colonist and right-click on [parcel_objective] to hear [parcel_objective] out.</customLetterText>
 				</li>
-				<li Class="QuestNode_VisitColony">
-					<pawns>$parcel</pawns>
-					<faction>$militia</faction>
-					<durationTicks>60000</durationTicks>
+				<!-- shes still in the pod when this fires, no map yet so vanilla crashes making the lord -->
+				<li Class="QuestNode_Delay">
+					<delayTicks>600</delayTicks>
+					<node Class="QuestNode_VisitColony">
+						<pawns>$parcel</pawns>
+						<faction>$militia</faction>
+						<durationTicks>60000</durationTicks>
+					</node>
 				</li>
 				<li Class="QuestNode_ExtraFaction">
 					<faction>$militia</faction>
