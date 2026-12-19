@@ -47,31 +47,31 @@
 					<label>left claw</label>
 					<labelNoLocation>claw</labelNoLocation>
 					<capacities><li>Scratch</li></capacities>
-					<power>11</power>
+					<power>15</power>
 					<cooldownTime>1.8</cooldownTime>
 					<linkedBodyPartsGroup>LeftHand</linkedBodyPartsGroup>
 					<armorPenetrationSharp>0.35</armorPenetrationSharp>
-					<armorPenetrationBlunt>0.8</armorPenetrationBlunt>
+					<armorPenetrationBlunt>1.6</armorPenetrationBlunt>
 				</li>
 				<li Class="CombatExtended.ToolCE">
 					<label>right claw</label>
 					<labelNoLocation>claw</labelNoLocation>
 					<capacities><li>Scratch</li></capacities>
-					<power>11</power>
+					<power>15</power>
 					<cooldownTime>1.8</cooldownTime>
 					<linkedBodyPartsGroup>RightHand</linkedBodyPartsGroup>
 					<armorPenetrationSharp>0.35</armorPenetrationSharp>
-					<armorPenetrationBlunt>0.8</armorPenetrationBlunt>
+					<armorPenetrationBlunt>1.6</armorPenetrationBlunt>
 				</li>
 				<li Class="CombatExtended.ToolCE">
 					<label>mandibles</label>
 					<capacities><li>Bite</li></capacities>
-					<power>12</power>
+					<power>16</power>
 					<cooldownTime>2.2</cooldownTime>
 					<linkedBodyPartsGroup>Teeth</linkedBodyPartsGroup>
 					<chanceFactor>0.5</chanceFactor>
-					<armorPenetrationSharp>0.4</armorPenetrationSharp>
-					<armorPenetrationBlunt>1</armorPenetrationBlunt>
+					<armorPenetrationSharp>1.5</armorPenetrationSharp>
+					<armorPenetrationBlunt>1.5</armorPenetrationBlunt>
 				</li>
 			</tools>
 		</value>
@@ -85,31 +85,31 @@
 					<label>left claw</label>
 					<labelNoLocation>claw</labelNoLocation>
 					<capacities><li>Scratch</li></capacities>
-					<power>14</power>
+					<power>20</power>
 					<cooldownTime>1.8</cooldownTime>
 					<linkedBodyPartsGroup>LeftHand</linkedBodyPartsGroup>
 					<armorPenetrationSharp>1.5</armorPenetrationSharp>
-					<armorPenetrationBlunt>2</armorPenetrationBlunt>
+					<armorPenetrationBlunt>4</armorPenetrationBlunt>
 				</li>
 				<li Class="CombatExtended.ToolCE">
 					<label>right claw</label>
 					<labelNoLocation>claw</labelNoLocation>
 					<capacities><li>Scratch</li></capacities>
-					<power>14</power>
+					<power>20</power>
 					<cooldownTime>1.8</cooldownTime>
 					<linkedBodyPartsGroup>RightHand</linkedBodyPartsGroup>
 					<armorPenetrationSharp>1.5</armorPenetrationSharp>
-					<armorPenetrationBlunt>2</armorPenetrationBlunt>
+					<armorPenetrationBlunt>4</armorPenetrationBlunt>
 				</li>
 				<li Class="CombatExtended.ToolCE">
 					<label>mandibles</label>
 					<capacities><li>Bite</li></capacities>
-					<power>18</power>
+					<power>24</power>
 					<cooldownTime>2.2</cooldownTime>
 					<linkedBodyPartsGroup>Teeth</linkedBodyPartsGroup>
 					<chanceFactor>0.5</chanceFactor>
 					<armorPenetrationSharp>3</armorPenetrationSharp>
-					<armorPenetrationBlunt>4</armorPenetrationBlunt>
+					<armorPenetrationBlunt>6</armorPenetrationBlunt>
 				</li>
 			</tools>
 		</value>
