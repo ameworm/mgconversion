@@ -33,6 +33,24 @@ namespace MGConversion
         }
     }
 
+    // vanilla hides needs on any non player insect, bug girls arent bugs bugs
+    [HarmonyPatch(typeof(ITab_Pawn_Needs), "IsVisible", MethodType.Getter)]
+    public static class Patch_BugGirlNeedsTab
+    {
+        static void Postfix(ITab_Pawn_Needs __instance, ref bool __result)
+        {
+            if (__result)
+                return;
+            Pawn p = Traverse.Create(__instance).Property("SelPawn").GetValue<Pawn>();
+            if (p == null || !p.RaceProps.Humanlike || !p.RaceProps.Insect || p.needs == null)
+                return;
+            CompHoldingPlatformTarget held = p.TryGetComp<CompHoldingPlatformTarget>();
+            if (held != null && held.CurrentlyHeldOnPlatform)
+                return;
+            __result = p.needs.AllNeeds.Count > 0;
+        }
+    }
+
     public class CompGrowIntoPawn : ThingComp
     {
         int ticksLeft = -1;
