@@ -1,0 +1,126 @@
+# one section per faction. starts with == and the faction name, same as in factions.txt
+# blank line = new paragraph. these started as the in-game descriptions
+
+== silk syndicate
+Arachne weavers who turned spinning silk into an empire. They make the best cloth on the planet, hyperweave and devilstrand included, and they dress everyone who matters. The lunar court's robes are theirs. So is half of what the harpies carry.
+
+They're rich, polite and very good at contracts. Their shops are staffed by porcelain servants they buy from the slavers, which is why the free porcelain militia would love to burn every one of those shops down.
+
+Never sign anything an arachne hands you without reading it. All of it.
+
+== lunar court
+Moon rabbits from a moon a long way from here. They figured out space travel long before humans did, and they've lived in orbit ever since. At some point they decided that made them responsible for keeping the peace on the surface. Nobody asked them to.
+
+Their peacekeepers drop in wearing pale blue, take a lot of notes and very rarely shoot anyone. Everything is always "under review". Everything can also be made to go away, if you know who to talk to and what she likes.
+
+They think the feral cats are noble savages who need protecting. The cats would like a word.
+
+They complain about the gravity the whole time.
+
+== sea folk
+Oceana, scyllas and giant isopods living together. They were in the oceans long before anyone else landed, and when the humans showed up and built on the dry bits, the sea folk barely noticed. They're quietly the oldest civilisation on the planet.
+
+The oceana do the talking, trading and singing, the scyllas make stuff, and the isopods come up from the deep to guard the place. They've done it that way for so long it's just tradition. They're friendly to pretty much everyone and look out for each other.
+
+Oceana can't fight, so if you end up fighting the sea folk it'll mostly be the isopods. Good luck, they're tanky.
+
+== cow girl ranchers
+A big union of cow girl ranches. They raise herds, grow crops, feed half the region and trade with anyone who treats them fair. Slow to anger, slower to forget.
+
+They can't shoot, but good luck putting down a ranch full of very sturdy cow girls.
+
+== coven
+A coven of witches, run like an army. Nobody's born a witch. Something on the other side is leaking through, and the spark is where it touches a girl. The coven finds her, and after a few nights of strange dreams she wakes up able to do things nobody else can. Then someone hands her a hat, a cape and a rifle.
+
+The coven is fighting a war nobody else sees, keeping whatever's on the other side from getting out. That's why they draft every spark they can find, and why some tours of duty end with a letter home. Hiding a spark from them counts as treason.
+
+They started out protecting witches from everyone who wanted them for something. The Iron Collar wants the spark for its soldiers, and the coven would rather die than let that happen.
+
+== frostfur clans
+Arctic foxes and snow hares living together way up north where it's too cold for anyone else. The foxes hunt and herd, the hares farm and sew, and between them they make the best fur clothes on the planet.
+
+Nobody gets how foxes and hares ended up as family, the hares least of all. They're friendly enough and love to trade, but they don't come south much.
+
+== feral cat tribe
+A wild catgirl tribe that never bothered with clothes and thinks you're weird for wearing them. They hunt, nap in the sun and fight anyone who gets too close to their territory.
+
+They're not from here. Nobody knows how they got to the rim, and the cats don't seem to care. They stick to warm places.
+
+The lunar court keeps trying to protect them. They hate it.
+
+== dune tribe
+The dune tribe believe every desert on the rim belongs to them. Not by conquest, by inheritance. Their families have been passing the sand down for longer than anyone can count, and anyone else living on it is a squatter, no matter how long they've been there.
+
+The salamanders do most of the burning and the fennecs do most of the shooting. Settle in their deserts and expect a claim notice.
+
+== gargoyle wardens
+Gargoyles were carved to guard old places, and they never stopped. Whoever made them was here before the sea folk and left nothing behind except ruins and gargoyles. Every ruin, tomb and crumbling wall on the rim is under their protection, whether anyone asked or not. They can't read the inscriptions and they don't know who built any of it. That doesn't matter. Guarding it was the last thing they were told to do.
+
+Gargoyles can't have kids, so the old ones carve new ones. That's why they love sculptures so much. To a gargoyle, your statues are family photos.
+
+They'll trade with you, and they pay well for sculptures. Tear down anything ancient though, and expect a visit from a restoration crew.
+
+== keening
+An old order of banshees. Every one of them is bound to some bloodline out there, and they keep track of all of them: the sea folk, the frostfur clans, the dune tribes, probably yours too. When someone in her family is about to die, a banshee hears it and shows up in black to stop it.
+
+They don't build much and they don't trade much. Most people only ever meet one when everything's on fire. The free porcelain asked once if anyone keens for them. That's a sore subject.
+
+== headless herald
+A guild of dullahan couriers who carry mail, cargo and the only newspaper on the rim. Their riders are slow, but they always arrive, and so does the paper.
+
+They report on everyone and side with no one. Mostly. The harpy post is faster and much bigger, and the Herald will happily remind you how often a harpy parcel turns up late.
+
+== harpy post
+Harpy couriers. If something needs to get somewhere, a harpy takes it: letters, parcels, the Keening's notes, lunar court orders, whatever the free porcelain are smuggling this week. They don't take sides and they swear they never read the mail.
+
+Nobody believes that last part. Harpies know everyone's business, and if you're nice to them they might even tell you some of it.
+
+They've got good gear, since a courier that gets robbed doesn't stay in business long. The Headless Herald is tiny next to them, and the harpies know it.
+
+== porcelain militia
+A militia of runaway porcelain who broke their conditioning and got away from their owners. Most of them are soldier models, and they're well armed.
+
+They'll trade with anyone who treats them like people. They really, really hate slavers.
+
+== iron collar
+A dog girl army. The Collar breeds its own soldiers: tough, good with a rifle and very obedient. Not perfect, but close enough. Officially they answer to nobody but their own commanders. Somebody above the commanders runs the whole program, and nobody knows who.
+
+They drill every morning, keep their guns clean and their ranks tidy, and do whatever the brass decides is good for the Collar. Sometimes that's trade. Sometimes it's taking your stuff. Lately the brass want the witches' spark for their soldiers.
+
+They buy and sell slaves like anything else, and they don't see what the fuss is about. Deserters are treated as defects.
+
+== wolfkin pirates
+A tight pack of wolfkin pirates. They don't deal with outsiders, and they'll sic their animals on anyone who disrespects them, or anyone with stuff worth taking.
+
+They're all over the place these days.
+
+== goblin union
+A loose union of goblin towns. Goblins have lived in the tunnels for as long as anyone remembers. Somebody dropped them here to mine a long, long time ago, but everyone has forgotten, goblins included. Every newcomer since has tried to hire them for the dirty work, so they unionised.
+
+They'll be friends with you, even if you're one of the tall folk, but they're also happy to throw a bomb at you or eat you if it suits them. Be nice and they'll help you out. Cross them and you'll hear a lot of cackling.
+
+The big ones in charge are hobgoblins, half goblin and half oni. Even the goblins are scared of them.
+
+== slime salvagers
+Slime gangs that follow the fighting around the rim. Slimes aren't from anywhere in particular. They're about the simplest life there is, and they've turned up on planet after planet all on their own, so these ones come from all over.
+
+They don't build or farm, and they don't even raid that much. They wait for someone else to do the shooting, then show up and take whatever nobody's using anymore.
+
+Their gear is whatever the last losers dropped. Sometimes that's yours.
+
+== high court
+A spacer court staffed entirely by angel girls. Nobody knows who put them in charge, including them. They keep a record of everything every colony on the rim does, and they take the paperwork very seriously.
+
+They don't hate you. They're just keeping score.
+
+== red vigil
+Vampire hunters. About half of them are dhampirs, the kids vampires leave behind, and the rest are humans who lost someone to a vampire and decided to do something about it.
+
+They go wherever there's a vampire and they don't really take no for an answer. They get along fine with the Keening, since they're both in the business of keeping people alive. They just don't agree on how.
+
+If you've got a vampire living with you, expect a visit.
+
+== vampire nest
+Vampires who stopped pretending. They live in hidden nests with a crowd of thralls who do whatever they're told, and they take what they want from whoever lives nearby, blood included.
+
+The Red Vigil hunts them.

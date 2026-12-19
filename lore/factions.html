@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Who feels what on the rim</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; }
+  body {
+    font-family: "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+    color: #3b2f20;
+    background: radial-gradient(ellipse at 45% 40%, #f3e8cf 0%, #e7d5ad 55%, #cdb07c 100%);
+  }
+  #map { position: absolute; inset: 0; width: 100%; height: 100%; cursor: grab; }
+  #map.dragging { cursor: grabbing; }
+  .grain { pointer-events: none; }
+  .link { fill: none; stroke-linecap: round; transition: opacity .2s; }
+  .link.dislike { stroke-dasharray: 10 8; }
+  .link.hate { stroke-dasharray: 2 9; }
+  .link-hit { fill: none; stroke: transparent; stroke-width: 16; cursor: help; }
+  .node { cursor: pointer; transition: opacity .2s; }
+  .node text {
+    font-size: 15px; font-weight: bold; text-anchor: middle;
+    paint-order: stroke; stroke: #efe2c4; stroke-width: 5px; stroke-linejoin: round;
+  }
+  .node.lonely circle.body { opacity: .45; }
+  .node.lonely text { fill: #8f7d62; font-weight: normal; font-style: italic; }
+  .faded { opacity: .12; }
+  #card {
+    position: absolute; top: 24px; right: 24px; width: 320px; max-height: calc(100% - 48px); overflow: auto;
+    background: rgba(250, 242, 222, .92); border: 2px solid #8b7350; border-radius: 6px;
+    box-shadow: 0 4px 18px rgba(60, 40, 10, .25); padding: 18px 20px;
+  }
+  #card h1 { margin: 0 0 6px; font-size: 24px; display: flex; align-items: center; gap: 10px; }
+  #card h2 { margin: 16px 0 6px; font-size: 14px; text-transform: uppercase; letter-spacing: .08em; color: #7a6548; }
+  #card p { margin: 6px 0; line-height: 1.35; }
+  #card .dot { width: 16px; height: 16px; border-radius: 50%; border: 2px solid #3b2f20; flex: none; }
+  #card .rel { margin: 8px 0; }
+  #card .rel b { font-size: 15px; }
+  #card .why { display: block; font-style: italic; color: #6b5a42; font-size: 14px; margin-top: 2px; }
+  #card .hint { color: #7a6548; font-style: italic; }
+  .feel { font-weight: bold; }
+  #legend {
+    position: absolute; left: 24px; bottom: 20px; background: rgba(250, 242, 222, .85);
+    border: 1px solid #b59c72; border-radius: 6px; padding: 10px 14px; font-size: 14px;
+  }
+  #legend div { display: flex; align-items: center; gap: 10px; margin: 3px 0; }
+  #card .about { margin: 10px 0 4px; font-size: 15px; line-height: 1.4; }
+  #card .about p { margin: 0 0 8px; }
+  #nav { position: absolute; top: 24px; left: 24px; display: flex; gap: 6px; z-index: 5; }
+  #nav button {
+    font: inherit; font-size: 16px; font-weight: bold; color: #3b2f20; cursor: pointer;
+    background: rgba(250, 242, 222, .85); border: 2px solid #b59c72; border-radius: 6px; padding: 6px 16px;
+  }
+  #nav button.on { background: #3b2f20; color: #f3e8cf; border-color: #3b2f20; }
+  #list { position: absolute; inset: 0; overflow: auto; display: none; padding: 80px 40px 40px; box-sizing: border-box; }
+  #list .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 20px; max-width: 1500px; margin: 0 auto; }
+  #list .entry {
+    background: rgba(250, 242, 222, .9); border: 2px solid #b59c72; border-radius: 6px; padding: 16px 20px;
+    border-top: 8px solid var(--c);
+  }
+  #list h3 { margin: 0 0 8px; font-size: 21px; cursor: pointer; }
+  #list h3:hover { text-decoration: underline; }
+  #list .entry p { margin: 0 0 8px; line-height: 1.4; font-size: 15px; }
+  #list .feels { margin-top: 10px; padding-top: 8px; border-top: 1px dashed #b59c72; font-size: 14px; }
+  #list .feels div { margin: 3px 0; }
+  #list .none { color: #8f7d62; font-style: italic; }
+  #tip {
+    position: absolute; pointer-events: none; display: none; max-width: 280px;
+    background: #3b2f20; color: #f3e8cf; padding: 8px 11px; border-radius: 5px; font-size: 14px; line-height: 1.3;
+  }
+</style>
+</head>
+<body>
+<svg id="map">
+  <defs>
+    <filter id="wobble">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="4"/>
+      <feDisplacementMap in="SourceGraphic" scale="4"/>
+    </filter>
+    <filter id="paper" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" seed="9"/>
+      <feColorMatrix values="0 0 0 0 0.35  0 0 0 0 0.25  0 0 0 0 0.1  0 0 0 0.09 0"/>
+    </filter>
+  </defs>
+  <rect class="grain" width="100%" height="100%" filter="url(#paper)"/>
+  <g id="world">
+    <g id="links" filter="url(#wobble)"></g>
+    <g id="hits"></g>
+    <g id="nodes"></g>
+  </g>
+</svg>
+<div id="nav"><button id="tab-map" class="on">Map</button><button id="tab-list">Factions</button></div>
+<div id="list"><div class="grid"></div></div>
+<div id="card"></div>
+<div id="legend"></div>
+<div id="tip"></div>
+<script>
+const DATA = {"nodes": [{"name": "silk syndicate", "color": "#8c338c", "about": ["Arachne weavers who turned spinning silk into an empire. They make the best cloth on the planet, hyperweave and devilstrand included, and they dress everyone who matters. The lunar court's robes are theirs. So is half of what the harpies carry.", "They're rich, polite and very good at contracts. Their shops are staffed by porcelain servants they buy from the slavers, which is why the free porcelain militia would love to burn every one of those shops down.", "Never sign anything an arachne hands you without reading it. All of it."]}, {"name": "lunar court", "color": "#9cc3e6", "about": ["Moon rabbits from a moon a long way from here. They figured out space travel long before humans did, and they've lived in orbit ever since. At some point they decided that made them responsible for keeping the peace on the surface. Nobody asked them to.", "Their peacekeepers drop in wearing pale blue, take a lot of notes and very rarely shoot anyone. Everything is always \"under review\". Everything can also be made to go away, if you know who to talk to and what she likes.", "They think the feral cats are noble savages who need protecting. The cats would like a word.", "They complain about the gravity the whole time."]}, {"name": "sea folk", "color": "#3373b3", "about": ["Oceana, scyllas and giant isopods living together. They were in the oceans long before anyone else landed, and when the humans showed up and built on the dry bits, the sea folk barely noticed. They're quietly the oldest civilisation on the planet.", "The oceana do the talking, trading and singing, the scyllas make stuff, and the isopods come up from the deep to guard the place. They've done it that way for so long it's just tradition. They're friendly to pretty much everyone and look out for each other.", "Oceana can't fight, so if you end up fighting the sea folk it'll mostly be the isopods. Good luck, they're tanky."]}, {"name": "cow girl ranchers", "color": "#8c5933", "about": ["A big union of cow girl ranches. They raise herds, grow crops, feed half the region and trade with anyone who treats them fair. Slow to anger, slower to forget.", "They can't shoot, but good luck putting down a ranch full of very sturdy cow girls."]}, {"name": "coven", "color": "#4d265c", "about": ["A coven of witches, run like an army. Nobody's born a witch. Something on the other side is leaking through, and the spark is where it touches a girl. The coven finds her, and after a few nights of strange dreams she wakes up able to do things nobody else can. Then someone hands her a hat, a cape and a rifle.", "The coven is fighting a war nobody else sees, keeping whatever's on the other side from getting out. That's why they draft every spark they can find, and why some tours of duty end with a letter home. Hiding a spark from them counts as treason.", "They started out protecting witches from everyone who wanted them for something. The Iron Collar wants the spark for its soldiers, and the coven would rather die than let that happen."]}, {"name": "frostfur clans", "color": "#8ca6c7", "about": ["Arctic foxes and snow hares living together way up north where it's too cold for anyone else. The foxes hunt and herd, the hares farm and sew, and between them they make the best fur clothes on the planet.", "Nobody gets how foxes and hares ended up as family, the hares least of all. They're friendly enough and love to trade, but they don't come south much."]}, {"name": "feral cat tribe", "color": "#f29940", "about": ["A wild catgirl tribe that never bothered with clothes and thinks you're weird for wearing them. They hunt, nap in the sun and fight anyone who gets too close to their territory.", "They're not from here. Nobody knows how they got to the rim, and the cats don't seem to care. They stick to warm places.", "The lunar court keeps trying to protect them. They hate it."]}, {"name": "dune tribe", "color": "#c9a55c", "about": ["The dune tribe believe every desert on the rim belongs to them. Not by conquest, by inheritance. Their families have been passing the sand down for longer than anyone can count, and anyone else living on it is a squatter, no matter how long they've been there.", "The salamanders do most of the burning and the fennecs do most of the shooting. Settle in their deserts and expect a claim notice."]}, {"name": "gargoyle wardens", "color": "#8a8a86", "about": ["Gargoyles were carved to guard old places, and they never stopped. Whoever made them was here before the sea folk and left nothing behind except ruins and gargoyles. Every ruin, tomb and crumbling wall on the rim is under their protection, whether anyone asked or not. They can't read the inscriptions and they don't know who built any of it. That doesn't matter. Guarding it was the last thing they were told to do.", "Gargoyles can't have kids, so the old ones carve new ones. That's why they love sculptures so much. To a gargoyle, your statues are family photos.", "They'll trade with you, and they pay well for sculptures. Tear down anything ancient though, and expect a visit from a restoration crew."]}, {"name": "keening", "color": "#26262e", "about": ["An old order of banshees. Every one of them is bound to some bloodline out there, and they keep track of all of them: the sea folk, the frostfur clans, the dune tribes, probably yours too. When someone in her family is about to die, a banshee hears it and shows up in black to stop it.", "They don't build much and they don't trade much. Most people only ever meet one when everything's on fire. The free porcelain asked once if anyone keens for them. That's a sore subject."]}, {"name": "headless herald", "color": "#4d7366", "about": ["A guild of dullahan couriers who carry mail, cargo and the only newspaper on the rim. Their riders are slow, but they always arrive, and so does the paper.", "They report on everyone and side with no one. Mostly. The harpy post is faster and much bigger, and the Herald will happily remind you how often a harpy parcel turns up late."]}, {"name": "harpy post", "color": "#d9a640", "about": ["Harpy couriers. If something needs to get somewhere, a harpy takes it: letters, parcels, the Keening's notes, lunar court orders, whatever the free porcelain are smuggling this week. They don't take sides and they swear they never read the mail.", "Nobody believes that last part. Harpies know everyone's business, and if you're nice to them they might even tell you some of it.", "They've got good gear, since a courier that gets robbed doesn't stay in business long. The Headless Herald is tiny next to them, and the harpies know it."]}, {"name": "porcelain militia", "color": "#d98ca6", "about": ["A militia of runaway porcelain who broke their conditioning and got away from their owners. Most of them are soldier models, and they're well armed.", "They'll trade with anyone who treats them like people. They really, really hate slavers."]}, {"name": "iron collar", "color": "#444a2c", "about": ["A dog girl army. The Collar breeds its own soldiers: tough, good with a rifle and very obedient. Not perfect, but close enough. Officially they answer to nobody but their own commanders. Somebody above the commanders runs the whole program, and nobody knows who.", "They drill every morning, keep their guns clean and their ranks tidy, and do whatever the brass decides is good for the Collar. Sometimes that's trade. Sometimes it's taking your stuff. Lately the brass want the witches' spark for their soldiers.", "They buy and sell slaves like anything else, and they don't see what the fuss is about. Deserters are treated as defects."]}, {"name": "wolfkin pirates", "color": "#6b6f78", "about": ["A tight pack of wolfkin pirates. They don't deal with outsiders, and they'll sic their animals on anyone who disrespects them, or anyone with stuff worth taking.", "They're all over the place these days."]}, {"name": "goblin union", "color": "#5f8a3a", "about": ["A loose union of goblin towns. Goblins have lived in the tunnels for as long as anyone remembers. Somebody dropped them here to mine a long, long time ago, but everyone has forgotten, goblins included. Every newcomer since has tried to hire them for the dirty work, so they unionised.", "They'll be friends with you, even if you're one of the tall folk, but they're also happy to throw a bomb at you or eat you if it suits them. Be nice and they'll help you out. Cross them and you'll hear a lot of cackling.", "The big ones in charge are hobgoblins, half goblin and half oni. Even the goblins are scared of them."]}, {"name": "slime salvagers", "color": "#3fa89a", "about": ["Slime gangs that follow the fighting around the rim. Slimes aren't from anywhere in particular. They're about the simplest life there is, and they've turned up on planet after planet all on their own, so these ones come from all over.", "They don't build or farm, and they don't even raid that much. They wait for someone else to do the shooting, then show up and take whatever nobody's using anymore.", "Their gear is whatever the last losers dropped. Sometimes that's yours."]}, {"name": "high court", "color": "#d9b75a", "about": ["A spacer court staffed entirely by angel girls. Nobody knows who put them in charge, including them. They keep a record of everything every colony on the rim does, and they take the paperwork very seriously.", "They don't hate you. They're just keeping score."]}, {"name": "red vigil", "color": "#8c141a", "about": ["Vampire hunters. About half of them are dhampirs, the kids vampires leave behind, and the rest are humans who lost someone to a vampire and decided to do something about it.", "They go wherever there's a vampire and they don't really take no for an answer. They get along fine with the Keening, since they're both in the business of keeping people alive. They just don't agree on how.", "If you've got a vampire living with you, expect a visit."]}, {"name": "vampire nest", "color": "#59051a", "about": ["Vampires who stopped pretending. They live in hidden nests with a crowd of thralls who do whatever they're told, and they take what they want from whoever lives nearby, blood included.", "The Red Vigil hunts them."]}], "links": [{"a": "porcelain militia", "b": "silk syndicate", "feel": "hate", "why": "the syndicate staffs its shops with bought porcelain"}, {"a": "silk syndicate", "b": "porcelain militia", "feel": "dislike", "why": "they keep torching the shops"}, {"a": "silk syndicate", "b": "lunar court", "feel": "love", "why": "best customer, the court wears nothing else"}, {"a": "lunar court", "b": "silk syndicate", "feel": "like", "why": "the robes are very nice"}, {"a": "harpy post", "b": "silk syndicate", "feel": "like", "why": "carries all their orders, steady work"}, {"a": "harpy post", "b": "porcelain militia", "feel": "like", "why": "quietly mails runaways to them in parcels"}, {"a": "porcelain militia", "b": "iron collar", "feel": "hate", "why": "the collar deals in slaves"}, {"a": "red vigil", "b": "vampire nest", "feel": "hate", "why": "hunting them is the whole point"}, {"a": "vampire nest", "b": "red vigil", "feel": "hate", "why": "they keep clearing out the nests"}, {"a": "lunar court", "b": "sea folk", "feel": "like", "why": "trade pact"}, {"a": "sea folk", "b": "lunar court", "feel": "like", "why": "trade pact"}, {"a": "cow girl ranchers", "b": "coven", "feel": "dislike", "why": "young ranchers are often the target of drafts"}, {"a": "harpy post", "b": "headless herald", "feel": "dislike", "why": "sees them as competition, though the harpies are much bigger and they know it"}, {"a": "headless herald", "b": "harpy post", "feel": "dislike", "why": "sees them for the flawed service they are, only used for their ubiquity and claims of fast delivery"}, {"a": "iron collar", "b": "coven", "feel": "dislike", "why": "the collar sees them as a threat, and something to be desired. they want to learn more about the spark to give it to their own soldiers"}, {"a": "coven", "b": "iron collar", "feel": "hate", "why": "the coven sees themselves as a form of protection to witches against the collar's grubby war criminal hands"}, {"a": "lunar court", "b": "feral cat tribe", "feel": "like", "why": "sees them as noble savages who need protecting, whether they want it or not"}, {"a": "feral cat tribe", "b": "lunar court", "feel": "hate", "why": "nobody asked to be protected, least of all by rabbits"}]};
+const FEELS = {
+  love:    { color: "#b8325e", width: 5,   pull: 2 },
+  like:    { color: "#5d8a3c", width: 3.5, pull: 1 },
+  meh:     { color: "#9a8a70", width: 2.5, pull: 0 },
+  dislike: { color: "#c07020", width: 3,   pull: -1 },
+  hate:    { color: "#7d1414", width: 5,   pull: -2 },
+};
+const NS = "http://www.w3.org/2000/svg";
+const R = 24;
+const svg = document.getElementById("map");
+const card = document.getElementById("card");
+const tip = document.getElementById("tip");
+
+const byName = {};
+DATA.nodes.forEach((n, i) => {
+  const a = 2 * Math.PI * i / DATA.nodes.length;
+  n.x = Math.cos(a) * 320; n.y = Math.sin(a) * 320; n.vx = 0; n.vy = 0;
+  byName[n.name] = n;
+});
+const linked = new Set();
+DATA.links.forEach(l => { linked.add(l.a); linked.add(l.b); });
+
+const pairs = {};
+DATA.links.forEach(l => {
+  const key = [l.a, l.b].sort().join("|");
+  pairs[key] = (pairs[key] || 0) + FEELS[l.feel].pull;
+});
+const springs = Object.entries(pairs).map(([k, s]) => {
+  const [a, b] = k.split("|");
+  return { a: byName[a], b: byName[b], rest: s > 0 ? 170 - 25 * Math.min(s, 4) : s < 0 ? 420 + 40 * Math.min(-s, 4) : 280 };
+});
+
+function tick(alpha) {
+  const ns = DATA.nodes;
+  for (let i = 0; i < ns.length; i++) for (let j = i + 1; j < ns.length; j++) {
+    const a = ns[i], b = ns[j];
+    let dx = b.x - a.x, dy = b.y - a.y, d2 = dx * dx + dy * dy || 1, d = Math.sqrt(d2);
+    const f = 14000 / d2 * alpha;
+    a.vx -= dx / d * f; a.vy -= dy / d * f; b.vx += dx / d * f; b.vy += dy / d * f;
+  }
+  springs.forEach(s => {
+    const dx = s.b.x - s.a.x, dy = s.b.y - s.a.y, d = Math.hypot(dx, dy) || 1;
+    const f = (d - s.rest) * 0.03 * alpha;
+    s.a.vx += dx / d * f; s.a.vy += dy / d * f; s.b.vx -= dx / d * f; s.b.vy -= dy / d * f;
+  });
+  ns.forEach(n => {
+    const g = linked.has(n.name) ? 0.012 : 0.004;
+    n.vx -= n.x * g * alpha; n.vy -= n.y * g * alpha;
+    if (n === dragging) { n.vx = n.vy = 0; return; }
+    n.vx *= 0.82; n.vy *= 0.82; n.x += n.vx; n.y += n.vy;
+  });
+}
+
+let dragging = null;
+for (let i = 0; i < 900; i++) tick(1 - i / 1000);
+
+function el(tag, attrs, parent) {
+  const e = document.createElementNS(NS, tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  if (parent) parent.appendChild(e);
+  return e;
+}
+
+const defs = svg.querySelector("defs");
+for (const f in FEELS) {
+  const m = el("marker", { id: "arrow-" + f, viewBox: "0 0 10 10", refX: 8, refY: 5, markerWidth: 5, markerHeight: 5, orient: "auto-start-reverse", markerUnits: "strokeWidth" }, defs);
+  el("path", { d: "M0,0 L10,5 L0,10 z", fill: FEELS[f].color }, m);
+}
+
+const gLinks = document.getElementById("links"), gHits = document.getElementById("hits"), gNodes = document.getElementById("nodes");
+DATA.links.forEach(l => {
+  const f = FEELS[l.feel];
+  l.path = el("path", { class: "link " + l.feel, stroke: f.color, "stroke-width": Math.max(f.width / 1.6, 2), "marker-end": `url(#arrow-${l.feel})` }, gLinks);
+  l.hit = el("path", { class: "link-hit" }, gHits);
+  l.hit.addEventListener("mousemove", e => {
+    tip.style.display = "block";
+    tip.style.left = e.clientX + 14 + "px"; tip.style.top = e.clientY + 14 + "px";
+    tip.innerHTML = `<b>${l.a}</b> ${word(l.feel)} <b>${l.b}</b>` + (l.why ? `<br><i>${l.why}</i>` : "");
+  });
+  l.hit.addEventListener("mouseleave", () => tip.style.display = "none");
+});
+
+DATA.nodes.forEach(n => {
+  const g = el("g", { class: "node" + (linked.has(n.name) ? "" : " lonely") }, gNodes);
+  el("circle", { r: R + 5, fill: "none", stroke: n.color, "stroke-width": 2, opacity: .5 }, g);
+  el("circle", { class: "body", r: R, fill: n.color, stroke: "#3b2f20", "stroke-width": 2.5 }, g);
+  const words = n.name.split(" "), mid = Math.ceil(words.length / 2);
+  const t = el("text", { y: R + 22 }, g);
+  [words.slice(0, mid).join(" "), words.slice(mid).join(" ")].filter(Boolean).forEach((s, i) => {
+    const ts = el("tspan", { x: 0, dy: i ? 17 : 0 }, t); ts.textContent = s;
+  });
+  n.g = g;
+  g.addEventListener("mouseenter", () => { if (!locked) focus(n); });
+  g.addEventListener("mouseleave", () => { if (!locked) focus(null); });
+  g.addEventListener("pointerdown", e => { e.stopPropagation(); startDrag(n, e); });
+});
+
+function curve(a, b) {
+  const dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy) || 1;
+  const cx = (a.x + b.x) / 2 - dy / d * d * 0.14, cy = (a.y + b.y) / 2 + dx / d * d * 0.14;
+  const trim = (p, q, r) => { const ex = q.x - p.x, ey = q.y - p.y, el = Math.hypot(ex, ey) || 1; return [p.x + ex / el * r, p.y + ey / el * r]; };
+  const [sx, sy] = trim(a, { x: cx, y: cy }, R + 6), [tx, ty] = trim(b, { x: cx, y: cy }, R + 9);
+  return `M${sx},${sy} Q${cx},${cy} ${tx},${ty}`;
+}
+
+function draw() {
+  DATA.links.forEach(l => { const d = curve(byName[l.a], byName[l.b]); l.path.setAttribute("d", d); l.hit.setAttribute("d", d); });
+  DATA.nodes.forEach(n => n.g.setAttribute("transform", `translate(${n.x},${n.y})`));
+}
+
+let view;
+function fit() {
+  const xs = DATA.nodes.map(n => n.x), ys = DATA.nodes.map(n => n.y);
+  const pad = 110;
+  const minX = Math.min(...xs) - pad, maxX = Math.max(...xs) + pad, minY = Math.min(...ys) - pad, maxY = Math.max(...ys) + pad + 30;
+  const w = window.innerWidth - 370, h = window.innerHeight;
+  const s = Math.min(w / (maxX - minX), h / (maxY - minY), 1.6);
+  view = { s, x: w / 2 - (minX + maxX) / 2 * s, y: h / 2 - (minY + maxY) / 2 * s };
+  apply();
+}
+function apply() { document.getElementById("world").setAttribute("transform", `translate(${view.x},${view.y}) scale(${view.s})`); }
+
+function esc(t) { return t.replace(/&/g, "&amp;").replace(/</g, "&lt;"); }
+function about(n) { return (n.about || []).map(p => `<p>${esc(p)}</p>`).join(""); }
+
+function word(f) { return `<span class="feel" style="color:${FEELS[f].color}">${{ love: "loves", like: "likes", meh: "is meh on", dislike: "dislikes", hate: "hates" }[f]}</span>`; }
+
+let locked = null;
+function focus(n) {
+  const near = new Set(n ? [n.name] : []);
+  if (n) DATA.links.forEach(l => { if (l.a === n.name) near.add(l.b); if (l.b === n.name) near.add(l.a); });
+  DATA.nodes.forEach(m => m.g.classList.toggle("faded", !!n && !near.has(m.name)));
+  DATA.links.forEach(l => l.path.classList.toggle("faded", !!n && l.a !== n.name && l.b !== n.name));
+  if (!n) return intro();
+  const out = DATA.links.filter(l => l.a === n.name), inn = DATA.links.filter(l => l.b === n.name);
+  const rel = (l, other) => `<div class="rel">${word(l.feel)} <b>${other}</b>${l.why ? `<span class="why">${l.why}</span>` : ""}</div>`;
+  card.innerHTML = `<h1><span class="dot" style="background:${n.color}"></span>${n.name}</h1>` +
+    (n.about && n.about.length ? `<div class="about">${about(n)}</div>` : "") +
+    (out.length || inn.length ? "" : `<p class="hint">Nobody has feelings about them yet. Free real estate.</p>`) +
+    (out.length ? `<h2>How they feel</h2>` + out.map(l => rel(l, l.b)).join("") : "") +
+    (inn.length ? `<h2>How others feel about them</h2>` + inn.map(l => `<div class="rel"><b>${l.a}</b> ${word(l.feel).replace("is meh on", "is meh on them").replace(/(loves|likes|dislikes|hates)</, "$1 them<")}${l.why ? `<span class="why">${l.why}</span>` : ""}</div>`).join("") : "") +
+    (locked ? `<p class="hint" style="margin-top:16px">Click empty space to let go.</p>` : "");
+}
+function intro() {
+  const lonely = DATA.nodes.filter(n => !linked.has(n.name)).length;
+  card.innerHTML = `<h1>Who feels what</h1>
+    <p>Factions that get along drift together, ones that don't push apart.</p>
+    <p class="hint">Hover a faction to see its side of things, click to keep it, drag to move it around. Hover a line for the reason.</p>
+    <p>${DATA.links.length} feelings written, ${lonely} faction${lonely === 1 ? "" : "s"} nobody has an opinion on yet.</p>`;
+}
+
+const legend = document.getElementById("legend");
+for (const f in FEELS) {
+  const row = document.createElement("div");
+  row.innerHTML = `<svg width="54" height="12"><line x1="2" y1="6" x2="52" y2="6" stroke="${FEELS[f].color}" stroke-width="${Math.max(FEELS[f].width / 1.6, 2)}" stroke-linecap="round" ${f === "dislike" ? 'stroke-dasharray="10 8"' : f === "hate" ? 'stroke-dasharray="2 9"' : ""}/></svg>${f}`;
+  legend.appendChild(row);
+}
+
+let pan = null, moved = false, heat = 0;
+function startDrag(n, e) { dragging = n; moved = false; svg.classList.add("dragging"); svg.setPointerCapture(e.pointerId); }
+svg.addEventListener("pointerdown", e => { pan = { x: e.clientX, y: e.clientY, vx: view.x, vy: view.y }; moved = false; svg.classList.add("dragging"); });
+svg.addEventListener("pointermove", e => {
+  if (dragging) {
+    moved = true;
+    dragging.x = (e.clientX - view.x) / view.s; dragging.y = (e.clientY - view.y) / view.s;
+    heat = 0.5; kick();
+  } else if (pan) {
+    if (Math.abs(e.clientX - pan.x) + Math.abs(e.clientY - pan.y) > 3) moved = true;
+    view.x = pan.vx + e.clientX - pan.x; view.y = pan.vy + e.clientY - pan.y; apply();
+  }
+});
+svg.addEventListener("pointerup", () => {
+  if (dragging && !moved) { locked = locked === dragging ? null : dragging; focus(locked || dragging); }
+  else if (pan && !moved && locked) { locked = null; focus(null); }
+  dragging = null; pan = null; svg.classList.remove("dragging");
+});
+svg.addEventListener("wheel", e => {
+  e.preventDefault();
+  const k = Math.exp(-e.deltaY * 0.0015), s = Math.min(Math.max(view.s * k, 0.3), 3);
+  view.x = e.clientX - (e.clientX - view.x) * s / view.s; view.y = e.clientY - (e.clientY - view.y) * s / view.s; view.s = s; apply();
+}, { passive: false });
+
+let running = false;
+function kick() {
+  if (running) return;
+  running = true;
+  (function loop() {
+    tick(heat); draw();
+    heat *= 0.97;
+    if (heat > 0.01 || dragging) requestAnimationFrame(loop); else running = false;
+  })();
+}
+
+const list = document.getElementById("list"), tabMap = document.getElementById("tab-map"), tabList = document.getElementById("tab-list");
+function showList(on) {
+  list.style.display = on ? "block" : "none";
+  card.style.display = legend.style.display = on ? "none" : "";
+  svg.style.visibility = on ? "hidden" : "";
+  tabList.classList.toggle("on", on); tabMap.classList.toggle("on", !on);
+}
+tabMap.onclick = () => showList(false);
+tabList.onclick = () => showList(true);
+list.querySelector(".grid").innerHTML = DATA.nodes.map((n, i) => {
+  const out = DATA.links.filter(l => l.a === n.name);
+  return `<div class="entry" style="--c:${n.color}">
+    <h3 data-i="${i}">${n.name}</h3>
+    ${about(n) || `<p class="none">No blurb yet.</p>`}
+    <div class="feels">${out.length ? out.map(l => `<div>${word(l.feel)} <b>${l.b}</b></div>`).join("") : `<span class="none">No feelings written yet.</span>`}</div>
+  </div>`;
+}).join("");
+list.querySelectorAll("h3").forEach(h => h.onclick = () => {
+  showList(false);
+  locked = DATA.nodes[+h.dataset.i]; focus(locked);
+});
+
+draw(); fit(); intro();
+window.addEventListener("resize", fit);
+</script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+# who > who: feeling | why
+# feelings: love, like, meh, dislike, hate
+# every faction goes in this list, the = bit is its colour on the map
+
+factions:
+silk syndicate = #8c338c
+lunar court = #9cc3e6
+sea folk = #3373b3
+cow girl ranchers = #8c5933
+coven = #4d265c
+frostfur clans = #8ca6c7
+feral cat tribe = #f29940
+dune tribe = #c9a55c
+gargoyle wardens = #8a8a86
+keening = #26262e
+headless herald = #4d7366
+harpy post = #d9a640
+porcelain militia = #d98ca6
+iron collar = #444a2c
+wolfkin pirates = #6b6f78
+goblin union = #5f8a3a
+slime salvagers = #3fa89a
+high court = #d9b75a
+red vigil = #8c141a
+vampire nest = #59051a
+
+porcelain militia > silk syndicate: hate | the syndicate staffs its shops with bought porcelain
+silk syndicate > porcelain militia: dislike | they keep torching the shops
+silk syndicate > lunar court: love | best customer, the court wears nothing else
+lunar court > silk syndicate: like | the robes are very nice
+harpy post > silk syndicate: like | carries all their orders, steady work
+harpy post > porcelain militia: like | quietly mails runaways to them in parcels
+porcelain militia > iron collar: hate | the collar deals in slaves
+red vigil > vampire nest: hate | hunting them is the whole point
+vampire nest > red vigil: hate | they keep clearing out the nests
+lunar court > sea folk: like | trade pact
+sea folk > lunar court: like | trade pact
+cow girl ranchers > coven: dislike | young ranchers are often the target of drafts
+harpy post > headless herald: dislike | sees them as competition, though the harpies are much bigger and they know it
+headless herald > harpy post: dislike | sees them for the flawed service they are, only used for their ubiquity and claims of fast delivery
+iron collar > coven: dislike | the collar sees them as a threat, and something to be desired. they want to learn more about the spark to give it to their own soldiers
+coven > iron collar: hate | the coven sees themselves as a form of protection to witches against the collar's grubby war criminal hands
+lunar court > feral cat tribe: like | sees them as noble savages who need protecting, whether they want it or not
+feral cat tribe > lunar court: hate | nobody asked to be protected, least of all by rabbits

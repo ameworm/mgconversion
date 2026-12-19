@@ -27,7 +27,7 @@
 
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/FactionDef[defName="PirateYttakin"]/description</xpath>
-		<value><description>A tight pack of wolfkin pirates. They don't deal with outsiders, and they'll sic their animals on anyone who disrespects them, or anyone with stuff worth taking.\n\nThey came from the frozen planet Yttak, but they're all over the place now.</description></value>
+		<value><description>A tight pack of wolfkin pirates. They don't deal with outsiders, and they'll sic their animals on anyone who disrespects them, or anyone with stuff worth taking.\n\nThey're all over the place these days.</description></value>
 	</Operation>
 
 	<Operation Class="PatchOperationReplace">
