@@ -38,6 +38,15 @@ sea folk > lunar court: like | trade pact
 cow girl ranchers > coven: dislike | young ranchers are often the target of drafts
 harpy post > headless herald: dislike | sees them as competition, though the harpies are much bigger and they know it
 headless herald > harpy post: dislike | sees them for the flawed service they are, only used for their ubiquity and claims of fast delivery
+harpy post > iron collar: dislike | the collar keeps "inspecting" parcels at checkpoints, which is a policy violation
+iron collar > harpy post: dislike | a courier network nobody controls is a security risk, and they move coven mail
+harpy post > coven: meh | a paying customer like anyone else, the coven just sends a lot of letters to girls before the collar finds them
+harpy post > goblin union: like | fellow workers stuck following rules nobody remembers writing
+goblin union > harpy post: like | they respect a good union, and the post is basically one with wings
+harpy post > wolfkin pirates: hate | pirates rob couriers, and a robbed courier is the worst thing in the terms of service
+wolfkin pirates > harpy post: like | harpies carry nice stuff
+harpy post > high court: dislike | the angels keep auditing them, and they really don't want anyone auditing the dead letter office
+high court > harpy post: dislike | the angels can't get a straight answer on where undeliverable mail goes
 iron collar > coven: dislike | the collar sees them as a threat, and something to be desired. they want to learn more about the spark to give it to their own soldiers
 coven > iron collar: hate | the coven sees themselves as a form of protection to witches against the collar's grubby war criminal hands
 lunar court > feral cat tribe: like | sees them as noble savages who need protecting, whether they want it or not

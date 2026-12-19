@@ -228,6 +228,7 @@
 			<fleshType>Insectoid</fleshType>
 			<bloodDef>Filth_BloodInsect</bloodDef>
 			<useMeatFrom>Megaspider</useMeatFrom>
+			<baseHealthScale>1.7</baseHealthScale>
 		</race>
 		<tools Inherit="False">
 			<li>
@@ -343,6 +344,7 @@
 			<fleshType>Insectoid</fleshType>
 			<bloodDef>Filth_BloodInsect</bloodDef>
 			<useMeatFrom>Megaspider</useMeatFrom>
+			<baseHealthScale>2</baseHealthScale>
 		</race>
 		<tools Inherit="False">
 			<li>

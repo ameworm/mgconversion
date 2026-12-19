@@ -18,6 +18,8 @@ Every race got here a different way.
 - **Porcelain:** made. Bionically engineered servant and soldier girls, still built and sold. The free porcelain militia are runaways.
 - **Banshees:** nobody is born a banshee. Some women wake up as one later in life. A banshee hears when anyone in her bloodline is about to die and goes to stop it. Not the leak, it's its own thing.
 - **Vampires and dhampir:** vampires are the vanilla sanguophages, just renamed. Dhampir are their half-human kids.
+- **Harpies:** a courier species made or contracted by a big shipping company that's long dead now. Nobody told the harpies to stop, so they kept running the routes. The post is basically their nation now, and the old company terms of service are close to holy text. They quote policy numbers like scripture, and "lost in transit" is half excuse, half ritual. Deliver to anyone is policy, which is why they don't take sides.
+  - **The dead letter office:** by the old terms, mail that can't be delivered (dead recipient, raided colony, address gone) belongs to the post. So the harpies really don't read your mail, they just end up owning a lot of it. Somewhere there's a huge archive of every letter that never arrived, and it's probably the most valuable thing on the rim. Almost nobody outside the post knows it exists.
 - **Dune tribe** (salamanders, fennecs, lamias lead): they believe they have deep ancestral ties to the rim's deserts and that they're its rightful heirs. It's heritage, not religion. Whether it's actually true is still open.
 
 ## The coven

@@ -8,5 +8,9 @@
 		<li IfModActiveAll="Ludeon.RimWorld.Biotech,Ludeon.RimWorld.Odyssey">1.7/Mods/Odyssey</li>
 		<li IfModActiveAll="Ludeon.RimWorld.Biotech,Ludeon.RimWorld.Ideology">1.7/Mods/Ideology</li>
 		<li IfModActive="Ludeon.RimWorld.Anomaly">1.7/Mods/Anomaly</li>
+		<li IfModActive="CETeam.CombatExtended">1.7/Mods/CE</li>
+		<li IfModActiveAll="Ludeon.RimWorld.Biotech,CETeam.CombatExtended">1.7/Mods/CE_Biotech</li>
+		<li IfModActiveAll="Ludeon.RimWorld.Odyssey,CETeam.CombatExtended">1.7/Mods/CE_Odyssey</li>
+		<li IfModActiveAll="Ludeon.RimWorld.Anomaly,CETeam.CombatExtended">1.7/Mods/CE_Anomaly</li>
 	</v1.7>
 </loadFolders>
